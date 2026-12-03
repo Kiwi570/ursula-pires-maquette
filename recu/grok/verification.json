@@ -1,0 +1,343 @@
+{
+  "date": "2026-12-03T14:21:30.115Z",
+  "plan": "/home/claude/ursula-pires-maquette/plan-images.json",
+  "attendus": 13,
+  "recus": 13,
+  "planches": [
+    "planche.jpg"
+  ],
+  "inconnus": [],
+  "manquants": [],
+  "a_regenerer": [
+    {
+      "fichier": "plantes-table.jpg",
+      "problemes": [
+        "ratio 1.78 au lieu de 1168×784"
+      ],
+      "consigne_corrigee": "Overhead view of dried medicinal plants arranged loosely on a large sheet of raw linen: chamomile flowers, a few pieces of fresh ginger root, fennel seeds in a small terracotta dish, mint and sage leaves, a stone mortar, nothing else; the left third of the linen stays almost empty. Wide horizontal composition, aspect ratio 16:9, main subject well inside the central area with generous margins on every side, so the image can be cropped, generous empty space on the left third of the frame for a title. Soft natural documentary photography, calm, warm and botanical mood, palette of pale lichen green, warm linen white, deep moss green, soft ochre and dark humus brown, soft natural daylight, tactile raw linen, whitewashed lime plaster, pale oak and terracotta, set in a bright and calm home on a mild clear day, gentle mist, fine film grain, calm and hopeful, realistic. No religious or spiritual symbols (no buddha, no mandala, no incense, no dreamcatcher), no violet or neon light, no therapy session, no face, no extra hands, no power lines, no pylons. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark. Generate in landscape format, 1168×784 pixels. only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame"
+    },
+    {
+      "fichier": "plantes-table-mobile.jpg",
+      "problemes": [
+        "ratio 0.56 au lieu de 784×1168"
+      ],
+      "consigne_corrigee": "Overhead view of dried medicinal plants arranged loosely on a large sheet of raw linen: chamomile flowers, a few pieces of fresh ginger root, fennel seeds in a small terracotta dish, mint and sage leaves, a stone mortar, nothing else; the left third of the linen stays almost empty. Vertical composition, aspect ratio 9:16, highest resolution available, at least 1080 pixels wide, main subject well inside the central area with generous margins on every side, so the image can be cropped, main subject in the lower half, quiet uncluttered area in the upper half for a title. Soft natural documentary photography, calm, warm and botanical mood, palette of pale lichen green, warm linen white, deep moss green, soft ochre and dark humus brown, soft natural daylight, tactile raw linen, whitewashed lime plaster, pale oak and terracotta, set in a bright and calm home on a mild clear day, gentle mist, fine film grain, calm and hopeful, realistic. No religious or spiritual symbols (no buddha, no mandala, no incense, no dreamcatcher), no violet or neon light, no therapy session, no face, no extra hands, no power lines, no pylons. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark. Generate in portrait format, 784×1168 pixels. only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame"
+    },
+    {
+      "fichier": "villa-patio.jpg",
+      "problemes": [
+        "ratio 1.78 au lieu de 1168×784"
+      ],
+      "consigne_corrigee": "The sunlit inner courtyard of a whitewashed one-storey villa in southern Morocco: smooth lime-plastered walls, an arched doorway with a carved pale wooden door, terracotta floor tiles, a tall date palm and a cascading bougainvillea, two large potted olive trees, clear blue sky, nobody. Wide horizontal composition, aspect ratio 16:9, main subject well inside the central area with generous margins on every side, so the image can be cropped, the lower third stays dark and simple for text overlay. Soft natural documentary photography, calm, warm and botanical mood, palette of pale lichen green, warm linen white, deep moss green, soft ochre and dark humus brown, soft natural daylight, tactile raw linen, whitewashed lime plaster, pale oak and terracotta, set in a bright and calm home on a mild clear day, gentle mist, fine film grain, calm and hopeful, realistic. No religious or spiritual symbols (no buddha, no mandala, no incense, no dreamcatcher), no violet or neon light, no therapy session, no face, no extra hands, no power lines, no pylons. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark. Generate in landscape format, 1168×784 pixels. only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame"
+    },
+    {
+      "fichier": "villa-patio-mobile.jpg",
+      "problemes": [
+        "ratio 0.56 au lieu de 784×1168"
+      ],
+      "consigne_corrigee": "The sunlit inner courtyard of a whitewashed one-storey villa in southern Morocco: smooth lime-plastered walls, an arched doorway with a carved pale wooden door, terracotta floor tiles, a tall date palm and a cascading bougainvillea, two large potted olive trees, clear blue sky, nobody. Vertical composition, aspect ratio 9:16, highest resolution available, at least 1080 pixels wide, main subject well inside the central area with generous margins on every side, so the image can be cropped, main subject in the lower half, quiet uncluttered area in the upper half for a title. Soft natural documentary photography, calm, warm and botanical mood, palette of pale lichen green, warm linen white, deep moss green, soft ochre and dark humus brown, soft natural daylight, tactile raw linen, whitewashed lime plaster, pale oak and terracotta, set in a bright and calm home on a mild clear day, gentle mist, fine film grain, calm and hopeful, realistic. No religious or spiritual symbols (no buddha, no mandala, no incense, no dreamcatcher), no violet or neon light, no therapy session, no face, no extra hands, no power lines, no pylons. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark. Generate in portrait format, 784×1168 pixels. only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame"
+    },
+    {
+      "fichier": "terrasse-ocean.jpg",
+      "problemes": [
+        "ratio 1.78 au lieu de 1168×784"
+      ],
+      "consigne_corrigee": "The roof terrace of a whitewashed villa on the Atlantic coast of southern Morocco at golden hour: two low loungers with linen cushions, potted palms, a low lime-plastered parapet, the ocean far away on the horizon under a warm hazy sky, nobody. Wide horizontal composition, aspect ratio 16:9, main subject well inside the central area with generous margins on every side, so the image can be cropped. Soft natural documentary photography, calm, warm and botanical mood, palette of pale lichen green, warm linen white, deep moss green, soft ochre and dark humus brown, soft natural daylight, tactile raw linen, whitewashed lime plaster, pale oak and terracotta, set in a bright and calm home on a mild clear day, gentle mist, fine film grain, calm and hopeful, realistic. No religious or spiritual symbols (no buddha, no mandala, no incense, no dreamcatcher), no violet or neon light, no therapy session, no face, no extra hands, no power lines, no pylons. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark. Generate in landscape format, 1168×784 pixels. only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame"
+    },
+    {
+      "fichier": "porte-cour-mobile.jpg",
+      "problemes": [
+        "ratio 0.56 au lieu de 784×1168"
+      ],
+      "consigne_corrigee": "A carved pale wooden door left half open in a whitewashed wall, revealing a sunlit courtyard with a potted lemon tree, warm soft light on the threshold, terracotta step, inviting and serene, nobody. Vertical composition, aspect ratio 9:16, highest resolution available, at least 1080 pixels wide, main subject well inside the central area with generous margins on every side, so the image can be cropped, main subject in the lower half, quiet uncluttered area in the upper half for a title. Soft natural documentary photography, calm, warm and botanical mood, palette of pale lichen green, warm linen white, deep moss green, soft ochre and dark humus brown, soft natural daylight, tactile raw linen, whitewashed lime plaster, pale oak and terracotta, set in a bright and calm home on a mild clear day, gentle mist, fine film grain, calm and hopeful, realistic. No religious or spiritual symbols (no buddha, no mandala, no incense, no dreamcatcher), no violet or neon light, no therapy session, no face, no extra hands, no power lines, no pylons. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark. Generate in portrait format, 784×1168 pixels. only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame"
+    },
+    {
+      "fichier": "infusion-aube.jpg",
+      "problemes": [
+        "ratio 1.78 au lieu de 1168×784"
+      ],
+      "consigne_corrigee": "A glass cup of golden herbal infusion on a dark wooden windowsill at dawn, a thin wisp of steam, the shadow of olive leaves on a dark lime-plaster wall, mostly dark and quiet, the left half of the frame almost empty and in deep shadow, nobody. Wide horizontal composition, aspect ratio 16:9, main subject well inside the central area with generous margins on every side, so the image can be cropped, generous empty space on the left third of the frame for a title. Soft natural documentary photography, calm, warm and botanical mood, palette of pale lichen green, warm linen white, deep moss green, soft ochre and dark humus brown, soft natural daylight, tactile raw linen, whitewashed lime plaster, pale oak and terracotta, set in a bright and calm home on a mild clear day, gentle mist, fine film grain, calm and hopeful, realistic. No religious or spiritual symbols (no buddha, no mandala, no incense, no dreamcatcher), no violet or neon light, no therapy session, no face, no extra hands, no power lines, no pylons. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark. Generate in landscape format, 1168×784 pixels. only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame"
+    },
+    {
+      "fichier": "infusion-aube-mobile.jpg",
+      "problemes": [
+        "ratio 0.56 au lieu de 784×1168"
+      ],
+      "consigne_corrigee": "A glass cup of golden herbal infusion on a dark wooden windowsill at dawn, a thin wisp of steam, the shadow of olive leaves on a dark lime-plaster wall, mostly dark and quiet, the left half of the frame almost empty and in deep shadow, nobody. Vertical composition, aspect ratio 9:16, highest resolution available, at least 1080 pixels wide, main subject well inside the central area with generous margins on every side, so the image can be cropped, main subject in the lower half, quiet uncluttered area in the upper half for a title. Soft natural documentary photography, calm, warm and botanical mood, palette of pale lichen green, warm linen white, deep moss green, soft ochre and dark humus brown, soft natural daylight, tactile raw linen, whitewashed lime plaster, pale oak and terracotta, set in a bright and calm home on a mild clear day, gentle mist, fine film grain, calm and hopeful, realistic. No religious or spiritual symbols (no buddha, no mandala, no incense, no dreamcatcher), no violet or neon light, no therapy session, no face, no extra hands, no power lines, no pylons. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark. Generate in portrait format, 784×1168 pixels. only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame"
+    },
+    {
+      "fichier": "pousse-404.jpg",
+      "problemes": [
+        "ratio 1.78 au lieu de 1168×784"
+      ],
+      "consigne_corrigee": "A single small green sprout with two leaves pushing up through pale dry cracked earth, low soft morning light from the left, a lot of empty space on the left, minimal. Wide horizontal composition, aspect ratio 16:9, main subject well inside the central area with generous margins on every side, so the image can be cropped, generous empty space on the left third of the frame for a title. Soft natural documentary photography, calm, warm and botanical mood, palette of pale lichen green, warm linen white, deep moss green, soft ochre and dark humus brown, soft natural daylight, tactile raw linen, whitewashed lime plaster, pale oak and terracotta, set in a bright and calm home on a mild clear day, gentle mist, fine film grain, calm and hopeful, realistic. No religious or spiritual symbols (no buddha, no mandala, no incense, no dreamcatcher), no violet or neon light, no therapy session, no face, no extra hands, no power lines, no pylons. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark. Generate in landscape format, 1168×784 pixels. only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame"
+    }
+  ],
+  "images": [
+    {
+      "nom": "plantes-table",
+      "attendu": "plantes-table.jpg",
+      "fichier": "plantes-table.jpg",
+      "priorite": "Indispensable",
+      "problemes": [
+        "ratio 1.78 au lieu de 1168×784"
+      ],
+      "indications": [
+        "mains : 0, doigts reconnus - (indicatif, à regarder)"
+      ],
+      "largeur": 1792,
+      "hauteur": 1008,
+      "boites": [],
+      "mains": {
+        "annoncees": true,
+        "vues": 0,
+        "doigts": []
+      },
+      "consigne_corrigee": "Overhead view of dried medicinal plants arranged loosely on a large sheet of raw linen: chamomile flowers, a few pieces of fresh ginger root, fennel seeds in a small terracotta dish, mint and sage leaves, a stone mortar, nothing else; the left third of the linen stays almost empty. Wide horizontal composition, aspect ratio 16:9, main subject well inside the central area with generous margins on every side, so the image can be cropped, generous empty space on the left third of the frame for a title. Soft natural documentary photography, calm, warm and botanical mood, palette of pale lichen green, warm linen white, deep moss green, soft ochre and dark humus brown, soft natural daylight, tactile raw linen, whitewashed lime plaster, pale oak and terracotta, set in a bright and calm home on a mild clear day, gentle mist, fine film grain, calm and hopeful, realistic. No religious or spiritual symbols (no buddha, no mandala, no incense, no dreamcatcher), no violet or neon light, no therapy session, no face, no extra hands, no power lines, no pylons. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark. Generate in landscape format, 1168×784 pixels. only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame"
+    },
+    {
+      "nom": "plantes-table",
+      "mobile": true,
+      "attendu": "plantes-table-mobile.jpg",
+      "fichier": "plantes-table-mobile.jpg",
+      "priorite": "Indispensable",
+      "problemes": [
+        "ratio 0.56 au lieu de 784×1168"
+      ],
+      "indications": [
+        "mains : 0, doigts reconnus - (indicatif, à regarder)"
+      ],
+      "largeur": 1008,
+      "hauteur": 1792,
+      "boites": [],
+      "mains": {
+        "annoncees": true,
+        "vues": 0,
+        "doigts": []
+      },
+      "consigne_corrigee": "Overhead view of dried medicinal plants arranged loosely on a large sheet of raw linen: chamomile flowers, a few pieces of fresh ginger root, fennel seeds in a small terracotta dish, mint and sage leaves, a stone mortar, nothing else; the left third of the linen stays almost empty. Vertical composition, aspect ratio 9:16, highest resolution available, at least 1080 pixels wide, main subject well inside the central area with generous margins on every side, so the image can be cropped, main subject in the lower half, quiet uncluttered area in the upper half for a title. Soft natural documentary photography, calm, warm and botanical mood, palette of pale lichen green, warm linen white, deep moss green, soft ochre and dark humus brown, soft natural daylight, tactile raw linen, whitewashed lime plaster, pale oak and terracotta, set in a bright and calm home on a mild clear day, gentle mist, fine film grain, calm and hopeful, realistic. No religious or spiritual symbols (no buddha, no mandala, no incense, no dreamcatcher), no violet or neon light, no therapy session, no face, no extra hands, no power lines, no pylons. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark. Generate in portrait format, 784×1168 pixels. only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame"
+    },
+    {
+      "nom": "villa-patio",
+      "attendu": "villa-patio.jpg",
+      "fichier": "villa-patio.jpg",
+      "priorite": "Indispensable",
+      "problemes": [
+        "ratio 1.78 au lieu de 1168×784"
+      ],
+      "indications": [
+        "mains : 0, doigts reconnus - (indicatif, à regarder)"
+      ],
+      "largeur": 1792,
+      "hauteur": 1008,
+      "boites": [],
+      "mains": {
+        "annoncees": true,
+        "vues": 0,
+        "doigts": []
+      },
+      "consigne_corrigee": "The sunlit inner courtyard of a whitewashed one-storey villa in southern Morocco: smooth lime-plastered walls, an arched doorway with a carved pale wooden door, terracotta floor tiles, a tall date palm and a cascading bougainvillea, two large potted olive trees, clear blue sky, nobody. Wide horizontal composition, aspect ratio 16:9, main subject well inside the central area with generous margins on every side, so the image can be cropped, the lower third stays dark and simple for text overlay. Soft natural documentary photography, calm, warm and botanical mood, palette of pale lichen green, warm linen white, deep moss green, soft ochre and dark humus brown, soft natural daylight, tactile raw linen, whitewashed lime plaster, pale oak and terracotta, set in a bright and calm home on a mild clear day, gentle mist, fine film grain, calm and hopeful, realistic. No religious or spiritual symbols (no buddha, no mandala, no incense, no dreamcatcher), no violet or neon light, no therapy session, no face, no extra hands, no power lines, no pylons. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark. Generate in landscape format, 1168×784 pixels. only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame"
+    },
+    {
+      "nom": "villa-patio",
+      "mobile": true,
+      "attendu": "villa-patio-mobile.jpg",
+      "fichier": "villa-patio-mobile.jpg",
+      "priorite": "Indispensable",
+      "problemes": [
+        "ratio 0.56 au lieu de 784×1168"
+      ],
+      "indications": [
+        "mains : 0, doigts reconnus - (indicatif, à regarder)"
+      ],
+      "largeur": 1008,
+      "hauteur": 1792,
+      "boites": [],
+      "mains": {
+        "annoncees": true,
+        "vues": 0,
+        "doigts": []
+      },
+      "consigne_corrigee": "The sunlit inner courtyard of a whitewashed one-storey villa in southern Morocco: smooth lime-plastered walls, an arched doorway with a carved pale wooden door, terracotta floor tiles, a tall date palm and a cascading bougainvillea, two large potted olive trees, clear blue sky, nobody. Vertical composition, aspect ratio 9:16, highest resolution available, at least 1080 pixels wide, main subject well inside the central area with generous margins on every side, so the image can be cropped, main subject in the lower half, quiet uncluttered area in the upper half for a title. Soft natural documentary photography, calm, warm and botanical mood, palette of pale lichen green, warm linen white, deep moss green, soft ochre and dark humus brown, soft natural daylight, tactile raw linen, whitewashed lime plaster, pale oak and terracotta, set in a bright and calm home on a mild clear day, gentle mist, fine film grain, calm and hopeful, realistic. No religious or spiritual symbols (no buddha, no mandala, no incense, no dreamcatcher), no violet or neon light, no therapy session, no face, no extra hands, no power lines, no pylons. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark. Generate in portrait format, 784×1168 pixels. only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame"
+    },
+    {
+      "nom": "visio-table",
+      "attendu": "visio-table.jpg",
+      "fichier": "visio-table.jpg",
+      "priorite": "Indispensable",
+      "problemes": [],
+      "indications": [
+        "mains : 0, doigts reconnus - (indicatif, à regarder)"
+      ],
+      "largeur": 1728,
+      "hauteur": 1152,
+      "boites": [],
+      "mains": {
+        "annoncees": true,
+        "vues": 0,
+        "doigts": []
+      }
+    },
+    {
+      "nom": "cabinet-salle",
+      "attendu": "cabinet-salle.jpg",
+      "fichier": "cabinet-salle.jpg",
+      "priorite": "Conseillée",
+      "problemes": [],
+      "indications": [
+        "mains : 0, doigts reconnus - (indicatif, à regarder)"
+      ],
+      "largeur": 1728,
+      "hauteur": 1152,
+      "boites": [],
+      "mains": {
+        "annoncees": true,
+        "vues": 0,
+        "doigts": []
+      }
+    },
+    {
+      "nom": "terrasse-ocean",
+      "attendu": "terrasse-ocean.jpg",
+      "fichier": "terrasse-ocean.jpg",
+      "priorite": "Conseillée",
+      "problemes": [
+        "ratio 1.78 au lieu de 1168×784"
+      ],
+      "indications": [
+        "mains : 0, doigts reconnus - (indicatif, à regarder)"
+      ],
+      "largeur": 1792,
+      "hauteur": 1008,
+      "boites": [],
+      "mains": {
+        "annoncees": true,
+        "vues": 0,
+        "doigts": []
+      },
+      "consigne_corrigee": "The roof terrace of a whitewashed villa on the Atlantic coast of southern Morocco at golden hour: two low loungers with linen cushions, potted palms, a low lime-plastered parapet, the ocean far away on the horizon under a warm hazy sky, nobody. Wide horizontal composition, aspect ratio 16:9, main subject well inside the central area with generous margins on every side, so the image can be cropped. Soft natural documentary photography, calm, warm and botanical mood, palette of pale lichen green, warm linen white, deep moss green, soft ochre and dark humus brown, soft natural daylight, tactile raw linen, whitewashed lime plaster, pale oak and terracotta, set in a bright and calm home on a mild clear day, gentle mist, fine film grain, calm and hopeful, realistic. No religious or spiritual symbols (no buddha, no mandala, no incense, no dreamcatcher), no violet or neon light, no therapy session, no face, no extra hands, no power lines, no pylons. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark. Generate in landscape format, 1168×784 pixels. only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame"
+    },
+    {
+      "nom": "porte-cour",
+      "attendu": "porte-cour.jpg",
+      "fichier": "porte-cour.jpg",
+      "priorite": "Indispensable",
+      "problemes": [],
+      "indications": [
+        "mains : 0, doigts reconnus - (indicatif, à regarder)"
+      ],
+      "largeur": 1152,
+      "hauteur": 1728,
+      "boites": [],
+      "mains": {
+        "annoncees": true,
+        "vues": 0,
+        "doigts": []
+      }
+    },
+    {
+      "nom": "porte-cour",
+      "mobile": true,
+      "attendu": "porte-cour-mobile.jpg",
+      "fichier": "porte-cour-mobile.jpg",
+      "priorite": "Indispensable",
+      "problemes": [
+        "ratio 0.56 au lieu de 784×1168"
+      ],
+      "indications": [
+        "mains : 0, doigts reconnus - (indicatif, à regarder)"
+      ],
+      "largeur": 1008,
+      "hauteur": 1792,
+      "boites": [],
+      "mains": {
+        "annoncees": true,
+        "vues": 0,
+        "doigts": []
+      },
+      "consigne_corrigee": "A carved pale wooden door left half open in a whitewashed wall, revealing a sunlit courtyard with a potted lemon tree, warm soft light on the threshold, terracotta step, inviting and serene, nobody. Vertical composition, aspect ratio 9:16, highest resolution available, at least 1080 pixels wide, main subject well inside the central area with generous margins on every side, so the image can be cropped, main subject in the lower half, quiet uncluttered area in the upper half for a title. Soft natural documentary photography, calm, warm and botanical mood, palette of pale lichen green, warm linen white, deep moss green, soft ochre and dark humus brown, soft natural daylight, tactile raw linen, whitewashed lime plaster, pale oak and terracotta, set in a bright and calm home on a mild clear day, gentle mist, fine film grain, calm and hopeful, realistic. No religious or spiritual symbols (no buddha, no mandala, no incense, no dreamcatcher), no violet or neon light, no therapy session, no face, no extra hands, no power lines, no pylons. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark. Generate in portrait format, 784×1168 pixels. only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame"
+    },
+    {
+      "nom": "infusion-aube",
+      "attendu": "infusion-aube.jpg",
+      "fichier": "infusion-aube.jpg",
+      "priorite": "Conseillée",
+      "problemes": [
+        "ratio 1.78 au lieu de 1168×784"
+      ],
+      "indications": [
+        "mains : 0, doigts reconnus - (indicatif, à regarder)"
+      ],
+      "largeur": 1792,
+      "hauteur": 1008,
+      "boites": [],
+      "mains": {
+        "annoncees": true,
+        "vues": 0,
+        "doigts": []
+      },
+      "consigne_corrigee": "A glass cup of golden herbal infusion on a dark wooden windowsill at dawn, a thin wisp of steam, the shadow of olive leaves on a dark lime-plaster wall, mostly dark and quiet, the left half of the frame almost empty and in deep shadow, nobody. Wide horizontal composition, aspect ratio 16:9, main subject well inside the central area with generous margins on every side, so the image can be cropped, generous empty space on the left third of the frame for a title. Soft natural documentary photography, calm, warm and botanical mood, palette of pale lichen green, warm linen white, deep moss green, soft ochre and dark humus brown, soft natural daylight, tactile raw linen, whitewashed lime plaster, pale oak and terracotta, set in a bright and calm home on a mild clear day, gentle mist, fine film grain, calm and hopeful, realistic. No religious or spiritual symbols (no buddha, no mandala, no incense, no dreamcatcher), no violet or neon light, no therapy session, no face, no extra hands, no power lines, no pylons. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark. Generate in landscape format, 1168×784 pixels. only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame"
+    },
+    {
+      "nom": "infusion-aube",
+      "mobile": true,
+      "attendu": "infusion-aube-mobile.jpg",
+      "fichier": "infusion-aube-mobile.jpg",
+      "priorite": "Conseillée",
+      "problemes": [
+        "ratio 0.56 au lieu de 784×1168"
+      ],
+      "indications": [
+        "mains : 0, doigts reconnus - (indicatif, à regarder)"
+      ],
+      "largeur": 1008,
+      "hauteur": 1792,
+      "boites": [],
+      "mains": {
+        "annoncees": true,
+        "vues": 0,
+        "doigts": []
+      },
+      "consigne_corrigee": "A glass cup of golden herbal infusion on a dark wooden windowsill at dawn, a thin wisp of steam, the shadow of olive leaves on a dark lime-plaster wall, mostly dark and quiet, the left half of the frame almost empty and in deep shadow, nobody. Vertical composition, aspect ratio 9:16, highest resolution available, at least 1080 pixels wide, main subject well inside the central area with generous margins on every side, so the image can be cropped, main subject in the lower half, quiet uncluttered area in the upper half for a title. Soft natural documentary photography, calm, warm and botanical mood, palette of pale lichen green, warm linen white, deep moss green, soft ochre and dark humus brown, soft natural daylight, tactile raw linen, whitewashed lime plaster, pale oak and terracotta, set in a bright and calm home on a mild clear day, gentle mist, fine film grain, calm and hopeful, realistic. No religious or spiritual symbols (no buddha, no mandala, no incense, no dreamcatcher), no violet or neon light, no therapy session, no face, no extra hands, no power lines, no pylons. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark. Generate in portrait format, 784×1168 pixels. only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame"
+    },
+    {
+      "nom": "cabinet-lumiere",
+      "attendu": "cabinet-lumiere.jpg",
+      "fichier": "cabinet-lumiere.jpg",
+      "priorite": "Conseillée",
+      "problemes": [],
+      "indications": [
+        "mains : 0, doigts reconnus - (indicatif, à regarder)"
+      ],
+      "largeur": 1152,
+      "hauteur": 1728,
+      "boites": [],
+      "mains": {
+        "annoncees": true,
+        "vues": 0,
+        "doigts": []
+      }
+    },
+    {
+      "nom": "pousse-404",
+      "attendu": "pousse-404.jpg",
+      "fichier": "pousse-404.jpg",
+      "priorite": "Conseillée",
+      "problemes": [
+        "ratio 1.78 au lieu de 1168×784"
+      ],
+      "indications": [
+        "mains : 0, doigts reconnus - (indicatif, à regarder)"
+      ],
+      "largeur": 1792,
+      "hauteur": 1008,
+      "boites": [],
+      "mains": {
+        "annoncees": true,
+        "vues": 0,
+        "doigts": []
+      },
+      "consigne_corrigee": "A single small green sprout with two leaves pushing up through pale dry cracked earth, low soft morning light from the left, a lot of empty space on the left, minimal. Wide horizontal composition, aspect ratio 16:9, main subject well inside the central area with generous margins on every side, so the image can be cropped, generous empty space on the left third of the frame for a title. Soft natural documentary photography, calm, warm and botanical mood, palette of pale lichen green, warm linen white, deep moss green, soft ochre and dark humus brown, soft natural daylight, tactile raw linen, whitewashed lime plaster, pale oak and terracotta, set in a bright and calm home on a mild clear day, gentle mist, fine film grain, calm and hopeful, realistic. No religious or spiritual symbols (no buddha, no mandala, no incense, no dreamcatcher), no violet or neon light, no therapy session, no face, no extra hands, no power lines, no pylons. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark. Generate in landscape format, 1168×784 pixels. only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame"
+    }
+  ]
+}

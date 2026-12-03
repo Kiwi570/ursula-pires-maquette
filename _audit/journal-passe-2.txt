@@ -1,0 +1,23 @@
+… fichiers
+  fait en 0 s
+… mesures
+  20/66
+  40/66
+  60/66
+  fait en 99 s
+… mesures:balayage
+  fait en 31 s
+… parcours:intro
+  fait en 49 s
+… parcours:menu
+  fait en 4 s
+… parcours:liens
+  fait en 135 s
+… parcours:hauteur
+  fait en 34 s
+… parcours:projet
+  fait en 18 s
+
+Échecs : 1 · À regarder : 16 · Non lancé : 0
+Relancer seulement ce qui a échoué : node _audit/audit.mjs --pages=/,/consultations --seulement=fichiers,mesures
+Rapport : /home/claude/ursula-pires-maquette/_audit/rapport/rapport.md (passe 20261203-150203-standard-partiel)

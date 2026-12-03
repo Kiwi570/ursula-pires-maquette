@@ -1,0 +1,243 @@
+[
+ {
+  "source": "recu/logo.png",
+  "nom": "logo",
+  "role": "logo",
+  "alt": "Ursula Pires, naturopathie",
+  "marque": "principale"
+ },
+ {
+  "source": "recu/ursula-portrait-x15.png",
+  "nom": "ursula-portrait",
+  "role": "portrait",
+  "ratio": "4:5",
+  "mobile": "4:5",
+  "beaute": 4,
+  "cadrage": [
+   50,
+   32
+  ],
+  "alt": "Ursula Pires, naturopathe, sourit dans son cabinet",
+  "page": "Accueil",
+  "notes": "image d'une vidéo GIF du site (640 px), agrandie 1,5 fois",
+  "largeurs": [
+   640,
+   960
+  ]
+ },
+ {
+  "source": "recu/ursula-bras-croises-x15.png",
+  "nom": "ursula-cabinet",
+  "role": "portrait",
+  "ratio": "4:5",
+  "beaute": 4,
+  "cadrage": [
+   32,
+   40
+  ],
+  "alt": "Ursula Pires, bras croisés, devant les étagères de son cabinet",
+  "notes": "image d'une vidéo GIF du site (640 px), agrandie 1,5 fois",
+  "largeurs": [
+   640,
+   960
+  ]
+ },
+ {
+  "source": "recu/consultations-naturopathie-visio-ursula-3.jpg",
+  "nom": "ursula-officine",
+  "role": "portrait",
+  "ratio": "3:4",
+  "beaute": 3,
+  "cadrage": [
+   72,
+   42
+  ],
+  "alt": "Ursula Pires en blouse blanche, devant les étagères de compléments du cabinet",
+  "largeurs": [
+   640,
+   1000
+  ]
+ },
+ {
+  "source": "recu/consultations-naturopathie-visio-ursula-2.png",
+  "nom": "cabinet-agadir",
+  "role": "carte-service",
+  "ratio": "4:3",
+  "beaute": 3,
+  "alt": "La salle de soins du cabinet d'Agadir, lumière douce",
+  "largeurs": [
+   800,
+   1600
+  ]
+ },
+ {
+  "source": "recu/candida-albicans-comprendre-reequilibrer.png",
+  "nom": "produit-candida",
+  "role": "produit",
+  "ratio": "1768:1852",
+  "beaute": 4,
+  "cadrage": [
+   50,
+   50
+  ],
+  "alt": "Couverture du guide Candida albicans : comprendre et rééquilibrer votre intestin"
+ },
+ {
+  "source": "recu/manger-rajeunir-secrets-alimentation-2.png",
+  "nom": "produit-rajeunir",
+  "role": "produit",
+  "ratio": "4:5",
+  "beaute": 4,
+  "cadrage": [
+   50,
+   50
+  ],
+  "alt": "Couverture de l'ebook Manger pour rajeunir"
+ },
+ {
+  "source": "recu/portrait-naturel-livre-imprime.png",
+  "nom": "produit-portrait",
+  "role": "produit",
+  "ratio": "1410:2000",
+  "beaute": 4,
+  "cadrage": [
+   50,
+   50
+  ],
+  "alt": "Couverture d'exemple du livre Mon portrait naturel, bilan holistique personnalisé"
+ },
+ {
+  "source": "recu/grok/plantes-table.jpg",
+  "source_mobile": "recu/grok/plantes-table-mobile.jpg",
+  "nom": "grok/plantes-table",
+  "role": "section-fond",
+  "ratio": "16:9",
+  "mobile": "9:16",
+  "zone_texte": "gauche",
+  "page": "Consultations et tarifs",
+  "emplacement": "Ouverture : grand bandeau sous le titre, prix posés dessus à gauche",
+  "priorite": "Indispensable",
+  "consigne_scene": "Overhead view of dried medicinal plants arranged loosely on a large sheet of raw linen: chamomile flowers, a few pieces of fresh ginger root, fennel seeds in a small terracotta dish, mint and sage leaves, a stone mortar, nothing else; the left third of the linen stays almost empty",
+  "alt": "Plantes séchées, racines de gingembre et graines de fenouil posées sur un drap de lin",
+  "beaute": 5
+ },
+ {
+  "source": "recu/grok/villa-patio.jpg",
+  "source_mobile": "recu/grok/villa-patio-mobile.jpg",
+  "nom": "grok/villa-patio",
+  "role": "section-fond",
+  "ratio": "16:9",
+  "mobile": "9:16",
+  "zone_texte": "bas",
+  "page": "À propos",
+  "emplacement": "Ouverture plein cadre, titre posé en bas ; reprise en carte « Au cabinet, à Agadir » sur l'accueil",
+  "priorite": "Indispensable",
+  "consigne_scene": "The sunlit inner courtyard of a whitewashed one-storey villa in southern Morocco: smooth lime-plastered walls, an arched doorway with a carved pale wooden door, terracotta floor tiles, a tall date palm and a cascading bougainvillea, two large potted olive trees, clear blue sky, nobody",
+  "alt": "Patio blanchi à la chaux d'une villa d'Agadir, palmier et bougainvillier",
+  "beaute": 5
+ },
+ {
+  "source": "recu/grok/visio-table.jpg",
+  "nom": "grok/visio-table",
+  "role": "carte-service",
+  "ratio": "4:3",
+  "page": "Accueil",
+  "emplacement": "Carte « En visio, depuis la France »",
+  "priorite": "Indispensable",
+  "consigne_scene": "A pale oak table by a tall Parisian window in soft daylight: a ceramic cup of herbal tea, a small glass teapot with fresh mint, a closed linen-bound notebook and a pencil, a small bunch of dried lavender, white sheer curtain, no device, nobody",
+  "alt": "Table près d'une fenêtre, tasse de tisane et carnet fermé",
+  "beaute": 4,
+  "largeurs": [
+   800,
+   1168
+  ]
+ },
+ {
+  "source": "recu/grok/cabinet-salle.jpg",
+  "nom": "grok/cabinet-salle",
+  "role": "carte-service",
+  "ratio": "4:3",
+  "page": "Consultations et tarifs",
+  "emplacement": "Section « Au cabinet, à Agadir » : photo à côté de la liste des soins",
+  "priorite": "Conseillée",
+  "consigne_scene": "A calm, empty treatment room with whitewashed walls: a treatment table covered with white linen and a folded sand-coloured towel, a low wooden stool, a woven basket, a potted fern, a narrow window with a carved wooden shutter letting in warm light, no equipment, no device, nobody",
+  "alt": "Salle de soins blanchie à la chaux, table couverte de lin",
+  "beaute": 4,
+  "largeurs": [
+   800,
+   1168
+  ]
+ },
+ {
+  "source": "recu/grok/terrasse-ocean.jpg",
+  "nom": "grok/terrasse-ocean",
+  "role": "galerie",
+  "ratio": "16:9",
+  "page": "Consultations et tarifs",
+  "emplacement": "Section « Séjours bien-être à Agadir »",
+  "priorite": "Conseillée",
+  "consigne_scene": "The roof terrace of a whitewashed villa on the Atlantic coast of southern Morocco at golden hour: two low loungers with linen cushions, potted palms, a low lime-plastered parapet, the ocean far away on the horizon under a warm hazy sky, nobody",
+  "alt": "Terrasse d'une villa face à l'océan au coucher du soleil",
+  "beaute": 4
+ },
+ {
+  "source": "recu/grok/porte-cour-x.jpg",
+  "source_mobile": "recu/grok/porte-cour-mobile.jpg",
+  "nom": "grok/porte-cour",
+  "role": "portrait",
+  "ratio": "4:5",
+  "mobile": "9:16",
+  "gabarit": "lieu",
+  "page": "Contact et réservation",
+  "emplacement": "Ouverture : grande image à droite du titre",
+  "priorite": "Indispensable",
+  "consigne_scene": "A carved pale wooden door left half open in a whitewashed wall, revealing a sunlit courtyard with a potted lemon tree, warm soft light on the threshold, terracotta step, inviting and serene, nobody",
+  "alt": "Porte en bois entrouverte sur une cour ensoleillée",
+  "beaute": 5,
+  "largeurs": [
+   640,
+   1320
+  ]
+ },
+ {
+  "source": "recu/grok/infusion-aube.jpg",
+  "source_mobile": "recu/grok/infusion-aube-mobile.jpg",
+  "nom": "grok/infusion-aube",
+  "role": "section-fond",
+  "ratio": "16:9",
+  "mobile": "9:16",
+  "zone_texte": "gauche",
+  "page": "Accueil",
+  "emplacement": "Appel final, fond de section sombre, texte à gauche",
+  "priorite": "Conseillée",
+  "consigne_scene": "A glass cup of golden herbal infusion on a dark wooden windowsill at dawn, a thin wisp of steam, the shadow of olive leaves on a dark lime-plaster wall, mostly dark and quiet, the left half of the frame almost empty and in deep shadow, nobody",
+  "alt": "Tasse de tisane sur un rebord de fenêtre à l'aube",
+  "beaute": 5
+ },
+ {
+  "source": "recu/grok/cabinet-lumiere-x.jpg",
+  "nom": "grok/cabinet-lumiere",
+  "role": "portrait",
+  "ratio": "4:5",
+  "page": "Accueil",
+  "emplacement": "Ouverture, cadre à droite du titre (seulement si le site n'a pas de bon portrait d'Ursula)",
+  "priorite": "Conseillée",
+  "consigne_scene": "A bright consultation corner in a whitewashed villa: a linen-covered armchair, a low pale oak table with a glass teapot of mint tea and two small glasses, a potted olive tree, morning light through a tall window with a carved wooden shutter casting soft shadows, nobody",
+  "alt": "Coin de consultation lumineux, fauteuil en lin et thé à la menthe",
+  "beaute": 4
+ },
+ {
+  "source": "recu/grok/pousse-404.jpg",
+  "nom": "grok/pousse-404",
+  "role": "section-fond",
+  "ratio": "16:9",
+  "gabarit": "404",
+  "zone_texte": "gauche",
+  "page": "404",
+  "emplacement": "Image en tête de la page introuvable",
+  "priorite": "Conseillée",
+  "consigne_scene": "A single small green sprout with two leaves pushing up through pale dry cracked earth, low soft morning light from the left, a lot of empty space on the left, minimal",
+  "alt": "Une jeune pousse sort de la terre sèche",
+  "beaute": 4
+ }
+]

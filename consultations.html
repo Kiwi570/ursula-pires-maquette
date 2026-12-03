@@ -1,0 +1,323 @@
+<!doctype html>
+<html lang="fr" data-v="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Consultations et tarifs : Ursula Pires, naturopathe</title>
+<meta name="description" content="Bilan naturopathique en visio 1 h 30 à 70 €, suivi à 60 €, packs de 3 à 12 séances. Au cabinet d’Agadir : bilan de vitalité, hydrothérapie du côlon, drainage lymphatique.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://ursula-pires-maquette.vercel.app/consultations">
+<style>:root{--fond:#ECEEE5;--texte:#1E2420;--voile-fond:#24201B;--menu-fond:#ECEEE5}:root { --entete-h: 72px; --barres-h: 0px; } html { background: var(--fond); color: var(--texte); scrollbar-gutter: stable; } body { margin: 0; background: var(--fond); } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime] { opacity: 0; } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime].vu { opacity: 1; } [data-voile] { position: fixed; inset: 0; z-index: 900; background: var(--voile-fond); transform: translateY(100%); visibility: hidden; pointer-events: none; } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) [data-voile] { transform: none; visibility: visible; } html.secours [data-voile] { visibility: hidden !important; } .ouverture-panneau { position: fixed; inset: 0; z-index: 850; display: none; place-content: center; justify-items: center; background: var(--ouverture-fond, var(--voile-fond)); color: var(--fond); text-align: center; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) .ouverture-panneau { display: grid; } html.defilement-bloque, html.defilement-bloque body, html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie), html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) body, html[data-arrivee="voile"]:not(.voile-leve):not(.secours), html[data-arrivee="voile"]:not(.voile-leve):not(.secours) body { overflow: hidden; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) { background-color: var(--ouverture-fond, var(--voile-fond)); } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) { background-color: var(--voile-fond); }</style>
+<script>(function () {
+var d = document.documentElement, ss = null, ls = null;
+try { ss = window.sessionStorage; ls = window.localStorage; } catch (e) {}
+d.classList.add('js');
+var nav = performance.getEntriesByType ? performance.getEntriesByType('navigation')[0] : null;
+var type = nav ? nav.type : 'navigate';
+var depart = null;
+try { depart = JSON.parse(ss.getItem('socle:depart') || 'null'); ss.removeItem('socle:depart'); } catch (e) {}
+if (depart && !(Date.now() - depart.t < 15000)) depart = null;
+var mode = type === 'back_forward' ? 'retour' : type === 'reload' ? 'intro' : depart ? 'voile' : 'intro';
+d.setAttribute('data-arrivee', mode);
+if (mode === 'voile' && depart.couleur) d.style.setProperty('--voile-fond', depart.couleur);
+if (type === 'reload' && 'scrollRestoration' in history) {
+history.scrollRestoration = 'manual';
+}
+try {
+var choisie = ls && ls.getItem('socle:langue');
+var langue = (d.lang || '').slice(0, 2);
+if (choisie && choisie !== langue && type === 'navigate' && !depart) {
+var alt = document.querySelector('link[rel="alternate"][hreflang="' + choisie + '"]');
+if (alt) location.replace(new URL(alt.href).pathname + location.search + location.hash);
+}
+} catch (e) {}
+setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('secours'); }, 2000);
+})();</script>
+<link rel="preload" href="/assets/fonts/newsreader.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/hanken-grotesk.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/socle.css?v=1">
+<link rel="stylesheet" href="/assets/css/site.css?v=1">
+<link rel="modulepreload" href="/assets/js/site.js?v=1">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=1">
+<script src="/assets/vendor/gsap.min.js" defer></script>
+<script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
+<script src="/assets/vendor/SplitText.min.js" defer></script>
+<script type="module" src="/assets/js/site.js?v=1"></script>
+<meta name="theme-color" content="#ECEEE5">
+<link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Ursula Pires">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="Consultations et tarifs : Ursula Pires, naturopathe">
+<meta property="og:description" content="Bilan naturopathique en visio 1 h 30 à 70 €, suivi à 60 €, packs de 3 à 12 séances. Au cabinet d’Agadir : bilan de vitalité, hydrothérapie du côlon, drainage lymphatique.">
+<meta property="og:url" content="https://ursula-pires-maquette.vercel.app/consultations">
+<meta property="og:image" content="https://ursula-pires-maquette.vercel.app/assets/partage/consultations-fr.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Plantes séchées sur un drap de lin, et les tarifs d’Ursula Pires">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"HealthAndBeautyBusiness","name":"Ursula Pires, naturopathe","description":"Naturopathe et Heilpraktiker, spécialisée en santé intestinale. Consultations en visio et au cabinet à Agadir.","email":"naturopraktiker@gmail.com","telephone":["+33756993232","+212602961281"],"address":{"@type":"PostalAddress","streetAddress":"Bloc 113 Villa 55, Quartier Taddart","postalCode":"80000","addressLocality":"Agadir","addressCountry":"MA"},"sameAs":["https://www.instagram.com/ursula_naturopathe","https://www.facebook.com/Naturo.praktiker","https://www.youtube.com/@NATUROPRAKTIKER"]}</script>
+</head>
+<body id="haut">
+<div data-voile data-forme="iris" aria-hidden="true"><div class="voile-contenu"><svg class="voile-pousse" viewBox="0 0 120 130" width="56" height="60" aria-hidden="true"><path d="M60 120 C60 96 58 78 62 58" /><path d="M61 74 C48 66 36 66 28 72 C38 82 52 82 61 74 Z" class="plein"/><path d="M62 60 C72 48 86 44 96 48 C90 60 76 64 62 60 Z" class="plein"/><circle cx="60" cy="121" r="6" class="plein"/></svg><span data-voile-libelle>Consultations et tarifs</span></div></div>
+<div class="ouverture-panneau" data-ouverture aria-hidden="true">
+  <svg class="ouverture-pousse" viewBox="0 0 120 240" width="120" height="240" aria-hidden="true">
+    <path class="pousse-tige" d="M60 120 C60 96 58 78 62 58" pathLength="1"/>
+    <path class="pousse-feuille pousse-feuille--g" d="M61 74 C48 66 36 66 28 72 C38 82 52 82 61 74 Z"/>
+    <path class="pousse-feuille pousse-feuille--d" d="M62 60 C72 48 86 44 96 48 C90 60 76 64 62 60 Z"/>
+    <path class="pousse-racine" d="M60 122 C61 150 56 172 60 200 M60 146 C52 158 42 162 34 174 M60 164 C68 174 78 178 86 192" pathLength="1"/>
+    <circle class="pousse-graine" cx="60" cy="121" r="7" data-ouverture-objet/>
+  </svg>
+  <img class="ouverture-signature" src="/assets/images/logo-signature-clair.png" alt="" width="249" height="252">
+  <p class="ouverture-ligne">Naturopathe · santé intestinale</p>
+</div>
+<a class="evitement" href="#contenu">Aller au contenu</a>
+<header data-entete>
+  <div class="entete-rangee">
+    <a class="entete-logo" href="/" aria-label="Ursula Pires" data-libelle="Accueil">
+      <img class="entete-signature" src="/assets/images/logo-signature.png" alt="" width="249" height="252"><span class="entete-metier">Naturopathe · Heilpraktiker</span>
+    </a>
+    <nav data-nav aria-label="Navigation principale">
+      <ul><li><a href="/consultations" data-libelle="Consultations et tarifs" aria-current="page">Consultations et tarifs</a></li><li><a href="/a-propos" data-libelle="À propos">À propos</a></li><li><a href="/ressources" data-libelle="Ressources">Ressources</a></li><li><a href="/contact" data-libelle="Contact">Contact</a></li></ul>
+    </nav>
+    <div class="entete-actions">
+      <a class="bouton" href="/contact?type=decouverte#rendez-vous" data-libelle="Contact">Appel découverte</a>
+      <button type="button" data-menu-bouton aria-controls="menu" aria-expanded="false" data-libelle-ouvrir="Menu" data-libelle-fermer="Fermer"><span data-libelle-bouton>Menu</span></button>
+      <a class="menu-sansjs" href="#menu" data-menu-lien>Menu</a>
+    </div>
+  </div>
+</header>
+<script>/* Avant le premier affichage : rangées de la navigation (même règle que ajusterNav dans assets/js/socle/entete.js)
+   et hauteur réelle de l'en-tête, pour que rien ne saute quand le JavaScript du site prend la main. */
+(function () {
+  var h = document.documentElement, u = document.querySelector('[data-nav] ul'), e = document.querySelector('[data-entete]');
+  if (u) {
+    var deborde = function () { return u.scrollWidth > u.clientWidth + 1; }, c = deborde();
+    if (c && window.matchMedia('(min-width: 900px)').matches) {
+      h.classList.add('nav-deux-rangees'); c = deborde();
+      if (c) { h.classList.add('nav-deux-lignes'); var a = u.querySelector('a'); c = !a || u.getBoundingClientRect().height > a.getBoundingClientRect().height * 2.5; }
+      if (c) h.classList.remove('nav-deux-rangees', 'nav-deux-lignes');
+    }
+    if (c) h.classList.add('nav-compacte');
+  }
+  if (e) h.style.setProperty('--entete-h', Math.round(e.getBoundingClientRect().height) + 'px');
+})();</script>
+<span id="menu-ferme" aria-hidden="true"></span>
+<div id="menu" data-menu role="dialog" aria-modal="true" aria-label="Menu">
+  <p class="menu-sansjs-fermer"><a href="#menu-ferme">Fermer</a></p>
+  <ul><li style="--i:0"><a href="/" class="menu-lien" data-libelle="Accueil">Accueil</a></li><li style="--i:1"><a href="/consultations" class="menu-lien" data-libelle="Consultations et tarifs" aria-current="page">Consultations et tarifs</a></li><li style="--i:2"><a href="/a-propos" class="menu-lien" data-libelle="À propos">À propos</a></li><li style="--i:3"><a href="/ressources" class="menu-lien" data-libelle="Ressources">Ressources</a></li><li style="--i:4"><a href="/contact" class="menu-lien" data-libelle="Contact">Contact</a></li></ul>
+  <p class="menu-actions"><a class="bouton" href="/contact?type=decouverte#rendez-vous" data-libelle="Contact">Réserver mon appel découverte</a></p>
+  <p class="menu-tel"><a href="tel:+33756993232">+33 7 56 99 32 32</a> · <a href="tel:+212602961281">+212 6 02 96 12 81</a></p>
+</div>
+<main id="contenu" tabindex="-1">
+<section class="tarifs-tete" id="debut">
+  <div class="conteneur tarifs-tete-haut">
+    <h1 class="ouv-texte">Consultations et tarifs</h1>
+    <div class="ouv-texte tarifs-tete-texte">
+      <p>En visio pour la France et l’Europe, en euros. Au cabinet d’Agadir, en dirhams. Et toujours, en complément de votre médecin.</p>
+      <div class="actions">
+        <a href="/contact?type=decouverte#rendez-vous" class="bouton" data-libelle="Contact" data-action-principale data-survol="magnetique">Réserver l’appel découverte</a>
+        <p class="info" data-info-cle>Le premier échange est gratuit : 15 min</p>
+      </div>
+    </div>
+  </div>
+  <div class="bandeau-cadre">
+    <figure class="media tarifs-bandeau ouv-bandeau" data-grok data-iris-centre style="--cadrage:62% 50%">
+  <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/grok/plantes-table-mobile-640.webp 640w, /assets/images/grok/plantes-table-mobile-1080.webp 1080w" sizes="100vw">
+    <img src="/assets/images/grok/plantes-table-1280.webp" srcset="/assets/images/grok/plantes-table-640.webp 640w, /assets/images/grok/plantes-table-1280.webp 1280w, /assets/images/grok/plantes-table-1920.webp 1920w, /assets/images/grok/plantes-table-2560.webp 2560w" sizes="100vw" alt="Plantes séchées, racines de gingembre et graines de fenouil posées sur un drap de lin" width="1280" height="720" fetchpriority="high" loading="eager" decoding="async">
+  </picture><figcaption class="mention-ia">Illustration générée</figcaption>
+</figure>
+    <ul class="bande-prix ouv-prix">
+      <li><span>Appel découverte</span><b data-prix>Gratuit</b></li>
+      <li><span>Bilan en visio</span><b data-prix>70 €</b></li>
+      <li><span>Suivi en visio</span><b data-prix>60 €</b></li>
+      <li><span>Au cabinet</span><b data-prix>dès 300 DHS</b></li>
+    </ul>
+  </div>
+</section>
+<section class="decouverte" id="decouverte">
+  <div class="conteneur decouverte-grille">
+    <div>
+      <h2 data-anime="lignes">Avant tout : l’appel découverte</h2>
+      <p data-anime>Quinze minutes au téléphone pour faire connaissance, parler de ce qui vous amène et voir si le cabinet convient à votre situation. Gratuit et sans engagement.</p>
+    </div>
+    <div class="decouverte-carte" data-anime>
+      <p class="decouverte-prix" data-prix>Gratuit</p>
+      <p class="decouverte-detail">15 min · Par téléphone</p>
+      <a href="/contact?type=decouverte#rendez-vous" class="bouton" data-libelle="Contact">Réserver l’appel</a>
+    </div>
+  </div>
+</section>
+<section class="visio" id="visio">
+  <div class="conteneur">
+    <div class="tete-section tete-section--ligne">
+      <h2 data-anime="lignes">En visio, depuis la France et l’Europe</h2>
+      <p data-anime>Par Google Meet ou WhatsApp. Paiement en ligne sur le site, en euros, par carte bancaire, avant la séance.</p>
+    </div>
+    <ul class="seances" data-anime="cascade">
+      <li class="seance" id="bilan">
+        <p class="seance-sous">Première consultation</p>
+        <h3>Bilan naturopathique</h3>
+        <p class="seance-meta"><span>1 h 30</span><b data-prix>70 €</b></p>
+        <p>Bilan global de votre hygiène de vie, recherche des causes profondes, programme personnalisé remis à l’issue de la séance.</p>
+        <a href="/contact?type=bilan#rendez-vous" class="bouton bouton--contour" data-libelle="Contact">Réserver</a>
+      </li><li class="seance" id="suivi">
+        <p class="seance-sous">Les séances suivantes</p>
+        <h3>Consultation de suivi</h3>
+        <p class="seance-meta"><span>1 h</span><b data-prix>60 €</b></p>
+        <p>Point sur vos progrès, ajustement du programme, réponses à vos questions.</p>
+        <a href="/contact?type=suivi#rendez-vous" class="bouton bouton--contour" data-libelle="Contact">Réserver</a>
+      </li>
+    </ul>
+  </div>
+</section>
+<section class="packs" id="packs">
+  <div class="conteneur">
+    <div class="tete-section tete-section--ligne">
+      <h2 data-anime="lignes">Les packs d’accompagnement</h2>
+      <p data-anime>Séances en visio espacées de 1 à 3 semaines, selon vos disponibilités.</p>
+    </div>
+    <figure class="graphe-seance" data-effet="prix-seance" data-visuel>
+      <figcaption>Prix de la séance selon le pack</figcaption>
+      <ul>
+        <li><span class="barre-nom">Séance seule <small>· 1 séance</small></span><span class="barre"><span class="barre-remplie" style="--l:100.0%"></span></span><b data-prix>70&nbsp;€</b></li><li><span class="barre-nom">Pack Vitalité <small>· 3 séances</small></span><span class="barre"><span class="barre-remplie" style="--l:92.9%"></span></span><b data-prix>65&nbsp;€</b></li><li><span class="barre-nom">Pack Sérénité <small>· 6 séances</small></span><span class="barre"><span class="barre-remplie" style="--l:82.9%"></span></span><b data-prix>58&nbsp;€</b></li><li><span class="barre-nom">Pack Premium <small>· 12 séances</small></span><span class="barre"><span class="barre-remplie" style="--l:77.1%"></span></span><b data-prix>54&nbsp;€</b></li>
+      </ul>
+    </figure>
+    <ul class="packs-grille" data-anime="cascade">
+      <li class="pack" id="pack-vitalite">
+        <h3>Pack Vitalité</h3>
+        <p class="pack-duree">3 consultations</p>
+        <p class="pack-prix" data-prix>197&nbsp;€</p>
+        <p class="pack-seance"><b>65&nbsp;€</b> la séance · au lieu de 70 €</p>
+        <p class="pack-pour">Énergie, sommeil et digestion.</p>
+        <a href="/contact?type=pack&amp;pack=vitalite#rendez-vous" class="bouton bouton--contour" data-libelle="Contact">Choisir ce pack</a>
+      </li><li class="pack" id="pack-serenite">
+        <h3>Pack Sérénité</h3>
+        <p class="pack-duree">6 consultations, sur 2 à 3 mois</p>
+        <p class="pack-prix" data-prix>347&nbsp;€</p>
+        <p class="pack-seance"><b>58&nbsp;€</b> la séance · au lieu de 70 €</p>
+        <p class="pack-pour">Stress, équilibre et digestion.</p>
+        <a href="/contact?type=pack&amp;pack=serenite#rendez-vous" class="bouton bouton--contour" data-libelle="Contact">Choisir ce pack</a>
+      </li><li class="pack pack--choisi" id="pack-premium">
+        <p class="pack-badge">Le plus choisi</p>
+        <h3>Pack Premium</h3>
+        <p class="pack-duree">12 consultations, sur 6 mois</p>
+        <p class="pack-prix" data-prix>647&nbsp;€</p>
+        <p class="pack-seance"><b>54&nbsp;€</b> la séance · au lieu de 70 €</p>
+        <p class="pack-pour">Un protocole ajusté en continu. Fiches exclusives incluses.</p>
+        <a href="/contact?type=pack&amp;pack=premium#rendez-vous" class="bouton bouton--contour" data-libelle="Contact">Choisir ce pack</a>
+      </li>
+    </ul>
+  </div>
+</section>
+<section class="cabinet sombre" id="cabinet">
+  <div class="conteneur cabinet-grille">
+    <div class="cabinet-cote">
+      <h2 data-anime="lignes">Au cabinet, à Agadir</h2>
+      <p data-anime>Dans la villa d’Ursula, quartier Taddart. Chaque soin s’intègre dans une démarche naturopathique globale.</p>
+      <figure class="media cabinet-media" data-anime="rideau" style="--cadrage:45% 55%">
+  <picture>
+    <img src="/assets/images/cabinet-agadir-1600.webp" srcset="/assets/images/cabinet-agadir-800.webp 800w, /assets/images/cabinet-agadir-1600.webp 1600w" sizes="(max-width: 860px) 100vw, 38vw" alt="La salle de soins du cabinet d’Agadir" width="1600" height="1200" loading="lazy" decoding="async">
+  </picture>
+</figure>
+    </div>
+    <ul class="soins">
+      <li class="soin" id="bilan-vitalite" data-anime>
+        <div class="soin-tete"><h3>Bilan de vitalité</h3><b data-prix>500 DHS</b></div>
+        <p>Alimentation, sommeil, stress, émotions, arbre de vie. Programme personnalisé rédigé sous 48 h.</p>
+      </li><li class="soin" id="hydrotherapie" data-anime>
+        <div class="soin-tete"><h3>Hydrothérapie du côlon</h3><b data-prix>500 DHS</b></div>
+        <p>Irrigation douce du côlon, intégrée à une démarche naturopathique globale.</p>
+      </li><li class="soin" id="drainage" data-anime>
+        <div class="soin-tete"><h3>Drainage lymphatique, méthode Vodder</h3><b data-prix>400 DHS</b></div>
+        <p>Massage manuel doux.</p>
+        <p class="soin-contre"><strong>Contre-indications :</strong> Contre-indiqué en cas de fièvre ou d’infection aiguë, d’insuffisance cardiaque, de thrombose ou de cancer actif.</p>
+      </li><li class="soin" id="auriculo" data-anime>
+        <div class="soin-tete"><h3>Auriculothérapie laser</h3><b data-prix>1 300 DHS</b></div>
+        <p class="soin-duree">2 séances</p>
+        <p>Stimulation de points de l’oreille par un laser doux (Sedatelec 32 EVO). Proposée pour accompagner l’arrêt du tabac, le stress et le sommeil.</p>
+      </li><li class="soin" id="bol-air" data-anime>
+        <div class="soin-tete"><h3>Bol d’Air Jacquier</h3><b data-prix>300 DHS</b></div>
+        <p>Séance de respiration avec l’huile essentielle d’Orésine.</p>
+      </li><li class="soin" id="physiodetox" data-anime>
+        <div class="soin-tete"><h3>Physiodetox</h3><b data-prix>300 DHS</b></div>
+        <p>Bain de pieds électrolytique.</p>
+      </li><li class="soin" id="miltaled" data-anime>
+        <div class="soin-tete"><h3>Miltaled, photobiomodulation</h3><b data-prix>Sur demande</b></div>
+        <p>Lumière douce appliquée sur la peau.</p>
+        <p class="soin-contre"><strong>Contre-indications :</strong> Contre-indiqué en cas de pacemaker ou de valvules cardiaques métalliques.</p>
+      </li>
+    </ul>
+  </div>
+</section>
+<section class="sejours" id="sejours">
+  <div class="conteneur">
+    <div class="tete-section tete-section--ligne">
+      <h2 data-anime="lignes">Séjours bien-être à Agadir</h2>
+      <p data-anime>Hébergement, consultations et soins au cabinet, dans la villa d’Ursula, face à l’Atlantique.</p>
+    </div>
+    <div class="sejours-grille">
+      <figure class="media sejours-media" data-grok data-fx="parallaxe" data-fx-force="8" style="--cadrage:50% 60%">
+  <picture>
+    <img src="/assets/images/grok/terrasse-ocean-1600.webp" srcset="/assets/images/grok/terrasse-ocean-1024.webp 1024w, /assets/images/grok/terrasse-ocean-1168.webp 1168w, /assets/images/grok/terrasse-ocean-1600.webp 1600w" sizes="(max-width: 860px) 100vw, 56vw" alt="Terrasse d’une villa face à l’océan au coucher du soleil" width="1600" height="900" loading="lazy" decoding="async">
+  </picture><figcaption class="mention-ia">Illustration générée</figcaption>
+</figure>
+      <ul class="sejours-liste" data-anime="cascade">
+        <li id="sejour-detox"><h3>Séjour Détox &amp; Rééquilibrage</h3><p>Consultation initiale et suivi, soins au cabinet (hydrothérapie du côlon, Physiodetox, Miltaled, Bol d’Air Jacquier) et programme alimentaire. Hébergement dans la villa en option.</p><p class="sejour-prix">Sur devis</p></li><li id="sejour-mesure"><h3>Séjour sur mesure</h3><p>Un programme adapté à la durée de votre séjour et à vos objectifs.</p><p class="sejour-prix">Sur devis</p></li>
+        <li class="sejours-action"><a href="/contact?type=sejour#rendez-vous" class="bouton" data-libelle="Contact">Demander un devis</a></li>
+      </ul>
+    </div>
+  </div>
+</section>
+<section class="faq" id="questions">
+  <div class="conteneur faq-grille">
+    <div class="tete-section">
+      <h2 data-anime="lignes">Questions fréquentes</h2>
+      <p class="faq-medecin" data-anime>Complémentaire d’un suivi médical, jamais à sa place.</p>
+    </div>
+    <div class="faq-liste">
+      <details class="faq-item" id="faq-medecin"><summary>La naturopathie remplace-t-elle mon médecin ?</summary><p>Non. Les consultations sont complémentaires d’un suivi médical et d’un traitement : elles ne s’y substituent jamais. Gardez votre médecin informé.</p></details><details class="faq-item" id="faq-commencer"><summary>Par où commencer ?</summary><p>Par l’appel découverte : quinze minutes au téléphone, gratuites et sans engagement, pour faire connaissance et voir si l’accompagnement vous convient.</p></details><details class="faq-item" id="faq-visio"><summary>Comment se passe une consultation en visio ?</summary><p>Par Google Meet ou WhatsApp, depuis chez vous. Le premier rendez-vous dure 1 h 30 : bilan global, recherche des causes, puis un programme personnalisé remis à l’issue de la séance.</p></details><details class="faq-item" id="faq-paiement"><summary>Comment régler une consultation en visio ?</summary><p>En ligne, en euros, par carte bancaire, avant la séance.</p></details><details class="faq-item" id="faq-rythme"><summary>Combien de temps entre deux séances ?</summary><p>De 1 à 3 semaines, selon vos disponibilités et votre programme.</p></details>
+    </div>
+  </div>
+</section>
+<section class="bande-fin" id="appel">
+  <div class="conteneur bande-fin-grille">
+    <div><h2 data-anime="lignes">Vous hésitez entre deux formules ?</h2><p data-anime>C’est exactement l’objet de l’appel découverte.</p></div>
+    <a href="/contact?type=decouverte#rendez-vous" class="bouton" data-libelle="Contact" data-survol="magnetique">Réserver l’appel gratuit</a>
+  </div>
+</section>
+</main>
+<footer class="pied" id="pied">
+  <div class="conteneur pied-grille">
+    <div class="pied-marque">
+      <img src="/assets/images/logo-signature-clair.png" alt="Ursula Pires" width="249" height="252" loading="lazy">
+      <p>Naturopathe · Heilpraktiker<br>Complémentaire d’un suivi médical, jamais à sa place.</p>
+    </div>
+    <div>
+      <p class="pied-titre">Contacts</p>
+      <ul>
+        <li><a href="tel:+33756993232">+33 7 56 99 32 32</a></li>
+        <li><a href="tel:+212602961281">+212 6 02 96 12 81</a></li>
+        <li><a href="mailto:naturopraktiker@gmail.com">naturopraktiker@gmail.com</a></li>
+      </ul>
+      <p class="pied-adresse">Bloc 113 Villa 55, Quartier Taddart, 80000 Agadir, Maroc</p>
+    </div>
+    <nav aria-label="Plan du site">
+      <p class="pied-titre">Plan du site</p>
+      <ul><li><a href="/" data-libelle="Accueil">Accueil</a></li><li><a href="/consultations" data-libelle="Consultations et tarifs" aria-current="page">Consultations et tarifs</a></li><li><a href="/a-propos" data-libelle="À propos">À propos</a></li><li><a href="/ressources" data-libelle="Ressources">Ressources</a></li><li><a href="/contact" data-libelle="Contact">Contact</a></li></ul>
+    </nav>
+    <div>
+      <p class="pied-titre">Réseaux</p>
+      <ul><li><a href="https://www.instagram.com/ursula_naturopathe" target="_blank" rel="noopener" aria-label="Instagram, s’ouvre dans un nouvel onglet">Instagram</a></li><li><a href="https://www.facebook.com/Naturo.praktiker" target="_blank" rel="noopener" aria-label="Facebook, s’ouvre dans un nouvel onglet">Facebook</a></li><li><a href="https://www.youtube.com/@NATUROPRAKTIKER" target="_blank" rel="noopener" aria-label="YouTube, s’ouvre dans un nouvel onglet">YouTube</a></li></ul>
+      <ul><li><a href="#haut" data-sans-transition>Retour en haut</a></li></ul>
+    </div>
+  </div>
+  <div class="conteneur pied-bas"><p>Mentions légales : à compléter · Politique de confidentialité : à compléter</p><p>Maquette de démonstration : formulaires, réservation et panier sont simulés, rien n’est envoyé.</p><p>© Ursula Pires</p></div>
+</footer>
+<div data-barre-fixe>
+  <a class="bouton bouton--contour" href="tel:+33756993232">Appeler</a>
+  <a class="bouton" href="/contact?type=decouverte#rendez-vous" data-libelle="Contact">Appel découverte</a>
+</div>
+</body>
+</html>

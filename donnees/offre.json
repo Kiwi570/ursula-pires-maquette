@@ -1,0 +1,234 @@
+{
+ "decouverte": {
+  "nom": {
+   "fr": "Appel découverte"
+  },
+  "duree": {
+   "fr": "15 min"
+  },
+  "prix": {
+   "fr": "Gratuit"
+  },
+  "format": {
+   "fr": "Par téléphone"
+  }
+ },
+ "visio": [
+  {
+   "id": "bilan",
+   "nom": {
+    "fr": "Bilan naturopathique"
+   },
+   "sous": {
+    "fr": "Première consultation"
+   },
+   "duree": {
+    "fr": "1 h 30"
+   },
+   "prix": {
+    "fr": "70 €"
+   },
+   "texte": {
+    "fr": "Bilan global de votre hygiène de vie, recherche des causes profondes, programme personnalisé remis à l’issue de la séance."
+   }
+  },
+  {
+   "id": "suivi",
+   "nom": {
+    "fr": "Consultation de suivi"
+   },
+   "sous": {
+    "fr": "Les séances suivantes"
+   },
+   "duree": {
+    "fr": "1 h"
+   },
+   "prix": {
+    "fr": "60 €"
+   },
+   "texte": {
+    "fr": "Point sur vos progrès, ajustement du programme, réponses à vos questions."
+   }
+  }
+ ],
+ "packs": [
+  {
+   "id": "vitalite",
+   "nom": {
+    "fr": "Pack Vitalité"
+   },
+   "seances": 3,
+   "prix": 197,
+   "parSeance": 65,
+   "pour": {
+    "fr": "Énergie, sommeil et digestion."
+   },
+   "duree": {
+    "fr": "3 consultations"
+   },
+   "plus": {
+    "fr": ""
+   }
+  },
+  {
+   "id": "serenite",
+   "nom": {
+    "fr": "Pack Sérénité"
+   },
+   "seances": 6,
+   "prix": 347,
+   "parSeance": 58,
+   "pour": {
+    "fr": "Stress, équilibre et digestion."
+   },
+   "duree": {
+    "fr": "6 consultations, sur 2 à 3 mois"
+   },
+   "plus": {
+    "fr": ""
+   }
+  },
+  {
+   "id": "premium",
+   "nom": {
+    "fr": "Pack Premium"
+   },
+   "seances": 12,
+   "prix": 647,
+   "parSeance": 54,
+   "pour": {
+    "fr": "Un protocole ajusté en continu."
+   },
+   "duree": {
+    "fr": "12 consultations, sur 6 mois"
+   },
+   "plus": {
+    "fr": "Fiches exclusives incluses"
+   },
+   "badge": {
+    "fr": "Le plus choisi"
+   }
+  }
+ ],
+ "cabinet": [
+  {
+   "id": "bilan-vitalite",
+   "nom": {
+    "fr": "Bilan de vitalité"
+   },
+   "prix": {
+    "fr": "500 DHS"
+   },
+   "texte": {
+    "fr": "Alimentation, sommeil, stress, émotions, arbre de vie. Programme personnalisé rédigé sous 48 h."
+   }
+  },
+  {
+   "id": "hydrotherapie",
+   "nom": {
+    "fr": "Hydrothérapie du côlon"
+   },
+   "prix": {
+    "fr": "500 DHS"
+   },
+   "texte": {
+    "fr": "Irrigation douce du côlon, intégrée à une démarche naturopathique globale."
+   }
+  },
+  {
+   "id": "drainage",
+   "nom": {
+    "fr": "Drainage lymphatique, méthode Vodder"
+   },
+   "prix": {
+    "fr": "400 DHS"
+   },
+   "texte": {
+    "fr": "Massage manuel doux."
+   },
+   "contre": {
+    "fr": "Contre-indiqué en cas de fièvre ou d’infection aiguë, d’insuffisance cardiaque, de thrombose ou de cancer actif."
+   }
+  },
+  {
+   "id": "auriculo",
+   "nom": {
+    "fr": "Auriculothérapie laser"
+   },
+   "prix": {
+    "fr": "1 300 DHS"
+   },
+   "duree": {
+    "fr": "2 séances"
+   },
+   "texte": {
+    "fr": "Stimulation de points de l’oreille par un laser doux (Sedatelec 32 EVO). Proposée pour accompagner l’arrêt du tabac, le stress et le sommeil."
+   }
+  },
+  {
+   "id": "bol-air",
+   "nom": {
+    "fr": "Bol d’Air Jacquier"
+   },
+   "prix": {
+    "fr": "300 DHS"
+   },
+   "texte": {
+    "fr": "Séance de respiration avec l’huile essentielle d’Orésine."
+   }
+  },
+  {
+   "id": "physiodetox",
+   "nom": {
+    "fr": "Physiodetox"
+   },
+   "prix": {
+    "fr": "300 DHS"
+   },
+   "texte": {
+    "fr": "Bain de pieds électrolytique."
+   }
+  },
+  {
+   "id": "miltaled",
+   "nom": {
+    "fr": "Miltaled, photobiomodulation"
+   },
+   "prix": {
+    "fr": "Sur demande"
+   },
+   "texte": {
+    "fr": "Lumière douce appliquée sur la peau."
+   },
+   "contre": {
+    "fr": "Contre-indiqué en cas de pacemaker ou de valvules cardiaques métalliques."
+   }
+  }
+ ],
+ "sejours": [
+  {
+   "id": "detox",
+   "nom": {
+    "fr": "Séjour Détox & Rééquilibrage"
+   },
+   "texte": {
+    "fr": "Consultation initiale et suivi, soins au cabinet (hydrothérapie du côlon, Physiodetox, Miltaled, Bol d’Air Jacquier) et programme alimentaire. Hébergement dans la villa en option."
+   },
+   "prix": {
+    "fr": "Sur devis"
+   }
+  },
+  {
+   "id": "mesure",
+   "nom": {
+    "fr": "Séjour sur mesure"
+   },
+   "texte": {
+    "fr": "Un programme adapté à la durée de votre séjour et à vos objectifs."
+   },
+   "prix": {
+    "fr": "Sur devis"
+   }
+  }
+ ]
+}

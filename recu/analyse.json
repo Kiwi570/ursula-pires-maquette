@@ -1,0 +1,3634 @@
+{
+  "dossier": "/home/claude/ursula-pires-maquette/recu",
+  "date": "2026-12-03T14:22:21.294Z",
+  "detection": "mesures sharp seulement",
+  "planches": [
+    "planche.jpg",
+    "planche-2.jpg",
+    "planche-3.jpg"
+  ],
+  "legende_planche": "cadre jaune : sujet ; croix rouge : cadrage ; fond rose : à vérifier",
+  "doublons": [
+    {
+      "garder": "ursula-bras-croises-x15.png",
+      "ecarter": "03.gif",
+      "type": "doublon",
+      "distance": 1,
+      "ressemblance": 1
+    },
+    {
+      "garder": "ursula-bras-croises-x15.png",
+      "ecarter": "ursula-bras-croises.png",
+      "type": "doublon",
+      "distance": 1,
+      "ressemblance": 1
+    },
+    {
+      "garder": "ursula-portrait-x15.png",
+      "ecarter": "ballonnements-fatigue-digestion-2.gif",
+      "type": "doublon",
+      "distance": 0,
+      "ressemblance": 1
+    },
+    {
+      "garder": "ursula-portrait-x15.png",
+      "ecarter": "ursula-portrait.png",
+      "type": "doublon",
+      "distance": 0,
+      "ressemblance": 1
+    }
+  ],
+  "images": [
+    {
+      "fichier": "logo.png",
+      "nom": "logo",
+      "drapeau": "logo",
+      "largeur": 500,
+      "hauteur": 500,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "png",
+      "poids": 22506,
+      "transparence": false,
+      "sujet": {
+        "x": 25,
+        "y": 25,
+        "l": 46.9,
+        "h": 53.1,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        48,
+        49
+      ],
+      "cadrage_css": "48% 49%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.81,
+          "ton": "clair",
+          "recouvre_sujet": 0.13
+        },
+        {
+          "cote": "bas",
+          "score": 0.77,
+          "ton": "clair",
+          "recouvre_sujet": 0.18
+        },
+        {
+          "cote": "droite",
+          "score": 0.71,
+          "ton": "clair",
+          "recouvre_sujet": 0.16
+        },
+        {
+          "cote": "gauche",
+          "score": 0.63,
+          "ton": "clair",
+          "recouvre_sujet": 0.2
+        }
+      ],
+      "qualite": {
+        "nettete": 59.6,
+        "bruit": 0.06,
+        "compression": 1,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": null,
+      "empreinte": "02261616161e0600",
+      "drapeaux": [
+        "logo",
+        "calme haut/bas/droite"
+      ]
+    },
+    {
+      "fichier": "ballonnements-fatigue-digestion.png",
+      "nom": "ballonnements-fatigue-digestion",
+      "drapeau": "autre",
+      "largeur": 2000,
+      "hauteur": 890,
+      "ratio": "2.25",
+      "ratio_valeur": 2.247,
+      "orientation": "paysage",
+      "format": "png",
+      "poids": 1894690,
+      "transparence": true,
+      "sujet": {
+        "x": 0,
+        "y": 20,
+        "l": 53.1,
+        "h": 73.3,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        27,
+        54
+      ],
+      "cadrage_css": "27% 54%",
+      "zones_calmes": [
+        {
+          "cote": "droite",
+          "score": 0.71,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "haut",
+          "score": 0.3,
+          "ton": "clair",
+          "recouvre_sujet": 0.23
+        },
+        {
+          "cote": "bas",
+          "score": 0.11,
+          "ton": "clair",
+          "recouvre_sujet": 0.43
+        },
+        {
+          "cote": "gauche",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 0.73
+        }
+      ],
+      "qualite": {
+        "nettete": 64.4,
+        "bruit": 0.5,
+        "compression": 1,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": null,
+      "empreinte": "a1b03a3a5b4b9bfa",
+      "drapeaux": [
+        "autre",
+        "calme droite"
+      ]
+    },
+    {
+      "fichier": "03.gif",
+      "nom": "03",
+      "drapeau": "autre",
+      "largeur": 640,
+      "hauteur": 854,
+      "ratio": "3:4",
+      "ratio_valeur": 0.749,
+      "orientation": "portrait",
+      "format": "gif",
+      "poids": 3357958,
+      "transparence": true,
+      "sujet": {
+        "x": 0,
+        "y": 6.3,
+        "l": 75,
+        "h": 90.6,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        43,
+        44
+      ],
+      "cadrage_css": "43% 44%",
+      "zones_calmes": [
+        {
+          "cote": "droite",
+          "score": 0.38,
+          "ton": "sombre",
+          "recouvre_sujet": 0.34
+        },
+        {
+          "cote": "bas",
+          "score": 0.33,
+          "ton": "sombre",
+          "recouvre_sujet": 0.68
+        },
+        {
+          "cote": "haut",
+          "score": 0.14,
+          "ton": "moyen",
+          "recouvre_sujet": 0.62
+        },
+        {
+          "cote": "gauche",
+          "score": 0.08,
+          "ton": "moyen",
+          "recouvre_sujet": 0.91
+        }
+      ],
+      "qualite": {
+        "nettete": 37.4,
+        "bruit": 3.26,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "640 px de large"
+        ]
+      },
+      "lisible": null,
+      "empreinte": "c696382e6e6c8e38",
+      "doublon_de": {
+        "fichier": "ursula-bras-croises-x15.png",
+        "type": "doublon",
+        "distance": 1,
+        "ressemblance": 1
+      },
+      "drapeaux": [
+        "autre",
+        "petite",
+        "doublon de ursula-bras-croises-x15.png"
+      ]
+    },
+    {
+      "fichier": "ballonnements-fatigue-digestion-2.gif",
+      "nom": "ballonnements-fatigue-digestion-2",
+      "drapeau": "autre",
+      "largeur": 640,
+      "hauteur": 854,
+      "ratio": "3:4",
+      "ratio_valeur": 0.749,
+      "orientation": "portrait",
+      "format": "gif",
+      "poids": 17309835,
+      "transparence": true,
+      "sujet": {
+        "x": 0,
+        "y": 3.1,
+        "l": 100,
+        "h": 96.9,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        51,
+        46
+      ],
+      "cadrage_css": "51% 46%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.2,
+          "ton": "moyen",
+          "recouvre_sujet": 0.91
+        },
+        {
+          "cote": "droite",
+          "score": 0.16,
+          "ton": "sombre",
+          "recouvre_sujet": 0.97
+        },
+        {
+          "cote": "bas",
+          "score": 0.13,
+          "ton": "sombre",
+          "recouvre_sujet": 1
+        },
+        {
+          "cote": "gauche",
+          "score": 0.1,
+          "ton": "sombre",
+          "recouvre_sujet": 0.97
+        }
+      ],
+      "qualite": {
+        "nettete": 31.9,
+        "bruit": 2.31,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "640 px de large"
+        ]
+      },
+      "lisible": null,
+      "empreinte": "e8ceb7b3b2373191",
+      "doublon_de": {
+        "fichier": "ursula-portrait-x15.png",
+        "type": "doublon",
+        "distance": 0,
+        "ressemblance": 1
+      },
+      "drapeaux": [
+        "autre",
+        "petite",
+        "doublon de ursula-portrait-x15.png"
+      ]
+    },
+    {
+      "fichier": "cb-scout5-hdpi.png",
+      "nom": "cb-scout5-hdpi",
+      "drapeau": "autre",
+      "largeur": 430,
+      "hauteur": 1670,
+      "ratio": "0.26",
+      "ratio_valeur": 0.257,
+      "orientation": "portrait",
+      "format": "png",
+      "poids": 104139,
+      "transparence": true,
+      "sujet": {
+        "x": 0,
+        "y": 0,
+        "l": 77.8,
+        "h": 96.9,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        20,
+        43
+      ],
+      "cadrage_css": "20% 43%",
+      "zones_calmes": [
+        {
+          "cote": "droite",
+          "score": 0.7,
+          "ton": "clair",
+          "recouvre_sujet": 0.43
+        },
+        {
+          "cote": "bas",
+          "score": 0.42,
+          "ton": "clair",
+          "recouvre_sujet": 0.71
+        },
+        {
+          "cote": "haut",
+          "score": 0.22,
+          "ton": "clair",
+          "recouvre_sujet": 0.78
+        },
+        {
+          "cote": "gauche",
+          "score": 0,
+          "ton": "clair",
+          "recouvre_sujet": 0.97
+        }
+      ],
+      "qualite": {
+        "nettete": 54.7,
+        "bruit": 0.17,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "430 px de large"
+        ]
+      },
+      "lisible": null,
+      "empreinte": "d7555552d0d0d0d0",
+      "drapeaux": [
+        "autre",
+        "petite",
+        "calme droite"
+      ]
+    },
+    {
+      "fichier": "connectons-nous.webp",
+      "nom": "connectons-nous",
+      "drapeau": "autre",
+      "largeur": 512,
+      "hauteur": 512,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "webp",
+      "poids": 5320,
+      "transparence": false,
+      "sujet": {
+        "x": 53.1,
+        "y": 3.1,
+        "l": 37.5,
+        "h": 43.8,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        72,
+        33
+      ],
+      "cadrage_css": "72% 33%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.98,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "bas",
+          "score": 0.98,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "haut",
+          "score": 0.79,
+          "ton": "clair",
+          "recouvre_sujet": 0.34
+        },
+        {
+          "cote": "droite",
+          "score": 0.73,
+          "ton": "clair",
+          "recouvre_sujet": 0.34
+        }
+      ],
+      "qualite": {
+        "nettete": 5.8,
+        "bruit": 0.09,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "512 px de large",
+          "floue"
+        ]
+      },
+      "lisible": null,
+      "empreinte": "8188070708000202",
+      "drapeaux": [
+        "autre",
+        "petite",
+        "floue",
+        "calme gauche/bas/haut/droite"
+      ]
+    },
+    {
+      "fichier": "connectons-nous-2.webp",
+      "nom": "connectons-nous-2",
+      "drapeau": "autre",
+      "largeur": 512,
+      "hauteur": 512,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "webp",
+      "poids": 11614,
+      "transparence": false,
+      "sujet": {
+        "x": 0,
+        "y": 28.1,
+        "l": 62.5,
+        "h": 50,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        34,
+        53
+      ],
+      "cadrage_css": "34% 53%",
+      "zones_calmes": [
+        {
+          "cote": "droite",
+          "score": 0.94,
+          "ton": "clair",
+          "recouvre_sujet": 0.03
+        },
+        {
+          "cote": "haut",
+          "score": 0.87,
+          "ton": "clair",
+          "recouvre_sujet": 0.12
+        },
+        {
+          "cote": "bas",
+          "score": 0.85,
+          "ton": "clair",
+          "recouvre_sujet": 0.23
+        },
+        {
+          "cote": "gauche",
+          "score": 0.67,
+          "ton": "clair",
+          "recouvre_sujet": 0.5
+        }
+      ],
+      "qualite": {
+        "nettete": 29.6,
+        "bruit": 0.28,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "512 px de large"
+        ]
+      },
+      "lisible": null,
+      "empreinte": "8240628c4ca89200",
+      "drapeaux": [
+        "autre",
+        "petite",
+        "calme droite/haut/bas/gauche"
+      ]
+    },
+    {
+      "fichier": "connectons-nous-3.webp",
+      "nom": "connectons-nous-3",
+      "drapeau": "autre",
+      "largeur": 512,
+      "hauteur": 512,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "webp",
+      "poids": 4718,
+      "transparence": false,
+      "sujet": {
+        "x": 6.3,
+        "y": 0,
+        "l": 18.8,
+        "h": 12.5,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        16,
+        6
+      ],
+      "cadrage_css": "16% 6%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.99,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "droite",
+          "score": 0.98,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "gauche",
+          "score": 0.91,
+          "ton": "clair",
+          "recouvre_sujet": 0.06
+        },
+        {
+          "cote": "haut",
+          "score": 0.89,
+          "ton": "clair",
+          "recouvre_sujet": 0.07
+        }
+      ],
+      "qualite": {
+        "nettete": 3.4,
+        "bruit": 0.09,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "512 px de large",
+          "floue"
+        ]
+      },
+      "lisible": null,
+      "empreinte": "6060304884040201",
+      "drapeaux": [
+        "autre",
+        "petite",
+        "floue",
+        "calme bas/droite/gauche/haut"
+      ]
+    },
+    {
+      "fichier": "connectons-nous-4.webp",
+      "nom": "connectons-nous-4",
+      "drapeau": "autre",
+      "largeur": 512,
+      "hauteur": 512,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "webp",
+      "poids": 3634,
+      "transparence": false,
+      "sujet": {
+        "x": 84.4,
+        "y": 9.4,
+        "l": 15.6,
+        "h": 12.5,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        93,
+        16
+      ],
+      "cadrage_css": "93% 16%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.98,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "bas",
+          "score": 0.98,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "droite",
+          "score": 0.89,
+          "ton": "clair",
+          "recouvre_sujet": 0.05
+        },
+        {
+          "cote": "haut",
+          "score": 0.87,
+          "ton": "clair",
+          "recouvre_sujet": 0.06
+        }
+      ],
+      "qualite": {
+        "nettete": 2.4,
+        "bruit": 0.06,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "512 px de large",
+          "floue"
+        ]
+      },
+      "lisible": null,
+      "empreinte": "4440438020808020",
+      "drapeaux": [
+        "autre",
+        "petite",
+        "floue",
+        "calme gauche/bas/droite/haut"
+      ]
+    },
+    {
+      "fichier": "connectons-nous-5.webp",
+      "nom": "connectons-nous-5",
+      "drapeau": "autre",
+      "largeur": 512,
+      "hauteur": 512,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "webp",
+      "poids": 4740,
+      "transparence": false,
+      "sujet": {
+        "x": 68.8,
+        "y": 12.5,
+        "l": 21.9,
+        "h": 18.8,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        81,
+        22
+      ],
+      "cadrage_css": "81% 22%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.99,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "bas",
+          "score": 0.99,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "droite",
+          "score": 0.88,
+          "ton": "clair",
+          "recouvre_sujet": 0.1
+        },
+        {
+          "cote": "haut",
+          "score": 0.86,
+          "ton": "clair",
+          "recouvre_sujet": 0.12
+        }
+      ],
+      "qualite": {
+        "nettete": 4.6,
+        "bruit": 0.1,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "512 px de large",
+          "floue"
+        ]
+      },
+      "lisible": null,
+      "empreinte": "60711d0f07010103",
+      "drapeaux": [
+        "autre",
+        "petite",
+        "floue",
+        "calme gauche/bas/droite/haut"
+      ]
+    },
+    {
+      "fichier": "connectons-nous-6.webp",
+      "nom": "connectons-nous-6",
+      "drapeau": "autre",
+      "largeur": 512,
+      "hauteur": 512,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "webp",
+      "poids": 4800,
+      "transparence": false,
+      "sujet": {
+        "x": 6.3,
+        "y": 87.5,
+        "l": 25,
+        "h": 9.4,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        19,
+        95
+      ],
+      "cadrage_css": "19% 95%",
+      "zones_calmes": [
+        {
+          "cote": "droite",
+          "score": 0.98,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "haut",
+          "score": 0.98,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "gauche",
+          "score": 0.85,
+          "ton": "clair",
+          "recouvre_sujet": 0.06
+        },
+        {
+          "cote": "bas",
+          "score": 0.83,
+          "ton": "clair",
+          "recouvre_sujet": 0.07
+        }
+      ],
+      "qualite": {
+        "nettete": 2.7,
+        "bruit": 0.08,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "512 px de large",
+          "floue"
+        ]
+      },
+      "lisible": null,
+      "empreinte": "0000804004208060",
+      "drapeaux": [
+        "autre",
+        "petite",
+        "floue",
+        "calme droite/haut/gauche/bas"
+      ]
+    },
+    {
+      "fichier": "connectons-nous-7.webp",
+      "nom": "connectons-nous-7",
+      "drapeau": "autre",
+      "largeur": 512,
+      "hauteur": 512,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "webp",
+      "poids": 2296,
+      "transparence": false,
+      "sujet": {
+        "x": 0,
+        "y": 3.1,
+        "l": 100,
+        "h": 96.9,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        49,
+        70
+      ],
+      "cadrage_css": "49% 70%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.67,
+          "ton": "clair",
+          "recouvre_sujet": 0.91
+        },
+        {
+          "cote": "gauche",
+          "score": 0.65,
+          "ton": "clair",
+          "recouvre_sujet": 0.97
+        },
+        {
+          "cote": "droite",
+          "score": 0.65,
+          "ton": "clair",
+          "recouvre_sujet": 0.97
+        },
+        {
+          "cote": "bas",
+          "score": 0.63,
+          "ton": "clair",
+          "recouvre_sujet": 1
+        }
+      ],
+      "qualite": {
+        "nettete": 2,
+        "bruit": 0.04,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "512 px de large",
+          "floue"
+        ]
+      },
+      "lisible": null,
+      "empreinte": "0200000080403020",
+      "drapeaux": [
+        "autre",
+        "petite",
+        "floue",
+        "calme haut/gauche/droite"
+      ]
+    },
+    {
+      "fichier": "connectons-nous-8.webp",
+      "nom": "connectons-nous-8",
+      "drapeau": "autre",
+      "largeur": 512,
+      "hauteur": 512,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "webp",
+      "poids": 1132,
+      "transparence": false,
+      "sujet": {
+        "x": 75,
+        "y": 0,
+        "l": 25,
+        "h": 46.9,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        86,
+        17
+      ],
+      "cadrage_css": "86% 17%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 1,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "bas",
+          "score": 1,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "haut",
+          "score": 0.89,
+          "ton": "clair",
+          "recouvre_sujet": 0.25
+        },
+        {
+          "cote": "droite",
+          "score": 0.88,
+          "ton": "clair",
+          "recouvre_sujet": 0.29
+        }
+      ],
+      "qualite": {
+        "nettete": 0.9,
+        "bruit": 0.01,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "512 px de large",
+          "floue"
+        ]
+      },
+      "lisible": null,
+      "empreinte": "0206020100000000",
+      "drapeaux": [
+        "autre",
+        "petite",
+        "floue",
+        "calme gauche/bas/haut/droite"
+      ]
+    },
+    {
+      "fichier": "connectons-nous-9.webp",
+      "nom": "connectons-nous-9",
+      "drapeau": "autre",
+      "largeur": 512,
+      "hauteur": 512,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "webp",
+      "poids": 9980,
+      "transparence": false,
+      "sujet": {
+        "x": 59.4,
+        "y": 46.9,
+        "l": 40.6,
+        "h": 37.5,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        79,
+        61
+      ],
+      "cadrage_css": "79% 61%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.96,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "gauche",
+          "score": 0.95,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "bas",
+          "score": 0.78,
+          "ton": "clair",
+          "recouvre_sujet": 0.23
+        },
+        {
+          "cote": "droite",
+          "score": 0.67,
+          "ton": "clair",
+          "recouvre_sujet": 0.38
+        }
+      ],
+      "qualite": {
+        "nettete": 17,
+        "bruit": 0.25,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "512 px de large"
+        ]
+      },
+      "lisible": null,
+      "empreinte": "818686c4e4e77678",
+      "drapeaux": [
+        "autre",
+        "petite",
+        "calme haut/gauche/bas/droite"
+      ]
+    },
+    {
+      "fichier": "connectons-nous-10.webp",
+      "nom": "connectons-nous-10",
+      "drapeau": "autre",
+      "largeur": 512,
+      "hauteur": 512,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "webp",
+      "poids": 12368,
+      "transparence": false,
+      "sujet": {
+        "x": 37.5,
+        "y": 37.5,
+        "l": 56.3,
+        "h": 56.3,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        65,
+        68
+      ],
+      "cadrage_css": "65% 68%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.97,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "gauche",
+          "score": 0.94,
+          "ton": "clair",
+          "recouvre_sujet": 0.04
+        },
+        {
+          "cote": "droite",
+          "score": 0.64,
+          "ton": "clair",
+          "recouvre_sujet": 0.48
+        },
+        {
+          "cote": "bas",
+          "score": 0.59,
+          "ton": "clair",
+          "recouvre_sujet": 0.46
+        }
+      ],
+      "qualite": {
+        "nettete": 35.1,
+        "bruit": 0.26,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "512 px de large"
+        ]
+      },
+      "lisible": null,
+      "empreinte": "8028026654c1830c",
+      "drapeaux": [
+        "autre",
+        "petite",
+        "calme haut/gauche"
+      ]
+    },
+    {
+      "fichier": "connectons-nous-11.webp",
+      "nom": "connectons-nous-11",
+      "drapeau": "autre",
+      "largeur": 512,
+      "hauteur": 512,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "webp",
+      "poids": 4188,
+      "transparence": false,
+      "sujet": {
+        "x": 0,
+        "y": 3.1,
+        "l": 65.6,
+        "h": 96.9,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        31,
+        59
+      ],
+      "cadrage_css": "31% 59%",
+      "zones_calmes": [
+        {
+          "cote": "droite",
+          "score": 0.94,
+          "ton": "clair",
+          "recouvre_sujet": 0.14
+        },
+        {
+          "cote": "haut",
+          "score": 0.77,
+          "ton": "clair",
+          "recouvre_sujet": 0.6
+        },
+        {
+          "cote": "bas",
+          "score": 0.73,
+          "ton": "clair",
+          "recouvre_sujet": 0.66
+        },
+        {
+          "cote": "gauche",
+          "score": 0.62,
+          "ton": "clair",
+          "recouvre_sujet": 0.97
+        }
+      ],
+      "qualite": {
+        "nettete": 3.6,
+        "bruit": 0.11,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "512 px de large",
+          "floue"
+        ]
+      },
+      "lisible": null,
+      "empreinte": "4000201010802010",
+      "drapeaux": [
+        "autre",
+        "petite",
+        "floue",
+        "calme droite/haut/bas"
+      ]
+    },
+    {
+      "fichier": "connectons-nous-12.webp",
+      "nom": "connectons-nous-12",
+      "drapeau": "autre",
+      "largeur": 512,
+      "hauteur": 512,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "webp",
+      "poids": 4564,
+      "transparence": false,
+      "sujet": {
+        "x": 50,
+        "y": 78.1,
+        "l": 28.1,
+        "h": 12.5,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        64,
+        83
+      ],
+      "cadrage_css": "64% 83%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.99,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "gauche",
+          "score": 0.98,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "droite",
+          "score": 0.87,
+          "ton": "clair",
+          "recouvre_sujet": 0.06
+        },
+        {
+          "cote": "bas",
+          "score": 0.8,
+          "ton": "clair",
+          "recouvre_sujet": 0.1
+        }
+      ],
+      "qualite": {
+        "nettete": 2.3,
+        "bruit": 0.07,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "512 px de large",
+          "floue"
+        ]
+      },
+      "lisible": null,
+      "empreinte": "0000004100884346",
+      "drapeaux": [
+        "autre",
+        "petite",
+        "floue",
+        "calme haut/gauche/droite/bas"
+      ]
+    },
+    {
+      "fichier": "connectons-nous-13.webp",
+      "nom": "connectons-nous-13",
+      "drapeau": "autre",
+      "largeur": 512,
+      "hauteur": 512,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "webp",
+      "poids": 6038,
+      "transparence": false,
+      "sujet": {
+        "x": 0,
+        "y": 6.3,
+        "l": 31.3,
+        "h": 93.8,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        15,
+        22
+      ],
+      "cadrage_css": "15% 22%",
+      "zones_calmes": [
+        {
+          "cote": "droite",
+          "score": 0.99,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "bas",
+          "score": 0.84,
+          "ton": "clair",
+          "recouvre_sujet": 0.31
+        },
+        {
+          "cote": "haut",
+          "score": 0.72,
+          "ton": "clair",
+          "recouvre_sujet": 0.26
+        },
+        {
+          "cote": "gauche",
+          "score": 0.55,
+          "ton": "clair",
+          "recouvre_sujet": 0.73
+        }
+      ],
+      "qualite": {
+        "nettete": 13.3,
+        "bruit": 0.11,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "512 px de large"
+        ]
+      },
+      "lisible": null,
+      "empreinte": "61e2020000501080",
+      "drapeaux": [
+        "autre",
+        "petite",
+        "calme droite/bas/haut"
+      ]
+    },
+    {
+      "fichier": "connectons-nous-14.webp",
+      "nom": "connectons-nous-14",
+      "drapeau": "autre",
+      "largeur": 512,
+      "hauteur": 512,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "webp",
+      "poids": 3566,
+      "transparence": false,
+      "sujet": {
+        "x": 0,
+        "y": 3.1,
+        "l": 28.1,
+        "h": 3.1,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        15,
+        5
+      ],
+      "cadrage_css": "15% 5%",
+      "zones_calmes": [
+        {
+          "cote": "droite",
+          "score": 0.99,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "bas",
+          "score": 0.99,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "gauche",
+          "score": 0.9,
+          "ton": "clair",
+          "recouvre_sujet": 0.02
+        },
+        {
+          "cote": "haut",
+          "score": 0.9,
+          "ton": "clair",
+          "recouvre_sujet": 0.02
+        }
+      ],
+      "qualite": {
+        "nettete": 2.4,
+        "bruit": 0.06,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "512 px de large",
+          "floue"
+        ]
+      },
+      "lisible": null,
+      "empreinte": "6408100040c00002",
+      "drapeaux": [
+        "autre",
+        "petite",
+        "floue",
+        "calme droite/bas/gauche/haut"
+      ]
+    },
+    {
+      "fichier": "connectons-nous-15.webp",
+      "nom": "connectons-nous-15",
+      "drapeau": "autre",
+      "largeur": 512,
+      "hauteur": 512,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "webp",
+      "poids": 18994,
+      "transparence": false,
+      "sujet": {
+        "x": 25,
+        "y": 3.1,
+        "l": 65.6,
+        "h": 90.6,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        50,
+        40
+      ],
+      "cadrage_css": "50% 40%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.68,
+          "ton": "clair",
+          "recouvre_sujet": 0.34
+        },
+        {
+          "cote": "bas",
+          "score": 0.59,
+          "ton": "clair",
+          "recouvre_sujet": 0.54
+        },
+        {
+          "cote": "droite",
+          "score": 0.54,
+          "ton": "clair",
+          "recouvre_sujet": 0.69
+        },
+        {
+          "cote": "haut",
+          "score": 0.44,
+          "ton": "clair",
+          "recouvre_sujet": 0.6
+        }
+      ],
+      "qualite": {
+        "nettete": 36.2,
+        "bruit": 0.47,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "512 px de large"
+        ]
+      },
+      "lisible": null,
+      "empreinte": "081b199c188d9611",
+      "drapeaux": [
+        "autre",
+        "petite",
+        "calme gauche"
+      ]
+    },
+    {
+      "fichier": "connectons-nous-16.webp",
+      "nom": "connectons-nous-16",
+      "drapeau": "autre",
+      "largeur": 512,
+      "hauteur": 512,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "webp",
+      "poids": 4984,
+      "transparence": false,
+      "sujet": {
+        "x": 78.1,
+        "y": 21.9,
+        "l": 21.9,
+        "h": 3.1,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        89,
+        23
+      ],
+      "cadrage_css": "89% 23%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.99,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "gauche",
+          "score": 0.97,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "droite",
+          "score": 0.91,
+          "ton": "clair",
+          "recouvre_sujet": 0.02
+        },
+        {
+          "cote": "haut",
+          "score": 0.89,
+          "ton": "clair",
+          "recouvre_sujet": 0.02
+        }
+      ],
+      "qualite": {
+        "nettete": 4.3,
+        "bruit": 0.11,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "512 px de large",
+          "floue"
+        ]
+      },
+      "lisible": null,
+      "empreinte": "90f1386a1b840000",
+      "drapeaux": [
+        "autre",
+        "petite",
+        "floue",
+        "calme bas/gauche/droite/haut"
+      ]
+    },
+    {
+      "fichier": "connectons-nous-17.webp",
+      "nom": "connectons-nous-17",
+      "drapeau": "autre",
+      "largeur": 512,
+      "hauteur": 512,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "webp",
+      "poids": 10064,
+      "transparence": false,
+      "sujet": {
+        "x": 0,
+        "y": 6.3,
+        "l": 43.8,
+        "h": 75,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        19,
+        46
+      ],
+      "cadrage_css": "19% 46%",
+      "zones_calmes": [
+        {
+          "cote": "droite",
+          "score": 0.97,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "bas",
+          "score": 0.8,
+          "ton": "clair",
+          "recouvre_sujet": 0.2
+        },
+        {
+          "cote": "haut",
+          "score": 0.76,
+          "ton": "clair",
+          "recouvre_sujet": 0.36
+        },
+        {
+          "cote": "gauche",
+          "score": 0.55,
+          "ton": "clair",
+          "recouvre_sujet": 0.75
+        }
+      ],
+      "qualite": {
+        "nettete": 14.8,
+        "bruit": 0.25,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "512 px de large"
+        ]
+      },
+      "lisible": null,
+      "empreinte": "b019122004c5c000",
+      "drapeaux": [
+        "autre",
+        "petite",
+        "calme droite/bas/haut"
+      ]
+    },
+    {
+      "fichier": "connectons-nous-18.webp",
+      "nom": "connectons-nous-18",
+      "drapeau": "autre",
+      "largeur": 512,
+      "hauteur": 512,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "webp",
+      "poids": 5714,
+      "transparence": false,
+      "sujet": {
+        "x": 0,
+        "y": 18.8,
+        "l": 9.4,
+        "h": 6.3,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        4,
+        21
+      ],
+      "cadrage_css": "4% 21%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.98,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "droite",
+          "score": 0.95,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "gauche",
+          "score": 0.93,
+          "ton": "clair",
+          "recouvre_sujet": 0.01
+        },
+        {
+          "cote": "haut",
+          "score": 0.91,
+          "ton": "clair",
+          "recouvre_sujet": 0.02
+        }
+      ],
+      "qualite": {
+        "nettete": 3.7,
+        "bruit": 0.15,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "512 px de large",
+          "floue"
+        ]
+      },
+      "lisible": null,
+      "empreinte": "a2c2d88c0e870301",
+      "drapeaux": [
+        "autre",
+        "petite",
+        "floue",
+        "calme bas/droite/gauche/haut"
+      ]
+    },
+    {
+      "fichier": "connectons-nous-19.webp",
+      "nom": "connectons-nous-19",
+      "drapeau": "autre",
+      "largeur": 512,
+      "hauteur": 512,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "webp",
+      "poids": 11418,
+      "transparence": false,
+      "sujet": {
+        "x": 3.1,
+        "y": 75,
+        "l": 96.9,
+        "h": 25,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        84,
+        85
+      ],
+      "cadrage_css": "84% 85%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.95,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "gauche",
+          "score": 0.84,
+          "ton": "clair",
+          "recouvre_sujet": 0.23
+        },
+        {
+          "cote": "droite",
+          "score": 0.71,
+          "ton": "clair",
+          "recouvre_sujet": 0.25
+        },
+        {
+          "cote": "bas",
+          "score": 0.52,
+          "ton": "clair",
+          "recouvre_sujet": 0.69
+        }
+      ],
+      "qualite": {
+        "nettete": 4.7,
+        "bruit": 0.31,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "512 px de large",
+          "floue"
+        ]
+      },
+      "lisible": null,
+      "empreinte": "03430608491200e0",
+      "drapeaux": [
+        "autre",
+        "petite",
+        "floue",
+        "calme haut/gauche/droite"
+      ]
+    },
+    {
+      "fichier": "connectons-nous-20.webp",
+      "nom": "connectons-nous-20",
+      "drapeau": "autre",
+      "largeur": 512,
+      "hauteur": 512,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "webp",
+      "poids": 15336,
+      "transparence": false,
+      "sujet": {
+        "x": 0,
+        "y": 0,
+        "l": 100,
+        "h": 90.6,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        46,
+        42
+      ],
+      "cadrage_css": "46% 42%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.57,
+          "ton": "clair",
+          "recouvre_sujet": 0.73
+        },
+        {
+          "cote": "droite",
+          "score": 0.56,
+          "ton": "clair",
+          "recouvre_sujet": 0.91
+        },
+        {
+          "cote": "gauche",
+          "score": 0.48,
+          "ton": "clair",
+          "recouvre_sujet": 0.91
+        },
+        {
+          "cote": "haut",
+          "score": 0.41,
+          "ton": "clair",
+          "recouvre_sujet": 1
+        }
+      ],
+      "qualite": {
+        "nettete": 34.6,
+        "bruit": 0.34,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "512 px de large"
+        ]
+      },
+      "lisible": null,
+      "empreinte": "700c860d8ea4cdc2",
+      "drapeaux": [
+        "autre",
+        "petite"
+      ]
+    },
+    {
+      "fichier": "connectons-nous-21.webp",
+      "nom": "connectons-nous-21",
+      "drapeau": "autre",
+      "largeur": 512,
+      "hauteur": 512,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "webp",
+      "poids": 22498,
+      "transparence": false,
+      "sujet": {
+        "x": 3.1,
+        "y": 6.3,
+        "l": 96.9,
+        "h": 93.8,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        58,
+        52
+      ],
+      "cadrage_css": "58% 52%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.45,
+          "ton": "clair",
+          "recouvre_sujet": 0.86
+        },
+        {
+          "cote": "haut",
+          "score": 0.44,
+          "ton": "clair",
+          "recouvre_sujet": 0.79
+        },
+        {
+          "cote": "droite",
+          "score": 0.34,
+          "ton": "clair",
+          "recouvre_sujet": 0.94
+        },
+        {
+          "cote": "bas",
+          "score": 0.34,
+          "ton": "clair",
+          "recouvre_sujet": 0.97
+        }
+      ],
+      "qualite": {
+        "nettete": 37.5,
+        "bruit": 0.56,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "512 px de large"
+        ]
+      },
+      "lisible": null,
+      "empreinte": "e89313a5c3753491",
+      "drapeaux": [
+        "autre",
+        "petite"
+      ]
+    },
+    {
+      "fichier": "reservez-rendez-vous-moi.jpg",
+      "nom": "reservez-rendez-vous-moi",
+      "drapeau": "portrait",
+      "largeur": 479,
+      "hauteur": 815,
+      "ratio": "0.59",
+      "ratio_valeur": 0.588,
+      "orientation": "portrait",
+      "format": "jpeg",
+      "poids": 568254,
+      "transparence": false,
+      "sujet": {
+        "x": 0,
+        "y": 3.1,
+        "l": 94.7,
+        "h": 93.8,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        52,
+        43
+      ],
+      "cadrage_css": "52% 43%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.22,
+          "ton": "sombre",
+          "recouvre_sujet": 0.86
+        },
+        {
+          "cote": "gauche",
+          "score": 0.11,
+          "ton": "moyen",
+          "recouvre_sujet": 0.94
+        },
+        {
+          "cote": "droite",
+          "score": 0,
+          "ton": "sombre",
+          "recouvre_sujet": 0.81
+        },
+        {
+          "cote": "haut",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 0.86
+        }
+      ],
+      "qualite": {
+        "nettete": 35.9,
+        "bruit": 3.28,
+        "compression": 1.03,
+        "faible": true,
+        "raisons": [
+          "479 px de large"
+        ]
+      },
+      "lisible": null,
+      "empreinte": "615c16333333531e",
+      "drapeaux": [
+        "portrait",
+        "petite"
+      ]
+    },
+    {
+      "fichier": "portrait-naturel-livre-imprime.png",
+      "nom": "portrait-naturel-livre-imprime",
+      "drapeau": "produit",
+      "largeur": 1410,
+      "hauteur": 2000,
+      "ratio": "0.71",
+      "ratio_valeur": 0.705,
+      "orientation": "portrait",
+      "format": "png",
+      "poids": 1398887,
+      "transparence": false,
+      "sujet": {
+        "x": 0,
+        "y": 0,
+        "l": 95.7,
+        "h": 100,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        48,
+        52
+      ],
+      "cadrage_css": "48% 52%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.18,
+          "ton": "clair",
+          "recouvre_sujet": 0.96
+        },
+        {
+          "cote": "haut",
+          "score": 0.14,
+          "ton": "moyen",
+          "recouvre_sujet": 0.96
+        },
+        {
+          "cote": "gauche",
+          "score": 0.12,
+          "ton": "moyen",
+          "recouvre_sujet": 1
+        },
+        {
+          "cote": "droite",
+          "score": 0.12,
+          "ton": "moyen",
+          "recouvre_sujet": 0.89
+        }
+      ],
+      "qualite": {
+        "nettete": 50.9,
+        "bruit": 0.56,
+        "compression": 1,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": null,
+      "empreinte": "3175f4f1f387878d",
+      "drapeaux": [
+        "produit"
+      ]
+    },
+    {
+      "fichier": "manger-rajeunir-secrets-alimentation.png",
+      "nom": "manger-rajeunir-secrets-alimentation",
+      "drapeau": "produit",
+      "largeur": 2000,
+      "hauteur": 1577,
+      "ratio": "5:4",
+      "ratio_valeur": 1.268,
+      "orientation": "paysage",
+      "format": "png",
+      "poids": 1611965,
+      "transparence": true,
+      "sujet": {
+        "x": 3.1,
+        "y": 3.8,
+        "l": 93.8,
+        "h": 46.2,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        69,
+        34
+      ],
+      "cadrage_css": "69% 34%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.49,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "droite",
+          "score": 0.21,
+          "ton": "clair",
+          "recouvre_sujet": 0.43
+        },
+        {
+          "cote": "gauche",
+          "score": 0.13,
+          "ton": "clair",
+          "recouvre_sujet": 0.43
+        },
+        {
+          "cote": "haut",
+          "score": 0,
+          "ton": "clair",
+          "recouvre_sujet": 0.84
+        }
+      ],
+      "qualite": {
+        "nettete": 92.5,
+        "bruit": 0.38,
+        "compression": 1,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": null,
+      "empreinte": "5b23337372387b7b",
+      "drapeaux": [
+        "produit"
+      ]
+    },
+    {
+      "fichier": "candida-albicans-comprendre-reequilibrer.png",
+      "nom": "candida-albicans-comprendre-reequilibrer",
+      "drapeau": "produit",
+      "largeur": 1768,
+      "hauteur": 1852,
+      "ratio": "0.95",
+      "ratio_valeur": 0.955,
+      "orientation": "carre",
+      "format": "png",
+      "poids": 660888,
+      "transparence": true,
+      "sujet": {
+        "x": 0,
+        "y": 0,
+        "l": 96.8,
+        "h": 100,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        49,
+        49
+      ],
+      "cadrage_css": "49% 49%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.37,
+          "ton": "sombre",
+          "recouvre_sujet": 0.97
+        },
+        {
+          "cote": "droite",
+          "score": 0.27,
+          "ton": "moyen",
+          "recouvre_sujet": 0.92
+        },
+        {
+          "cote": "gauche",
+          "score": 0.18,
+          "ton": "moyen",
+          "recouvre_sujet": 1
+        },
+        {
+          "cote": "bas",
+          "score": 0.17,
+          "ton": "clair",
+          "recouvre_sujet": 0.97
+        }
+      ],
+      "qualite": {
+        "nettete": 44.9,
+        "bruit": 0.16,
+        "compression": 1,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": null,
+      "empreinte": "b3b3c9330e8e320e",
+      "drapeaux": [
+        "produit"
+      ]
+    },
+    {
+      "fichier": "portrait-naturel-livre-imprime-2.png",
+      "nom": "portrait-naturel-livre-imprime-2",
+      "drapeau": "produit",
+      "largeur": 1260,
+      "hauteur": 1764,
+      "ratio": "0.71",
+      "ratio_valeur": 0.714,
+      "orientation": "portrait",
+      "format": "png",
+      "poids": 276329,
+      "transparence": true,
+      "sujet": {
+        "x": 13,
+        "y": 6.3,
+        "l": 69.6,
+        "h": 75,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        41,
+        48
+      ],
+      "cadrage_css": "41% 48%",
+      "zones_calmes": [
+        {
+          "cote": "droite",
+          "score": 0.66,
+          "ton": "clair",
+          "recouvre_sujet": 0.42
+        },
+        {
+          "cote": "bas",
+          "score": 0.57,
+          "ton": "clair",
+          "recouvre_sujet": 0.32
+        },
+        {
+          "cote": "haut",
+          "score": 0.46,
+          "ton": "clair",
+          "recouvre_sujet": 0.57
+        },
+        {
+          "cote": "gauche",
+          "score": 0.33,
+          "ton": "clair",
+          "recouvre_sujet": 0.51
+        }
+      ],
+      "qualite": {
+        "nettete": 95.2,
+        "bruit": 0.16,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "1260 px de large"
+        ]
+      },
+      "lisible": null,
+      "empreinte": "4c2a1f0f0f0e1e88",
+      "drapeaux": [
+        "produit",
+        "petite",
+        "calme droite"
+      ]
+    },
+    {
+      "fichier": "manger-rajeunir-secrets-alimentation-2.png",
+      "nom": "manger-rajeunir-secrets-alimentation-2",
+      "drapeau": "produit",
+      "largeur": 1080,
+      "hauteur": 1350,
+      "ratio": "4:5",
+      "ratio_valeur": 0.8,
+      "orientation": "portrait",
+      "format": "png",
+      "poids": 1290251,
+      "transparence": false,
+      "sujet": {
+        "x": 15.4,
+        "y": 6.3,
+        "l": 73.1,
+        "h": 84.4,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        57,
+        38
+      ],
+      "cadrage_css": "57% 38%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.35,
+          "ton": "clair",
+          "recouvre_sujet": 0.54
+        },
+        {
+          "cote": "droite",
+          "score": 0.32,
+          "ton": "clair",
+          "recouvre_sujet": 0.6
+        },
+        {
+          "cote": "gauche",
+          "score": 0.31,
+          "ton": "clair",
+          "recouvre_sujet": 0.52
+        },
+        {
+          "cote": "haut",
+          "score": 0.26,
+          "ton": "clair",
+          "recouvre_sujet": 0.6
+        }
+      ],
+      "qualite": {
+        "nettete": 18.5,
+        "bruit": 0.56,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "1080 px de large"
+        ]
+      },
+      "lisible": null,
+      "empreinte": "9383913b2ebcd0ca",
+      "drapeaux": [
+        "produit",
+        "petite"
+      ]
+    },
+    {
+      "fichier": "pack-premium.webp",
+      "nom": "pack-premium",
+      "drapeau": "produit",
+      "largeur": 1024,
+      "hauteur": 1024,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "webp",
+      "poids": 53280,
+      "transparence": false,
+      "sujet": {
+        "x": 3.1,
+        "y": 3.1,
+        "l": 81.3,
+        "h": 93.8,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        50,
+        46
+      ],
+      "cadrage_css": "50% 46%",
+      "zones_calmes": [
+        {
+          "cote": "droite",
+          "score": 0.42,
+          "ton": "clair",
+          "recouvre_sujet": 0.57
+        },
+        {
+          "cote": "haut",
+          "score": 0.33,
+          "ton": "moyen",
+          "recouvre_sujet": 0.74
+        },
+        {
+          "cote": "gauche",
+          "score": 0.31,
+          "ton": "moyen",
+          "recouvre_sujet": 0.87
+        },
+        {
+          "cote": "bas",
+          "score": 0.24,
+          "ton": "moyen",
+          "recouvre_sujet": 0.74
+        }
+      ],
+      "qualite": {
+        "nettete": 19.9,
+        "bruit": 0.45,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "1024 px de large"
+        ]
+      },
+      "lisible": null,
+      "empreinte": "ccd6d2decce8b4b4",
+      "drapeaux": [
+        "produit",
+        "petite"
+      ]
+    },
+    {
+      "fichier": "pack-serenite.webp",
+      "nom": "pack-serenite",
+      "drapeau": "produit",
+      "largeur": 1024,
+      "hauteur": 1024,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "webp",
+      "poids": 128294,
+      "transparence": false,
+      "sujet": {
+        "x": 0,
+        "y": 0,
+        "l": 100,
+        "h": 100,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        54,
+        35
+      ],
+      "cadrage_css": "54% 35%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.22,
+          "ton": "moyen",
+          "recouvre_sujet": 1
+        },
+        {
+          "cote": "gauche",
+          "score": 0.18,
+          "ton": "moyen",
+          "recouvre_sujet": 1
+        },
+        {
+          "cote": "droite",
+          "score": 0.1,
+          "ton": "moyen",
+          "recouvre_sujet": 1
+        },
+        {
+          "cote": "haut",
+          "score": 0.1,
+          "ton": "moyen",
+          "recouvre_sujet": 1
+        }
+      ],
+      "qualite": {
+        "nettete": 36.5,
+        "bruit": 1.26,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "1024 px de large"
+        ]
+      },
+      "lisible": null,
+      "empreinte": "ced6f890d4dca8a2",
+      "drapeaux": [
+        "produit",
+        "petite"
+      ]
+    },
+    {
+      "fichier": "pack-vitalite.webp",
+      "nom": "pack-vitalite",
+      "drapeau": "produit",
+      "largeur": 1024,
+      "hauteur": 1024,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "webp",
+      "poids": 72324,
+      "transparence": false,
+      "sujet": {
+        "x": 12.5,
+        "y": 3.1,
+        "l": 78.1,
+        "h": 93.8,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        45,
+        44
+      ],
+      "cadrage_css": "45% 44%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.45,
+          "ton": "moyen",
+          "recouvre_sujet": 0.71
+        },
+        {
+          "cote": "droite",
+          "score": 0.33,
+          "ton": "moyen",
+          "recouvre_sujet": 0.72
+        },
+        {
+          "cote": "gauche",
+          "score": 0.31,
+          "ton": "moyen",
+          "recouvre_sujet": 0.64
+        },
+        {
+          "cote": "haut",
+          "score": 0.17,
+          "ton": "moyen",
+          "recouvre_sujet": 0.71
+        }
+      ],
+      "qualite": {
+        "nettete": 25,
+        "bruit": 0.55,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "1024 px de large"
+        ]
+      },
+      "lisible": null,
+      "empreinte": "cc959416132ebebf",
+      "drapeaux": [
+        "produit",
+        "petite"
+      ]
+    },
+    {
+      "fichier": "boutique-naturopathie-guides-packs.png",
+      "nom": "boutique-naturopathie-guides-packs",
+      "drapeau": "produit",
+      "largeur": 1000,
+      "hauteur": 600,
+      "ratio": "1.67",
+      "ratio_valeur": 1.667,
+      "orientation": "paysage",
+      "format": "png",
+      "poids": 26926,
+      "transparence": false,
+      "sujet": {
+        "x": 0,
+        "y": 0,
+        "l": 100,
+        "h": 95,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        58,
+        48
+      ],
+      "cadrage_css": "58% 48%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.23,
+          "ton": "moyen",
+          "recouvre_sujet": 1
+        },
+        {
+          "cote": "droite",
+          "score": 0.22,
+          "ton": "clair",
+          "recouvre_sujet": 0.95
+        },
+        {
+          "cote": "bas",
+          "score": 0.15,
+          "ton": "moyen",
+          "recouvre_sujet": 0.86
+        },
+        {
+          "cote": "gauche",
+          "score": 0.04,
+          "ton": "sombre",
+          "recouvre_sujet": 0.95
+        }
+      ],
+      "qualite": {
+        "nettete": 55.9,
+        "bruit": 0.09,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "1000 px de large"
+        ]
+      },
+      "lisible": null,
+      "empreinte": "6e4e2f2d0d4e0e0e",
+      "drapeaux": [
+        "produit",
+        "petite"
+      ]
+    },
+    {
+      "fichier": "propos-moi.png",
+      "nom": "propos-moi",
+      "drapeau": "portrait",
+      "largeur": 1478,
+      "hauteur": 1312,
+      "ratio": "1.13",
+      "ratio_valeur": 1.127,
+      "orientation": "paysage",
+      "format": "png",
+      "poids": 2283275,
+      "transparence": true,
+      "sujet": {
+        "x": 3.1,
+        "y": 3.4,
+        "l": 93.8,
+        "h": 89.7,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        54,
+        47
+      ],
+      "cadrage_css": "54% 47%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.09,
+          "ton": "clair",
+          "recouvre_sujet": 0.75
+        },
+        {
+          "cote": "gauche",
+          "score": 0,
+          "ton": "clair",
+          "recouvre_sujet": 0.83
+        },
+        {
+          "cote": "droite",
+          "score": 0,
+          "ton": "clair",
+          "recouvre_sujet": 0.83
+        },
+        {
+          "cote": "haut",
+          "score": 0,
+          "ton": "clair",
+          "recouvre_sujet": 0.85
+        }
+      ],
+      "qualite": {
+        "nettete": 32.9,
+        "bruit": 1.27,
+        "compression": 1,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": null,
+      "empreinte": "121f272763630f6c",
+      "drapeaux": [
+        "portrait"
+      ]
+    },
+    {
+      "fichier": "propos-moi-2.png",
+      "nom": "propos-moi-2",
+      "drapeau": "portrait",
+      "largeur": 1080,
+      "hauteur": 1350,
+      "ratio": "4:5",
+      "ratio_valeur": 0.8,
+      "orientation": "portrait",
+      "format": "png",
+      "poids": 1046096,
+      "transparence": false,
+      "sujet": {
+        "x": 3.8,
+        "y": 3.1,
+        "l": 92.3,
+        "h": 93.8,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        52,
+        52
+      ],
+      "cadrage_css": "52% 52%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.23,
+          "ton": "clair",
+          "recouvre_sujet": 0.84
+        },
+        {
+          "cote": "droite",
+          "score": 0.11,
+          "ton": "clair",
+          "recouvre_sujet": 0.85
+        },
+        {
+          "cote": "gauche",
+          "score": 0.1,
+          "ton": "clair",
+          "recouvre_sujet": 0.85
+        },
+        {
+          "cote": "bas",
+          "score": 0.04,
+          "ton": "moyen",
+          "recouvre_sujet": 0.84
+        }
+      ],
+      "qualite": {
+        "nettete": 14.4,
+        "bruit": 0.44,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "1080 px de large"
+        ]
+      },
+      "lisible": null,
+      "empreinte": "0d06333373252f43",
+      "drapeaux": [
+        "portrait",
+        "petite"
+      ]
+    },
+    {
+      "fichier": "consultations-naturopathie-visio-ursula.jpg",
+      "nom": "consultations-naturopathie-visio-ursula",
+      "drapeau": "produit",
+      "largeur": 1500,
+      "hauteur": 2000,
+      "ratio": "3:4",
+      "ratio_valeur": 0.75,
+      "orientation": "portrait",
+      "format": "jpeg",
+      "poids": 629061,
+      "transparence": false,
+      "sujet": {
+        "x": 0,
+        "y": 3.1,
+        "l": 100,
+        "h": 96.9,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        47,
+        56
+      ],
+      "cadrage_css": "47% 56%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 0.97
+        },
+        {
+          "cote": "droite",
+          "score": 0,
+          "ton": "clair",
+          "recouvre_sujet": 0.97
+        },
+        {
+          "cote": "haut",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 0.91
+        },
+        {
+          "cote": "bas",
+          "score": 0,
+          "ton": "clair",
+          "recouvre_sujet": 1
+        }
+      ],
+      "qualite": {
+        "nettete": 61.2,
+        "bruit": 1.11,
+        "compression": 0.96,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": null,
+      "empreinte": "9c1d09882a748c3e",
+      "drapeaux": [
+        "produit"
+      ]
+    },
+    {
+      "fichier": "consultations-naturopathie-visio-ursula-2.png",
+      "nom": "consultations-naturopathie-visio-ursula-2",
+      "drapeau": "produit",
+      "largeur": 2000,
+      "hauteur": 1500,
+      "ratio": "4:3",
+      "ratio_valeur": 1.333,
+      "orientation": "paysage",
+      "format": "png",
+      "poids": 4863166,
+      "transparence": false,
+      "sujet": {
+        "x": 3.1,
+        "y": 4.2,
+        "l": 93.8,
+        "h": 95.8,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        64,
+        60
+      ],
+      "cadrage_css": "64% 60%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.26,
+          "ton": "moyen",
+          "recouvre_sujet": 0.83
+        },
+        {
+          "cote": "gauche",
+          "score": 0.23,
+          "ton": "moyen",
+          "recouvre_sujet": 0.88
+        },
+        {
+          "cote": "bas",
+          "score": 0.05,
+          "ton": "moyen",
+          "recouvre_sujet": 0.94
+        },
+        {
+          "cote": "droite",
+          "score": 0.01,
+          "ton": "moyen",
+          "recouvre_sujet": 0.88
+        }
+      ],
+      "qualite": {
+        "nettete": 43.4,
+        "bruit": 1.97,
+        "compression": 1,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": null,
+      "empreinte": "311ede9ab6ce9e36",
+      "drapeaux": [
+        "produit"
+      ]
+    },
+    {
+      "fichier": "bol-air-jacquier.png",
+      "nom": "bol-air-jacquier",
+      "drapeau": "produit",
+      "largeur": 1500,
+      "hauteur": 2000,
+      "ratio": "3:4",
+      "ratio_valeur": 0.75,
+      "orientation": "portrait",
+      "format": "png",
+      "poids": 6246944,
+      "transparence": false,
+      "sujet": {
+        "x": 4.2,
+        "y": 0,
+        "l": 87.5,
+        "h": 100,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        50,
+        57
+      ],
+      "cadrage_css": "50% 57%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.19,
+          "ton": "moyen",
+          "recouvre_sujet": 0.88
+        },
+        {
+          "cote": "gauche",
+          "score": 0.1,
+          "ton": "moyen",
+          "recouvre_sujet": 0.89
+        },
+        {
+          "cote": "droite",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 0.79
+        },
+        {
+          "cote": "bas",
+          "score": 0,
+          "ton": "sombre",
+          "recouvre_sujet": 0.88
+        }
+      ],
+      "qualite": {
+        "nettete": 61.1,
+        "bruit": 1.9,
+        "compression": 1,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": null,
+      "empreinte": "2a1c3a20c3e87c5c",
+      "drapeaux": [
+        "produit"
+      ]
+    },
+    {
+      "fichier": "consultations-naturopathie-visio-ursula-3.jpg",
+      "nom": "consultations-naturopathie-visio-ursula-3",
+      "drapeau": "produit",
+      "largeur": 1500,
+      "hauteur": 2000,
+      "ratio": "3:4",
+      "ratio_valeur": 0.75,
+      "orientation": "portrait",
+      "format": "jpeg",
+      "poids": 359856,
+      "transparence": false,
+      "sujet": {
+        "x": 0,
+        "y": 3.1,
+        "l": 100,
+        "h": 96.9,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        46,
+        56
+      ],
+      "cadrage_css": "46% 56%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.05,
+          "ton": "moyen",
+          "recouvre_sujet": 0.91
+        },
+        {
+          "cote": "gauche",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 0.97
+        },
+        {
+          "cote": "droite",
+          "score": 0,
+          "ton": "clair",
+          "recouvre_sujet": 0.97
+        },
+        {
+          "cote": "bas",
+          "score": 0,
+          "ton": "clair",
+          "recouvre_sujet": 1
+        }
+      ],
+      "qualite": {
+        "nettete": 21.9,
+        "bruit": 0.43,
+        "compression": 1.03,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": null,
+      "empreinte": "f95e0d090a3c648e",
+      "drapeaux": [
+        "produit"
+      ]
+    },
+    {
+      "fichier": "consultations-naturopathie-visio-ursula-4.jpg",
+      "nom": "consultations-naturopathie-visio-ursula-4",
+      "drapeau": "produit",
+      "largeur": 1186,
+      "hauteur": 2000,
+      "ratio": "0.59",
+      "ratio_valeur": 0.593,
+      "orientation": "portrait",
+      "format": "jpeg",
+      "poids": 279737,
+      "transparence": false,
+      "sujet": {
+        "x": 5.3,
+        "y": 3.1,
+        "l": 94.7,
+        "h": 68.8,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        43,
+        49
+      ],
+      "cadrage_css": "43% 49%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.5,
+          "ton": "sombre",
+          "recouvre_sujet": 0.19
+        },
+        {
+          "cote": "haut",
+          "score": 0.32,
+          "ton": "moyen",
+          "recouvre_sujet": 0.86
+        },
+        {
+          "cote": "gauche",
+          "score": 0.26,
+          "ton": "moyen",
+          "recouvre_sujet": 0.6
+        },
+        {
+          "cote": "droite",
+          "score": 0.22,
+          "ton": "moyen",
+          "recouvre_sujet": 0.69
+        }
+      ],
+      "qualite": {
+        "nettete": 16.4,
+        "bruit": 0.49,
+        "compression": 0.95,
+        "faible": true,
+        "raisons": [
+          "1186 px de large"
+        ]
+      },
+      "lisible": null,
+      "empreinte": "d6d11781e173373f",
+      "drapeaux": [
+        "produit",
+        "petite"
+      ]
+    },
+    {
+      "fichier": "consultations-naturopathie-visio-ursula-5.png",
+      "nom": "consultations-naturopathie-visio-ursula-5",
+      "drapeau": "produit",
+      "largeur": 1080,
+      "hauteur": 1350,
+      "ratio": "4:5",
+      "ratio_valeur": 0.8,
+      "orientation": "portrait",
+      "format": "png",
+      "poids": 1066377,
+      "transparence": false,
+      "sujet": {
+        "x": 3.8,
+        "y": 12.5,
+        "l": 73.1,
+        "h": 59.4,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        59,
+        51
+      ],
+      "cadrage_css": "59% 51%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.63,
+          "ton": "clair",
+          "recouvre_sujet": 0.14
+        },
+        {
+          "cote": "haut",
+          "score": 0.6,
+          "ton": "clair",
+          "recouvre_sujet": 0.47
+        },
+        {
+          "cote": "gauche",
+          "score": 0.56,
+          "ton": "clair",
+          "recouvre_sujet": 0.54
+        },
+        {
+          "cote": "droite",
+          "score": 0.56,
+          "ton": "clair",
+          "recouvre_sujet": 0.25
+        }
+      ],
+      "qualite": {
+        "nettete": 7.8,
+        "bruit": 0.32,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "1080 px de large"
+        ]
+      },
+      "lisible": null,
+      "empreinte": "49862645434b6d2d",
+      "drapeaux": [
+        "produit",
+        "petite"
+      ]
+    },
+    {
+      "fichier": "consultations-naturopathie-visio-ursula-6.png",
+      "nom": "consultations-naturopathie-visio-ursula-6",
+      "drapeau": "produit",
+      "largeur": 1049,
+      "hauteur": 1049,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "png",
+      "poids": 1656240,
+      "transparence": false,
+      "sujet": {
+        "x": 0,
+        "y": 0,
+        "l": 100,
+        "h": 90.6,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        56,
+        39
+      ],
+      "cadrage_css": "56% 39%",
+      "zones_calmes": [
+        {
+          "cote": "droite",
+          "score": 0.25,
+          "ton": "sombre",
+          "recouvre_sujet": 0.91
+        },
+        {
+          "cote": "bas",
+          "score": 0.25,
+          "ton": "moyen",
+          "recouvre_sujet": 0.73
+        },
+        {
+          "cote": "gauche",
+          "score": 0.19,
+          "ton": "clair",
+          "recouvre_sujet": 0.91
+        },
+        {
+          "cote": "haut",
+          "score": 0.19,
+          "ton": "moyen",
+          "recouvre_sujet": 1
+        }
+      ],
+      "qualite": {
+        "nettete": 20.8,
+        "bruit": 2.47,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "1049 px de large"
+        ]
+      },
+      "lisible": null,
+      "empreinte": "92c2c9c1e1f0e820",
+      "drapeaux": [
+        "produit",
+        "petite"
+      ]
+    },
+    {
+      "fichier": "consultations-naturopathie-visio-ursula-7.png",
+      "nom": "consultations-naturopathie-visio-ursula-7",
+      "drapeau": "produit",
+      "largeur": 1344,
+      "hauteur": 768,
+      "ratio": "16:9",
+      "ratio_valeur": 1.75,
+      "orientation": "paysage",
+      "format": "png",
+      "poids": 3098406,
+      "transparence": false,
+      "sujet": {
+        "x": 0,
+        "y": 0,
+        "l": 100,
+        "h": 94.7,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        51,
+        51
+      ],
+      "cadrage_css": "51% 51%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.01,
+          "ton": "sombre",
+          "recouvre_sujet": 0.95
+        },
+        {
+          "cote": "droite",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 0.95
+        },
+        {
+          "cote": "haut",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 1
+        },
+        {
+          "cote": "bas",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 0.85
+        }
+      ],
+      "qualite": {
+        "nettete": 21.7,
+        "bruit": 0.52,
+        "compression": 1,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": null,
+      "empreinte": "7d79b97bd8d8e4f8",
+      "drapeaux": [
+        "produit"
+      ]
+    },
+    {
+      "fichier": "bain-pieds-electrolytique-detoxinant.jpg",
+      "nom": "bain-pieds-electrolytique-detoxinant",
+      "drapeau": "produit",
+      "largeur": 768,
+      "hauteur": 1024,
+      "ratio": "3:4",
+      "ratio_valeur": 0.75,
+      "orientation": "portrait",
+      "format": "jpeg",
+      "poids": 106560,
+      "transparence": false,
+      "sujet": {
+        "x": 4.2,
+        "y": 6.3,
+        "l": 95.8,
+        "h": 81.3,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        62,
+        52
+      ],
+      "cadrage_css": "62% 52%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.41,
+          "ton": "clair",
+          "recouvre_sujet": 0.73
+        },
+        {
+          "cote": "bas",
+          "score": 0.32,
+          "ton": "moyen",
+          "recouvre_sujet": 0.62
+        },
+        {
+          "cote": "haut",
+          "score": 0.24,
+          "ton": "moyen",
+          "recouvre_sujet": 0.79
+        },
+        {
+          "cote": "droite",
+          "score": 0.17,
+          "ton": "moyen",
+          "recouvre_sujet": 0.81
+        }
+      ],
+      "qualite": {
+        "nettete": 36.2,
+        "bruit": 1.42,
+        "compression": 1.2,
+        "faible": true,
+        "raisons": [
+          "768 px de large"
+        ]
+      },
+      "lisible": null,
+      "empreinte": "02b6f3e7861b1b78",
+      "drapeaux": [
+        "produit",
+        "petite"
+      ]
+    },
+    {
+      "fichier": "seance-mini-quantum-bio.jpg",
+      "nom": "seance-mini-quantum-bio",
+      "drapeau": "produit",
+      "largeur": 768,
+      "hauteur": 1024,
+      "ratio": "3:4",
+      "ratio_valeur": 0.75,
+      "orientation": "portrait",
+      "format": "jpeg",
+      "poids": 104594,
+      "transparence": false,
+      "sujet": {
+        "x": 0,
+        "y": 0,
+        "l": 100,
+        "h": 93.8,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        51,
+        42
+      ],
+      "cadrage_css": "51% 42%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.25,
+          "ton": "moyen",
+          "recouvre_sujet": 0.82
+        },
+        {
+          "cote": "droite",
+          "score": 0.15,
+          "ton": "moyen",
+          "recouvre_sujet": 0.94
+        },
+        {
+          "cote": "gauche",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 0.94
+        },
+        {
+          "cote": "haut",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 1
+        }
+      ],
+      "qualite": {
+        "nettete": 51.4,
+        "bruit": 0.98,
+        "compression": 1.23,
+        "faible": true,
+        "raisons": [
+          "768 px de large"
+        ]
+      },
+      "lisible": null,
+      "empreinte": "1d1f7bc9ed5cc90d",
+      "drapeaux": [
+        "produit",
+        "petite"
+      ]
+    },
+    {
+      "fichier": "consultations-naturopathie-visio-ursula-8.png",
+      "nom": "consultations-naturopathie-visio-ursula-8",
+      "drapeau": "produit",
+      "largeur": 1024,
+      "hauteur": 768,
+      "ratio": "4:3",
+      "ratio_valeur": 1.333,
+      "orientation": "paysage",
+      "format": "png",
+      "poids": 2360909,
+      "transparence": false,
+      "sujet": {
+        "x": 0,
+        "y": 0,
+        "l": 100,
+        "h": 100,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        56,
+        38
+      ],
+      "cadrage_css": "56% 38%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.07,
+          "ton": "moyen",
+          "recouvre_sujet": 1
+        },
+        {
+          "cote": "bas",
+          "score": 0.02,
+          "ton": "moyen",
+          "recouvre_sujet": 1
+        },
+        {
+          "cote": "haut",
+          "score": 0.01,
+          "ton": "moyen",
+          "recouvre_sujet": 1
+        },
+        {
+          "cote": "droite",
+          "score": 0,
+          "ton": "clair",
+          "recouvre_sujet": 1
+        }
+      ],
+      "qualite": {
+        "nettete": 16.1,
+        "bruit": 0.59,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "1024 px de large"
+        ]
+      },
+      "lisible": null,
+      "empreinte": "6ccdddafc7c4ecec",
+      "drapeaux": [
+        "produit",
+        "petite"
+      ]
+    },
+    {
+      "fichier": "ursula-bras-croises-x15.png",
+      "nom": "ursula-bras-croises-x15",
+      "drapeau": null,
+      "largeur": 960,
+      "hauteur": 1281,
+      "ratio": "3:4",
+      "ratio_valeur": 0.749,
+      "orientation": "portrait",
+      "format": "png",
+      "poids": 2906251,
+      "transparence": true,
+      "sujet": {
+        "x": 0,
+        "y": 3.1,
+        "l": 75,
+        "h": 93.8,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        43,
+        45
+      ],
+      "cadrage_css": "43% 45%",
+      "zones_calmes": [
+        {
+          "cote": "droite",
+          "score": 0.38,
+          "ton": "moyen",
+          "recouvre_sujet": 0.35
+        },
+        {
+          "cote": "bas",
+          "score": 0.32,
+          "ton": "sombre",
+          "recouvre_sujet": 0.68
+        },
+        {
+          "cote": "haut",
+          "score": 0.11,
+          "ton": "moyen",
+          "recouvre_sujet": 0.68
+        },
+        {
+          "cote": "gauche",
+          "score": 0.07,
+          "ton": "moyen",
+          "recouvre_sujet": 0.94
+        }
+      ],
+      "qualite": {
+        "nettete": 25.2,
+        "bruit": 1.69,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "960 px de large"
+        ]
+      },
+      "lisible": null,
+      "empreinte": "c696382c6e6c8e38",
+      "drapeaux": [
+        "petite"
+      ]
+    },
+    {
+      "fichier": "ursula-bras-croises.png",
+      "nom": "ursula-bras-croises",
+      "drapeau": null,
+      "largeur": 640,
+      "hauteur": 854,
+      "ratio": "3:4",
+      "ratio_valeur": 0.749,
+      "orientation": "portrait",
+      "format": "png",
+      "poids": 398828,
+      "transparence": true,
+      "sujet": {
+        "x": 0,
+        "y": 3.1,
+        "l": 75,
+        "h": 93.8,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        43,
+        44
+      ],
+      "cadrage_css": "43% 44%",
+      "zones_calmes": [
+        {
+          "cote": "droite",
+          "score": 0.38,
+          "ton": "sombre",
+          "recouvre_sujet": 0.35
+        },
+        {
+          "cote": "bas",
+          "score": 0.32,
+          "ton": "sombre",
+          "recouvre_sujet": 0.68
+        },
+        {
+          "cote": "haut",
+          "score": 0.11,
+          "ton": "moyen",
+          "recouvre_sujet": 0.68
+        },
+        {
+          "cote": "gauche",
+          "score": 0.07,
+          "ton": "moyen",
+          "recouvre_sujet": 0.94
+        }
+      ],
+      "qualite": {
+        "nettete": 37.4,
+        "bruit": 3.3,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "640 px de large"
+        ]
+      },
+      "lisible": null,
+      "empreinte": "c696382e6e6c8e38",
+      "doublon_de": {
+        "fichier": "ursula-bras-croises-x15.png",
+        "type": "doublon",
+        "distance": 1,
+        "ressemblance": 1
+      },
+      "drapeaux": [
+        "petite",
+        "doublon de ursula-bras-croises-x15.png"
+      ]
+    },
+    {
+      "fichier": "ursula-portrait-x15.png",
+      "nom": "ursula-portrait-x15",
+      "drapeau": null,
+      "largeur": 960,
+      "hauteur": 1281,
+      "ratio": "3:4",
+      "ratio_valeur": 0.749,
+      "orientation": "portrait",
+      "format": "png",
+      "poids": 2531959,
+      "transparence": true,
+      "sujet": {
+        "x": 0,
+        "y": 3.1,
+        "l": 100,
+        "h": 96.9,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        51,
+        46
+      ],
+      "cadrage_css": "51% 46%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.2,
+          "ton": "moyen",
+          "recouvre_sujet": 0.91
+        },
+        {
+          "cote": "droite",
+          "score": 0.16,
+          "ton": "sombre",
+          "recouvre_sujet": 0.97
+        },
+        {
+          "cote": "bas",
+          "score": 0.13,
+          "ton": "sombre",
+          "recouvre_sujet": 1
+        },
+        {
+          "cote": "gauche",
+          "score": 0.1,
+          "ton": "sombre",
+          "recouvre_sujet": 0.97
+        }
+      ],
+      "qualite": {
+        "nettete": 22,
+        "bruit": 1.41,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "960 px de large"
+        ]
+      },
+      "lisible": null,
+      "empreinte": "e8ceb7b3b2373191",
+      "drapeaux": [
+        "petite"
+      ]
+    },
+    {
+      "fichier": "ursula-portrait.png",
+      "nom": "ursula-portrait",
+      "drapeau": null,
+      "largeur": 640,
+      "hauteur": 854,
+      "ratio": "3:4",
+      "ratio_valeur": 0.749,
+      "orientation": "portrait",
+      "format": "png",
+      "poids": 393653,
+      "transparence": true,
+      "sujet": {
+        "x": 0,
+        "y": 3.1,
+        "l": 100,
+        "h": 96.9,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        51,
+        46
+      ],
+      "cadrage_css": "51% 46%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.2,
+          "ton": "moyen",
+          "recouvre_sujet": 0.91
+        },
+        {
+          "cote": "droite",
+          "score": 0.16,
+          "ton": "sombre",
+          "recouvre_sujet": 0.97
+        },
+        {
+          "cote": "bas",
+          "score": 0.13,
+          "ton": "sombre",
+          "recouvre_sujet": 1
+        },
+        {
+          "cote": "gauche",
+          "score": 0.1,
+          "ton": "sombre",
+          "recouvre_sujet": 0.97
+        }
+      ],
+      "qualite": {
+        "nettete": 32.4,
+        "bruit": 2.55,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "640 px de large"
+        ]
+      },
+      "lisible": null,
+      "empreinte": "e8ceb7b3b2373191",
+      "doublon_de": {
+        "fichier": "ursula-portrait-x15.png",
+        "type": "doublon",
+        "distance": 0,
+        "ressemblance": 1
+      },
+      "drapeaux": [
+        "petite",
+        "doublon de ursula-portrait-x15.png"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,385 @@
+{
+ "commun": {
+  "navigation": "Navigation principale",
+  "menu": "Menu",
+  "fermer": "Fermer",
+  "langueAutre": "Autre langue",
+  "actionEntete": "Appel découverte",
+  "actionEnteteLong": "Réserver mon appel découverte",
+  "appeler": "Appeler",
+  "appelerFrance": "Appeler depuis la France",
+  "appelerMaroc": "Appeler au Maroc",
+  "sommaire": "Plan du site",
+  "confort": "Ailleurs",
+  "retourHaut": "Retour en haut",
+  "maquette": "Maquette de démonstration : formulaires, réservation et panier sont simulés, rien n’est envoyé.",
+  "mentions": "Mentions légales : à compléter",
+  "confidentialite": "Politique de confidentialité : à compléter",
+  "evitement": "Aller au contenu",
+  "mentionIa": "Illustration générée",
+  "pause": "Pause",
+  "lecture": "Lecture",
+  "introLigne": "Naturopathe · santé intestinale",
+  "medecin": "Complémentaire d’un suivi médical, jamais à sa place.",
+  "metier": "Naturopathe · Heilpraktiker",
+  "cabinet": "Le cabinet",
+  "contacts": "Contacts",
+  "reseaux": "Réseaux",
+  "nouvelOnglet": "s’ouvre dans un nouvel onglet",
+  "lettreTitre": "Recevez mes conseils santé hebdomadaires",
+  "lettreNom": "Nom complet",
+  "lettreEmail": "E-mail",
+  "lettreBouton": "S’abonner",
+  "lettreDonnees": "Votre e-mail sert seulement à envoyer la lettre ; désinscription en un clic. <span class=\"a-completer\">Politique de confidentialité à compléter</span>.",
+  "parSeance": "la séance",
+  "auLieuDe": "au lieu de 70 €"
+ },
+ "pages": {
+  "accueil": {
+   "titre": "Ursula Pires, naturopathe : santé intestinale, en visio ou à Agadir",
+   "description": "Ballonnements, fatigue, digestion difficile ? Ursula Pires, naturopathe et Heilpraktiker, cherche la cause avec vous, en complément de votre médecin. Appel découverte gratuit de 15 min.",
+   "nav": "Accueil",
+   "partageAlt": "Ursula Pires, naturopathe, et la question : et personne ne trouve d’où ça vient ?",
+   "accroche": "Et personne ne trouve d’où ça vient ?"
+  },
+  "consultations": {
+   "titre": "Consultations et tarifs : Ursula Pires, naturopathe",
+   "description": "Bilan naturopathique en visio 1 h 30 à 70 €, suivi à 60 €, packs de 3 à 12 séances. Au cabinet d’Agadir : bilan de vitalité, hydrothérapie du côlon, drainage lymphatique.",
+   "nav": "Consultations et tarifs",
+   "partageAlt": "Plantes séchées sur un drap de lin, et les tarifs d’Ursula Pires",
+   "accroche": "Le premier pas est gratuit"
+  },
+  "a-propos": {
+   "titre": "À propos : Ursula Pires, naturopathe et Heilpraktiker",
+   "description": "Vingt-cinq ans en qualité et sécurité dans l’industrie, puis la naturopathie : le parcours d’Ursula Pires, Euronature Bordeaux, Heilpraktiker, AFNAT, OMNES.",
+   "nav": "À propos",
+   "partageAlt": "Le patio de la villa d’Agadir, et la devise d’Ursula Pires",
+   "accroche": "Chercher la cause, pas juste soulager le symptôme"
+  },
+  "ressources": {
+   "titre": "Ressources : guides et livres d’Ursula Pires, naturopathe",
+   "description": "Le guide Candida albicans, l’ebook Manger pour rajeunir, le livre Mon portrait naturel et les packs d’accompagnement en visio.",
+   "nav": "Ressources",
+   "partageAlt": "Les guides et livres d’Ursula Pires",
+   "accroche": "Comprendre votre corps, chez vous"
+  },
+  "contact": {
+   "titre": "Contact et rendez-vous : Ursula Pires, naturopathe",
+   "description": "Réservez l’appel découverte gratuit de 15 min, une consultation en visio ou un soin au cabinet d’Agadir. Téléphone, e-mail, adresse.",
+   "nav": "Contact",
+   "partageAlt": "Une porte entrouverte sur une cour ensoleillée",
+   "accroche": "Prendre rendez-vous"
+  },
+  "404": {
+   "titre": "Page introuvable : Ursula Pires, naturopathe",
+   "description": "Cette page n’existe pas ou plus.",
+   "nav": "Page introuvable",
+   "partageAlt": "Une jeune pousse dans la terre sèche",
+   "accroche": "Page introuvable"
+  }
+ },
+ "accueil": {
+  "hero": {
+   "surtitre": "Naturopathe · santé intestinale",
+   "symptomes": "Ballonnements, fatigue, digestion difficile.",
+   "titre1": "Et personne ne trouve",
+   "titre2a": "d’où ça",
+   "titre2b": "vient",
+   "titre2c": "?",
+   "texte": "Ursula Pires, naturopathe et Heilpraktiker, cherche la cause avec vous, en complément de votre médecin. En visio depuis la France, ou au cabinet à Agadir.",
+   "action": "Réserver mon appel découverte",
+   "info": "15 min · gratuit · sans engagement",
+   "secondaire": "Voir les consultations",
+   "alt": "Ursula Pires, naturopathe, sourit dans son cabinet",
+   "signature": "Ursula Pires"
+  },
+  "arbre": {
+   "titreVoit": "Ce que l’on voit",
+   "texteVoit": "Ballonnements, fatigue, fringales de sucre… Vous avez essayé les régimes, les probiotiques, les conseils de l’entourage. Et ça revient.",
+   "ballonnements": "Ballonnements",
+   "fatigue": "Fatigue",
+   "digestion": "Digestion difficile",
+   "fringales": "Fringales de sucre",
+   "transit": "Transit perturbé",
+   "devise": "Chercher la cause, pas juste soulager le symptôme.",
+   "devisePar": "La règle d’Ursula",
+   "titreCherche": "Ce que l’on cherche",
+   "texteCherche": "Le bilan fait le tour de votre hygiène de vie pour remonter aux causes. Vous repartez avec un programme qui vous ressemble.",
+   "alimentation": "Alimentation",
+   "alimentationTexte": "Ce que vous mangez, quand et comment.",
+   "sommeil": "Sommeil",
+   "sommeilTexte": "Ses horaires, sa qualité, vos réveils.",
+   "stress": "Stress",
+   "stressTexte": "Ce qui pèse au quotidien.",
+   "emotions": "Émotions",
+   "emotionsTexte": "Ce que vous traversez en ce moment.",
+   "histoire": "Histoire de vie",
+   "histoireTexte": "L’arbre de vie : ce que votre corps a traversé.",
+   "repereVoit": "Au-dessus",
+   "repereCherche": "En dessous",
+   "region": "L’arbre : des symptômes aux cinq terrains du bilan"
+  },
+  "bilan": {
+   "titre": "Le bilan explore ces cinq terrains.",
+   "texte": "Deux façons de le faire, selon l’endroit où vous êtes.",
+   "visioLieu": "En visio, depuis la France",
+   "visioNom": "Bilan naturopathique",
+   "visioDetail": "1 h 30 · programme personnalisé remis à l’issue de la séance",
+   "visioPrix": "70 €",
+   "cabinetLieu": "Au cabinet, à Agadir",
+   "cabinetNom": "Bilan de vitalité",
+   "cabinetDetail": "Programme personnalisé rédigé sous 48 h",
+   "cabinetPrix": "500 DHS",
+   "action": "Commencer par l’appel découverte",
+   "info": "15 min, gratuit, sans engagement"
+  },
+  "consulter": {
+   "titre": "Deux façons de consulter",
+   "texte": "Les mêmes méthodes et la même écoute, de chez vous ou dans la villa d’Agadir.",
+   "visioTitre": "En visio, depuis la France et l’Europe",
+   "visioTexte": "Par Google Meet ou WhatsApp. Paiement en ligne, en euros, avant la séance.",
+   "visioAlt": "Table près d’une fenêtre, tasse de tisane et carnet fermé",
+   "visioLien": "Les consultations en visio",
+   "cabinetTitre": "Au cabinet, à Agadir",
+   "cabinetTexte": "Dans la villa d’Ursula, quartier Taddart. Tarifs en dirhams.",
+   "cabinetAlt": "Patio blanchi à la chaux d’une villa, palmier et bougainvillier",
+   "cabinetLien": "Tous les soins et leurs tarifs"
+  },
+  "packs": {
+   "titre": "Un accompagnement dans la durée",
+   "texte": "En visio, des séances espacées de 1 à 3 semaines, selon vos disponibilités. Plus le chemin est long, plus la séance coûte moins cher.",
+   "lien": "Comparer les packs"
+  },
+  "qui": {
+   "surtitre": "Qui suis-je ?",
+   "titre": "Une naturopathe qui cherche la cause, avec méthode.",
+   "texte": "Vingt-cinq ans en management qualité et sécurité dans l’industrie, puis trois ans de formation à Euronature Bordeaux et le Heilpraktiker, terminé deuxième de sa promotion. De son premier métier, Ursula a gardé une habitude : remonter à la source d’un problème avant d’agir.",
+   "citation": "On ne traite pas une maladie — on accompagne une personne.",
+   "c1": "ans en naturopathie",
+   "c2": "ans en qualité et sécurité",
+   "c3": "ans de formation à Euronature",
+   "lien": "Son parcours",
+   "alt": "Ursula Pires, bras croisés, devant les étagères de son cabinet"
+  },
+  "temoignages": {
+   "titre": "Ils et elles témoignent",
+   "texte": "Extraits fidèles d’avis laissés sur le site actuel."
+  },
+  "ressources": {
+   "titre": "Commencer à comprendre votre corps",
+   "texte": "Des guides à lire chez vous, à votre rythme.",
+   "lien": "Toutes les ressources"
+  },
+  "faq": {
+   "titre": "Questions fréquentes"
+  },
+  "fin": {
+   "titre": "Prêt(e) à prendre soin de vous ?",
+   "texte": "Quinze minutes au téléphone, gratuites et sans engagement, pour faire connaissance.",
+   "alt": "Tasse de tisane sur un rebord de fenêtre à l’aube"
+  }
+ },
+ "consultations": {
+  "titre": "Consultations et tarifs",
+  "texte": "En visio pour la France et l’Europe, en euros. Au cabinet d’Agadir, en dirhams. Et toujours, en complément de votre médecin.",
+  "info": "Le premier échange est gratuit : 15 min",
+  "action": "Réserver l’appel découverte",
+  "alt": "Plantes séchées, racines de gingembre et graines de fenouil posées sur un drap de lin",
+  "bande1": "Appel découverte",
+  "bande1Prix": "Gratuit",
+  "bande2": "Bilan en visio",
+  "bande2Prix": "70 €",
+  "bande3": "Suivi en visio",
+  "bande3Prix": "60 €",
+  "bande4": "Au cabinet",
+  "bande4Prix": "dès 300 DHS",
+  "decouverte": {
+   "titre": "Avant tout : l’appel découverte",
+   "texte": "Quinze minutes au téléphone pour faire connaissance, parler de ce qui vous amène et voir si le cabinet convient à votre situation. Gratuit et sans engagement.",
+   "action": "Réserver l’appel"
+  },
+  "visio": {
+   "titre": "En visio, depuis la France et l’Europe",
+   "texte": "Par Google Meet ou WhatsApp. Paiement en ligne sur le site, en euros, par carte bancaire, avant la séance.",
+   "reserver": "Réserver"
+  },
+  "packs": {
+   "titre": "Les packs d’accompagnement",
+   "texte": "Séances en visio espacées de 1 à 3 semaines, selon vos disponibilités.",
+   "graphe": "Prix de la séance selon le pack",
+   "seule": "Séance seule",
+   "choisir": "Choisir ce pack",
+   "seances": "séances"
+  },
+  "cabinet": {
+   "titre": "Au cabinet, à Agadir",
+   "texte": "Dans la villa d’Ursula, quartier Taddart. Chaque soin s’intègre dans une démarche naturopathique globale.",
+   "alt": "La salle de soins du cabinet d’Agadir",
+   "contre": "Contre-indications :",
+   "reserver": "Demander ce soin",
+   "note": "Analyseur Mini Quantum : présenté sur le site actuel, retiré de la maquette (voir le README)."
+  },
+  "sejours": {
+   "titre": "Séjours bien-être à Agadir",
+   "texte": "Hébergement, consultations et soins au cabinet, dans la villa d’Ursula, face à l’Atlantique.",
+   "alt": "Terrasse d’une villa face à l’océan au coucher du soleil",
+   "action": "Demander un devis"
+  },
+  "fin": {
+   "titre": "Vous hésitez entre deux formules ?",
+   "texte": "C’est exactement l’objet de l’appel découverte.",
+   "action": "Réserver l’appel gratuit"
+  }
+ },
+ "apropos": {
+  "surtitre": "Ursula Pires · naturopathe et Heilpraktiker",
+  "titre": "Chercher la cause, pas juste soulager le symptôme.",
+  "alt": "Patio blanchi à la chaux d’une villa d’Agadir, palmier et bougainvillier",
+  "action": "Réserver un appel découverte",
+  "info": "Cabinet à Agadir · visio pour la France",
+  "parcours": {
+   "titre": "Deux métiers, une même méthode",
+   "texte": "Le parcours d’Ursula tient en deux vies : l’industrie, puis la naturopathie. Elle n’a jamais regretté le changement.",
+   "e1Titre": "25 ans en qualité et sécurité",
+   "e1Texte": "Dans l’industrie, des postes de management à un rythme soutenu. Une école de rigueur : chercher la cause avant d’agir.",
+   "e2Titre": "Médecines naturelles et traditionnelles",
+   "e2Texte": "Le virage, d’abord par les médecines traditionnelles et naturelles, puis par la naturopathie.",
+   "e3Titre": "Euronature Bordeaux · 3 ans",
+   "e3Texte": "Naturopathe diplômée, puis certifiée AFNAT et affiliée OMNES.",
+   "e4Titre": "Heilpraktiker",
+   "e4Texte": "La formation allemande de praticien de santé naturelle, terminée deuxième de sa promotion.",
+   "e5Titre": "Le cabinet d’Agadir et la visio",
+   "e5Texte": "Plus de cinq ans de pratique : au cabinet dans sa villa, et en visio pour la France et l’Europe.",
+   "alt": "Ursula Pires en blouse blanche, devant les étagères de compléments du cabinet"
+  },
+  "approche": {
+   "titre": "On accompagne une personne",
+   "texte": "La naturopathie selon Ursula regarde la personne entière : alimentation, sommeil, stress, émotions, mode de vie. Ses conseils complètent votre suivi médical, sans jamais le remplacer.",
+   "citation": "On ne traite pas une maladie — on accompagne une personne."
+  },
+  "pratique": {
+   "titre": "Ce qu’elle pratique",
+   "s1": "Troubles digestifs et Candida albicans",
+   "s1Texte": "Ballonnements, côlon irritable, transit perturbé, flore déséquilibrée : des protocoles sur mesure, alimentation comprise.",
+   "s2": "Hydrothérapie du côlon",
+   "s2Texte": "Au cabinet d’Agadir, intégrée à une démarche naturopathique globale.",
+   "s3": "Auriculothérapie laser",
+   "s3Texte": "L’oreille comme carte réflexe, et un laser doux sur des points précis : pour accompagner l’arrêt du tabac, le stress et le sommeil.",
+   "s4": "Hygiène de vie au long cours",
+   "s4Texte": "Un accompagnement de l’hygiène de vie pour le confort au quotidien, toujours aux côtés de votre médecin."
+  },
+  "cabinet": {
+   "titre": "Le cabinet, dans sa villa",
+   "texte": "Bloc 113 Villa 55, quartier Taddart, à Agadir. Pour la France et l’Europe, les consultations se font en visio.",
+   "alt": "La salle de soins du cabinet d’Agadir",
+   "lien": "Venir au cabinet"
+  },
+  "fin": {
+   "titre": "Faisons connaissance.",
+   "texte": "Quinze minutes, gratuites, pour voir si l’accompagnement vous convient."
+  }
+ },
+ "ressources": {
+  "titre": "Ressources",
+  "texte": "Des guides à lire chez vous, un livre à votre nom, et les packs d’accompagnement en visio.",
+  "info": "Guides numériques dès 17 €",
+  "action": "Voir les guides",
+  "filtres": "Filtrer les ressources",
+  "tout": "Tout",
+  "guide": "Guides",
+  "livre": "Livre",
+  "pack": "Packs",
+  "ajouter": "Ajouter au panier",
+  "ajoute": "Ajouté",
+  "candida": {
+   "titre": "Le guide Candida albicans en détail",
+   "texte": "Fatigue, ballonnements ou fringales de sucre inexpliquées : le guide explique pas à pas, en complément de votre médecin.",
+   "l1": "Les signes d’un Candida installé",
+   "l2": "Les aliments qui le nourrissent",
+   "l3": "Un protocole naturel en 4 piliers",
+   "l4": "L’alimentation anti-Candida",
+   "l5": "La prévention des rechutes"
+  },
+  "panier": {
+   "titre": "Votre panier",
+   "vide": "Votre panier est vide.",
+   "total": "Total",
+   "commander": "Passer commande",
+   "retirer": "Retirer",
+   "fermer": "Fermer le panier",
+   "ouvrir": "Panier",
+   "simule": "Commande simulée : rien n’a été envoyé ni débité. Sur le site final, le paiement se fera par carte bancaire.",
+   "articles": "article(s)"
+  },
+  "fin": {
+   "titre": "Un guide ne remplace pas un échange.",
+   "texte": "L’appel découverte est gratuit, et il dure quinze minutes."
+  },
+  "catalogue": "Le catalogue"
+ },
+ "contact": {
+  "titre": "Prendre rendez-vous",
+  "texte": "L’appel découverte, une consultation en visio ou un soin au cabinet d’Agadir : dites-nous ce que vous souhaitez, Ursula vous recontacte pour fixer l’horaire.",
+  "info": "Réponse par e-mail ou par téléphone",
+  "action": "Faire ma demande",
+  "alt": "Porte en bois entrouverte sur une cour ensoleillée",
+  "rdv": {
+   "titre": "Votre demande de rendez-vous",
+   "etapes": "Trois étapes : le rendez-vous, vos disponibilités, vos coordonnées.",
+   "e1": "Le rendez-vous",
+   "e2": "Vos disponibilités",
+   "e3": "Vos coordonnées",
+   "type": "Quel rendez-vous ?",
+   "decouverte": "Appel découverte · 15 min · gratuit",
+   "bilan": "Bilan naturopathique en visio · 1 h 30 · 70 €",
+   "suivi": "Consultation de suivi en visio · 1 h · 60 €",
+   "pack": "Un pack d’accompagnement en visio",
+   "cabinet": "Un soin au cabinet d’Agadir",
+   "sejour": "Un séjour bien-être à Agadir (devis)",
+   "jours": "Les jours qui vous arrangent",
+   "lundi": "Lundi",
+   "mardi": "Mardi",
+   "mercredi": "Mercredi",
+   "jeudi": "Jeudi",
+   "vendredi": "Vendredi",
+   "samedi": "Samedi",
+   "moment": "Plutôt",
+   "matin": "le matin",
+   "apresMidi": "l’après-midi",
+   "soir": "en fin de journée",
+   "nom": "Prénom et nom",
+   "email": "E-mail",
+   "tel": "Téléphone",
+   "message": "Ce qui vous amène (facultatif)",
+   "suivant": "Continuer",
+   "precedent": "Retour",
+   "envoyer": "Envoyer ma demande",
+   "recap": "Votre demande",
+   "recapVide": "Choisissez un rendez-vous.",
+   "donnees": "Vos données servent seulement à vous recontacter pour ce rendez-vous. <span class=\"a-completer\">Politique de confidentialité à compléter</span>.",
+   "medecin": "N’indiquez ici rien que vous ne diriez qu’à votre médecin : un premier échange suffit.",
+   "erreurType": "Choisissez un type de rendez-vous.",
+   "envoye": "Demande simulée : rien n’a été envoyé. Sur le site final, Ursula vous recontacte pour fixer l’horaire."
+  },
+  "coordonnees": {
+   "titre": "Coordonnées",
+   "france": "Depuis la France",
+   "maroc": "Au Maroc",
+   "email": "E-mail",
+   "copier": "Copier"
+  },
+  "lieu": {
+   "titre": "Le cabinet d’Agadir",
+   "texte": "Bloc 113 Villa 55, quartier Taddart, 80000 Agadir, Maroc.",
+   "carte": "Ouvrir dans une carte",
+   "horaires": "Horaires donnés à la prise de rendez-vous.",
+   "visio": "En visio : depuis la France et toute l’Europe."
+  }
+ },
+ "introuvable": {
+  "titre": "Cette page n’a pas pris racine.",
+  "texte": "Elle n’existe pas, ou plus. Le reste du site, lui, pousse bien.",
+  "retour": "Revenir à l’accueil",
+  "alt": "Une jeune pousse sort de la terre sèche"
+ }
+}

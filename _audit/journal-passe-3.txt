@@ -1,0 +1,20 @@
+… mesures
+  15/234
+  41/234
+  68/234
+  90/234
+  120/234
+  136/234
+  162/234
+  193/234
+  213/234
+  fait en 294 s
+… mesures:balayage
+  fait en 47 s
+… ecran
+  fait en 14 s
+
+Échecs : 2 · À regarder : 12 · Non lancé : 0
+Relancer seulement ce qui a échoué : node _audit/audit.mjs --complet --pages=/,/consultations --seulement=fichiers,mesures
+Rapport : /home/claude/ursula-pires-maquette/_audit/rapport/rapport.md (passe 20261203-150814-complet-partiel)
+FINI

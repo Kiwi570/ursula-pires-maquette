@@ -1,0 +1,10 @@
+{
+  "@context": "https://schema.org",
+  "@type": "HealthAndBeautyBusiness",
+  "name": "Ursula Pires, naturopathe",
+  "description": "Naturopathe et Heilpraktiker, spécialisée en santé intestinale. Consultations en visio et au cabinet à Agadir.",
+  "email": "naturopraktiker@gmail.com",
+  "telephone": ["+33756993232", "+212602961281"],
+  "address": { "@type": "PostalAddress", "streetAddress": "Bloc 113 Villa 55, Quartier Taddart", "postalCode": "80000", "addressLocality": "Agadir", "addressCountry": "MA" },
+  "sameAs": ["https://www.instagram.com/ursula_naturopathe", "https://www.facebook.com/Naturo.praktiker", "https://www.youtube.com/@NATUROPRAKTIKER"]
+}

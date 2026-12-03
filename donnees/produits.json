@@ -1,0 +1,132 @@
+[
+ {
+  "id": "candida",
+  "type": "guide",
+  "nom": {
+   "fr": "Candida albicans : comprendre et rééquilibrer votre intestin"
+  },
+  "court": {
+   "fr": "Guide Candida albicans"
+  },
+  "format": {
+   "fr": "Guide numérique (PDF)"
+  },
+  "prix": 17,
+  "image": "produit-candida",
+  "texte": {
+   "fr": "Le guide complet : les signes d’un Candida installé, les aliments qui le nourrissent, un protocole naturel en 4 piliers, l’alimentation anti-Candida et la prévention des rechutes."
+  },
+  "ratio": "1768 / 1852"
+ },
+ {
+  "id": "rajeunir",
+  "type": "guide",
+  "nom": {
+   "fr": "Manger pour rajeunir : les secrets d’une alimentation anti-âge"
+  },
+  "court": {
+   "fr": "Manger pour rajeunir"
+  },
+  "format": {
+   "fr": "Ebook"
+  },
+  "prix": 17,
+  "image": "produit-rajeunir",
+  "texte": {
+   "fr": "Un ebook sur l’alimentation au fil des saisons, avec des plans alimentaires saisonniers."
+  },
+  "ratio": "4 / 5"
+ },
+ {
+  "id": "portrait-pdf",
+  "type": "livre",
+  "nom": {
+   "fr": "Mon portrait naturel : livre numérique"
+  },
+  "court": {
+   "fr": "Mon portrait naturel (PDF)"
+  },
+  "format": {
+   "fr": "Livre numérique (PDF)"
+  },
+  "prix": 69,
+  "image": "produit-portrait",
+  "texte": {
+   "fr": "Un bilan holistique personnalisé, mis en forme comme un livre à votre nom."
+  },
+  "ratio": "1410 / 2000"
+ },
+ {
+  "id": "portrait-livre",
+  "type": "livre",
+  "nom": {
+   "fr": "Mon portrait naturel : livre imprimé"
+  },
+  "court": {
+   "fr": "Mon portrait naturel (imprimé)"
+  },
+  "format": {
+   "fr": "Livre imprimé · idée cadeau"
+  },
+  "prix": 119,
+  "image": "produit-portrait",
+  "texte": {
+   "fr": "Le même bilan holistique personnalisé, imprimé et relié : une idée de cadeau."
+  },
+  "ratio": "1410 / 2000"
+ },
+ {
+  "id": "pack-vitalite",
+  "type": "pack",
+  "nom": {
+   "fr": "Pack Vitalité"
+  },
+  "court": {
+   "fr": "Pack Vitalité"
+  },
+  "format": {
+   "fr": "3 consultations en visio"
+  },
+  "prix": 197,
+  "image": "",
+  "texte": {
+   "fr": "Énergie, sommeil et digestion. 65 € la séance au lieu de 70 €."
+  }
+ },
+ {
+  "id": "pack-serenite",
+  "type": "pack",
+  "nom": {
+   "fr": "Pack Sérénité"
+  },
+  "court": {
+   "fr": "Pack Sérénité"
+  },
+  "format": {
+   "fr": "6 consultations en visio"
+  },
+  "prix": 347,
+  "image": "",
+  "texte": {
+   "fr": "Stress, équilibre et digestion, sur 2 à 3 mois. 58 € la séance au lieu de 70 €."
+  }
+ },
+ {
+  "id": "pack-premium",
+  "type": "pack",
+  "nom": {
+   "fr": "Pack Premium"
+  },
+  "court": {
+   "fr": "Pack Premium"
+  },
+  "format": {
+   "fr": "12 consultations en visio et fiches exclusives"
+  },
+  "prix": 647,
+  "image": "",
+  "texte": {
+   "fr": "Sur 6 mois, avec un protocole ajusté en continu. 54 € la séance au lieu de 70 €."
+  }
+ }
+]

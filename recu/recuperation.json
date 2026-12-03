@@ -1,0 +1,1212 @@
+{
+  "site": "https://www.ursulapires.com/",
+  "date": "2026-12-03T14:14:19.327Z",
+  "pages": [
+    "https://www.ursulapires.com/",
+    "https://www.ursulapires.com/contact-3",
+    "https://www.ursulapires.com/contact-et-r%C3%A9servations",
+    "https://www.ursulapires.com/category/all-products",
+    "https://www.ursulapires.com/about-1",
+    "https://www.ursulapires.com/ma-proposition",
+    "https://www.ursulapires.com/",
+    "https://www.ursulapires.com/termes-et-conditions",
+    "https://www.ursulapires.com/politique-de-confidentialit%C3%A9",
+    "https://www.ursulapires.com/mentions-l%C3%A9gales",
+    "https://www.ursulapires.com/politique-de-cookies",
+    "https://www.ursulapires.com/product-page/pack-vitalit%C3%A9",
+    "https://www.ursulapires.com/product-page/copie-de-pack-vitalit%C3%A9",
+    "https://www.ursulapires.com/product-page/pack-premium",
+    "https://www.ursulapires.com/product-page/candida-albicans-ce-que-personne-ne-vous-a-dit",
+    "https://www.ursulapires.com/product-page/ebook",
+    "https://www.ursulapires.com/product-page/mon-portrait-naturel-livre-imprim%C3%A9",
+    "https://www.ursulapires.com/product-page/mon-portrait-naturel-livre-num%C3%A9rique-pdf",
+    "https://www.ursulapires.com/gift-card"
+  ],
+  "images": [
+    {
+      "fichier": "logo.png",
+      "nom": "logo",
+      "origine": "https://static.wixstatic.com/media/efa3bb_8e87819adc4f4c20b7d8268e3db1e485~mv2.png",
+      "page": "https://www.ursulapires.com/",
+      "pages": 18,
+      "emplacement": "img (entete)",
+      "contexte": {
+        "alt": "Logo Ursula Pires Naturopathe",
+        "legende": "",
+        "titre": "",
+        "section": "",
+        "page": "Ballonnements, fatigue, digestion difficile — et personne ne trouve d'où ça vient ?",
+        "fichier_origine": ""
+      },
+      "largeur": 500,
+      "hauteur": 500,
+      "poids": 22506,
+      "format": "png",
+      "transparence": false,
+      "drapeau": "logo",
+      "marque": "principale"
+    },
+    {
+      "fichier": "ballonnements-fatigue-digestion.png",
+      "nom": "ballonnements-fatigue-digestion",
+      "origine": "https://static.wixstatic.com/media/efa3bb_2afbd008cb4c46388ad69b1e0ffb9596%7Emv2.png",
+      "page": "https://www.ursulapires.com/",
+      "pages": 10,
+      "emplacement": "og (meta)",
+      "contexte": {
+        "alt": "",
+        "legende": "",
+        "titre": "",
+        "section": "",
+        "page": "Ballonnements, fatigue, digestion difficile — et personne ne trouve d'où ça vient ?",
+        "fichier_origine": ""
+      },
+      "largeur": 2000,
+      "hauteur": 890,
+      "largeur_origine": 3334,
+      "hauteur_origine": 1484,
+      "poids": 1894690,
+      "format": "png",
+      "transparence": true,
+      "drapeau": "autre"
+    },
+    {
+      "fichier": "03.gif",
+      "nom": "03",
+      "origine": "https://static.wixstatic.com/media/efa3bb_e97a0bfd49954289beb5e6e1fa986b18~mv2.gif",
+      "page": "https://www.ursulapires.com/",
+      "pages": 1,
+      "emplacement": "img",
+      "contexte": {
+        "alt": "",
+        "legende": "",
+        "titre": "",
+        "section": "03",
+        "page": "Ballonnements, fatigue, digestion difficile — et personne ne trouve d'où ça vient ?",
+        "fichier_origine": ""
+      },
+      "largeur": 640,
+      "hauteur": 854,
+      "poids": 3357958,
+      "format": "gif",
+      "transparence": true,
+      "drapeau": "autre"
+    },
+    {
+      "fichier": "ballonnements-fatigue-digestion-2.gif",
+      "nom": "ballonnements-fatigue-digestion-2",
+      "origine": "https://static.wixstatic.com/media/efa3bb_3ccc75bef952471eaf560725b1c919d0~mv2.gif",
+      "page": "https://www.ursulapires.com/",
+      "pages": 1,
+      "emplacement": "img",
+      "contexte": {
+        "alt": "",
+        "legende": "",
+        "titre": "",
+        "section": "Ballonnements, fatigue, digestion difficile — et personne ne trouve d'où ça vient ?",
+        "page": "Ballonnements, fatigue, digestion difficile — et personne ne trouve d'où ça vient ?",
+        "fichier_origine": ""
+      },
+      "largeur": 640,
+      "hauteur": 854,
+      "poids": 17309835,
+      "format": "gif",
+      "transparence": true,
+      "drapeau": "autre"
+    },
+    {
+      "fichier": "cb-scout5-hdpi.png",
+      "nom": "cb-scout5-hdpi",
+      "origine": "https://maps.gstatic.com/mapfiles/api-3/images/cb_scout5_hdpi.png",
+      "page": "https://www.ursulapires.com/contact-3",
+      "pages": 1,
+      "emplacement": "reseau",
+      "contexte": {
+        "alt": "",
+        "legende": "",
+        "titre": "",
+        "section": "",
+        "page": "Connectons-nous !",
+        "fichier_origine": "cb_scout5_hdpi"
+      },
+      "largeur": 430,
+      "hauteur": 1670,
+      "poids": 104139,
+      "format": "png",
+      "transparence": true,
+      "drapeau": "autre"
+    },
+    {
+      "fichier": "connectons-nous.webp",
+      "nom": "connectons-nous",
+      "origine": "https://maps.googleapis.com/maps/vt?pb=!1m5!1m4!1i14!2i7756!3i6735!4i256!2m3!1e0!2sm!3i805572390!3m18!2sfr!3sFR!5e18!12m5!1e68!2m2!1sset!2sRoadmap!4e2!12m3!1e37!2m1!1ssmartmaps!12m4!1e26!2m2!1sstyles!2zcy50OjZ8cy5lOmd8cC5jOiNlOWU5ZTl8cC5sOjE3LHMudDo1fHMuZTpnfHAuYzojZjVmNWY1fHAubDoyMCxzLnQ6NDl8cy5lOmcuZnxwLmM6I2ZmZmZmZnxwLmw6MTcscy50OjQ5fHMuZTpnLnN8cC5jOiNmZmZmZmZ8cC5sOjI5fHAudzowLjIscy50OjUwfHMuZTpnfHAuYzojZmZmZmZmfHAubDoxOCxzLnQ6NTF8cy5lOmd8cC5jOiNmZmZmZmZ8cC5sOjE2LHMudDoyfHMuZTpnfHAuYzojZjVmNWY1fHAubDoyMSxzLnQ6NDB8cy5lOmd8cC5jOiNkZWRlZGV8cC5sOjIxLHMuZTpsLnQuc3xwLnY6b258cC5jOiNmZmZmZmZ8cC5sOjE2LHMuZTpsLnQuZnxwLnM6MzZ8cC5jOiMzMzMzMzN8cC5sOjQwLHMuZTpsLml8cC52Om9mZixzLnQ6NHxzLmU6Z3xwLmM6I2YyZjJmMnxwLmw6MTkscy50OjF8cy5lOmcuZnxwLmM6I2ZlZmVmZXxwLmw6MjAscy50OjF8cy5lOmcuc3xwLmM6I2ZlZmVmZXxwLmw6MTd8cC53OjEuMg!4e0!5m2!1e3!5f2!23i46991212!23i47054750!23i47083502&key=AIzaSyCu6mU4lWgbxynxwy3yYJZcEZKO0QYnFu4&token=91480",
+      "page": "https://www.ursulapires.com/contact-3",
+      "pages": 1,
+      "emplacement": "reseau",
+      "contexte": {
+        "alt": "",
+        "legende": "",
+        "titre": "",
+        "section": "",
+        "page": "Connectons-nous !",
+        "fichier_origine": ""
+      },
+      "largeur": 512,
+      "hauteur": 512,
+      "poids": 5320,
+      "format": "webp",
+      "transparence": false,
+      "drapeau": "autre"
+    },
+    {
+      "fichier": "connectons-nous-2.webp",
+      "nom": "connectons-nous-2",
+      "origine": "https://maps.googleapis.com/maps/vt?pb=!1m5!1m4!1i14!2i7753!3i6735!4i256!2m3!1e0!2sm!3i805572390!3m18!2sfr!3sFR!5e18!12m5!1e68!2m2!1sset!2sRoadmap!4e2!12m3!1e37!2m1!1ssmartmaps!12m4!1e26!2m2!1sstyles!2zcy50OjZ8cy5lOmd8cC5jOiNlOWU5ZTl8cC5sOjE3LHMudDo1fHMuZTpnfHAuYzojZjVmNWY1fHAubDoyMCxzLnQ6NDl8cy5lOmcuZnxwLmM6I2ZmZmZmZnxwLmw6MTcscy50OjQ5fHMuZTpnLnN8cC5jOiNmZmZmZmZ8cC5sOjI5fHAudzowLjIscy50OjUwfHMuZTpnfHAuYzojZmZmZmZmfHAubDoxOCxzLnQ6NTF8cy5lOmd8cC5jOiNmZmZmZmZ8cC5sOjE2LHMudDoyfHMuZTpnfHAuYzojZjVmNWY1fHAubDoyMSxzLnQ6NDB8cy5lOmd8cC5jOiNkZWRlZGV8cC5sOjIxLHMuZTpsLnQuc3xwLnY6b258cC5jOiNmZmZmZmZ8cC5sOjE2LHMuZTpsLnQuZnxwLnM6MzZ8cC5jOiMzMzMzMzN8cC5sOjQwLHMuZTpsLml8cC52Om9mZixzLnQ6NHxzLmU6Z3xwLmM6I2YyZjJmMnxwLmw6MTkscy50OjF8cy5lOmcuZnxwLmM6I2ZlZmVmZXxwLmw6MjAscy50OjF8cy5lOmcuc3xwLmM6I2ZlZmVmZXxwLmw6MTd8cC53OjEuMg!4e0!5m2!1e3!5f2!23i46991212!23i47054750!23i47083502&key=AIzaSyCu6mU4lWgbxynxwy3yYJZcEZKO0QYnFu4&token=117473",
+      "page": "https://www.ursulapires.com/contact-3",
+      "pages": 1,
+      "emplacement": "reseau",
+      "contexte": {
+        "alt": "",
+        "legende": "",
+        "titre": "",
+        "section": "",
+        "page": "Connectons-nous !",
+        "fichier_origine": ""
+      },
+      "largeur": 512,
+      "hauteur": 512,
+      "poids": 11614,
+      "format": "webp",
+      "transparence": false,
+      "drapeau": "autre"
+    },
+    {
+      "fichier": "connectons-nous-3.webp",
+      "nom": "connectons-nous-3",
+      "origine": "https://maps.googleapis.com/maps/vt?pb=!1m5!1m4!1i14!2i7758!3i6737!4i256!2m3!1e0!2sm!3i805572390!3m18!2sfr!3sFR!5e18!12m5!1e68!2m2!1sset!2sRoadmap!4e2!12m3!1e37!2m1!1ssmartmaps!12m4!1e26!2m2!1sstyles!2zcy50OjZ8cy5lOmd8cC5jOiNlOWU5ZTl8cC5sOjE3LHMudDo1fHMuZTpnfHAuYzojZjVmNWY1fHAubDoyMCxzLnQ6NDl8cy5lOmcuZnxwLmM6I2ZmZmZmZnxwLmw6MTcscy50OjQ5fHMuZTpnLnN8cC5jOiNmZmZmZmZ8cC5sOjI5fHAudzowLjIscy50OjUwfHMuZTpnfHAuYzojZmZmZmZmfHAubDoxOCxzLnQ6NTF8cy5lOmd8cC5jOiNmZmZmZmZ8cC5sOjE2LHMudDoyfHMuZTpnfHAuYzojZjVmNWY1fHAubDoyMSxzLnQ6NDB8cy5lOmd8cC5jOiNkZWRlZGV8cC5sOjIxLHMuZTpsLnQuc3xwLnY6b258cC5jOiNmZmZmZmZ8cC5sOjE2LHMuZTpsLnQuZnxwLnM6MzZ8cC5jOiMzMzMzMzN8cC5sOjQwLHMuZTpsLml8cC52Om9mZixzLnQ6NHxzLmU6Z3xwLmM6I2YyZjJmMnxwLmw6MTkscy50OjF8cy5lOmcuZnxwLmM6I2ZlZmVmZXxwLmw6MjAscy50OjF8cy5lOmcuc3xwLmM6I2ZlZmVmZXxwLmw6MTd8cC53OjEuMg!4e0!5m2!1e3!5f2!23i46991212!23i47054750!23i47083502&key=AIzaSyCu6mU4lWgbxynxwy3yYJZcEZKO0QYnFu4&token=95570",
+      "page": "https://www.ursulapires.com/contact-3",
+      "pages": 1,
+      "emplacement": "reseau",
+      "contexte": {
+        "alt": "",
+        "legende": "",
+        "titre": "",
+        "section": "",
+        "page": "Connectons-nous !",
+        "fichier_origine": ""
+      },
+      "largeur": 512,
+      "hauteur": 512,
+      "poids": 4718,
+      "format": "webp",
+      "transparence": false,
+      "drapeau": "autre"
+    },
+    {
+      "fichier": "connectons-nous-4.webp",
+      "nom": "connectons-nous-4",
+      "origine": "https://maps.googleapis.com/maps/vt?pb=!1m5!1m4!1i14!2i7754!3i6736!4i256!2m3!1e0!2sm!3i805572390!3m18!2sfr!3sFR!5e18!12m5!1e68!2m2!1sset!2sRoadmap!4e2!12m3!1e37!2m1!1ssmartmaps!12m4!1e26!2m2!1sstyles!2zcy50OjZ8cy5lOmd8cC5jOiNlOWU5ZTl8cC5sOjE3LHMudDo1fHMuZTpnfHAuYzojZjVmNWY1fHAubDoyMCxzLnQ6NDl8cy5lOmcuZnxwLmM6I2ZmZmZmZnxwLmw6MTcscy50OjQ5fHMuZTpnLnN8cC5jOiNmZmZmZmZ8cC5sOjI5fHAudzowLjIscy50OjUwfHMuZTpnfHAuYzojZmZmZmZmfHAubDoxOCxzLnQ6NTF8cy5lOmd8cC5jOiNmZmZmZmZ8cC5sOjE2LHMudDoyfHMuZTpnfHAuYzojZjVmNWY1fHAubDoyMSxzLnQ6NDB8cy5lOmd8cC5jOiNkZWRlZGV8cC5sOjIxLHMuZTpsLnQuc3xwLnY6b258cC5jOiNmZmZmZmZ8cC5sOjE2LHMuZTpsLnQuZnxwLnM6MzZ8cC5jOiMzMzMzMzN8cC5sOjQwLHMuZTpsLml8cC52Om9mZixzLnQ6NHxzLmU6Z3xwLmM6I2YyZjJmMnxwLmw6MTkscy50OjF8cy5lOmcuZnxwLmM6I2ZlZmVmZXxwLmw6MjAscy50OjF8cy5lOmcuc3xwLmM6I2ZlZmVmZXxwLmw6MTd8cC53OjEuMg!4e0!5m2!1e3!5f2!23i46991212!23i47054750!23i47083502&key=AIzaSyCu6mU4lWgbxynxwy3yYJZcEZKO0QYnFu4&token=119518",
+      "page": "https://www.ursulapires.com/contact-3",
+      "pages": 1,
+      "emplacement": "reseau",
+      "contexte": {
+        "alt": "",
+        "legende": "",
+        "titre": "",
+        "section": "",
+        "page": "Connectons-nous !",
+        "fichier_origine": ""
+      },
+      "largeur": 512,
+      "hauteur": 512,
+      "poids": 3634,
+      "format": "webp",
+      "transparence": false,
+      "drapeau": "autre"
+    },
+    {
+      "fichier": "connectons-nous-5.webp",
+      "nom": "connectons-nous-5",
+      "origine": "https://maps.googleapis.com/maps/vt?pb=!1m5!1m4!1i14!2i7752!3i6736!4i256!2m3!1e0!2sm!3i805572390!3m18!2sfr!3sFR!5e18!12m5!1e68!2m2!1sset!2sRoadmap!4e2!12m3!1e37!2m1!1ssmartmaps!12m4!1e26!2m2!1sstyles!2zcy50OjZ8cy5lOmd8cC5jOiNlOWU5ZTl8cC5sOjE3LHMudDo1fHMuZTpnfHAuYzojZjVmNWY1fHAubDoyMCxzLnQ6NDl8cy5lOmcuZnxwLmM6I2ZmZmZmZnxwLmw6MTcscy50OjQ5fHMuZTpnLnN8cC5jOiNmZmZmZmZ8cC5sOjI5fHAudzowLjIscy50OjUwfHMuZTpnfHAuYzojZmZmZmZmfHAubDoxOCxzLnQ6NTF8cy5lOmd8cC5jOiNmZmZmZmZ8cC5sOjE2LHMudDoyfHMuZTpnfHAuYzojZjVmNWY1fHAubDoyMSxzLnQ6NDB8cy5lOmd8cC5jOiNkZWRlZGV8cC5sOjIxLHMuZTpsLnQuc3xwLnY6b258cC5jOiNmZmZmZmZ8cC5sOjE2LHMuZTpsLnQuZnxwLnM6MzZ8cC5jOiMzMzMzMzN8cC5sOjQwLHMuZTpsLml8cC52Om9mZixzLnQ6NHxzLmU6Z3xwLmM6I2YyZjJmMnxwLmw6MTkscy50OjF8cy5lOmcuZnxwLmM6I2ZlZmVmZXxwLmw6MjAscy50OjF8cy5lOmcuc3xwLmM6I2ZlZmVmZXxwLmw6MTd8cC53OjEuMg!4e0!5m2!1e3!5f2!23i46991212!23i47054750!23i47083502&key=AIzaSyCu6mU4lWgbxynxwy3yYJZcEZKO0QYnFu4&token=49466",
+      "page": "https://www.ursulapires.com/contact-3",
+      "pages": 1,
+      "emplacement": "reseau",
+      "contexte": {
+        "alt": "",
+        "legende": "",
+        "titre": "",
+        "section": "",
+        "page": "Connectons-nous !",
+        "fichier_origine": ""
+      },
+      "largeur": 512,
+      "hauteur": 512,
+      "poids": 4740,
+      "format": "webp",
+      "transparence": false,
+      "drapeau": "autre"
+    },
+    {
+      "fichier": "connectons-nous-6.webp",
+      "nom": "connectons-nous-6",
+      "origine": "https://maps.googleapis.com/maps/vt?pb=!1m5!1m4!1i14!2i7757!3i6735!4i256!2m3!1e0!2sm!3i805572390!3m18!2sfr!3sFR!5e18!12m5!1e68!2m2!1sset!2sRoadmap!4e2!12m3!1e37!2m1!1ssmartmaps!12m4!1e26!2m2!1sstyles!2zcy50OjZ8cy5lOmd8cC5jOiNlOWU5ZTl8cC5sOjE3LHMudDo1fHMuZTpnfHAuYzojZjVmNWY1fHAubDoyMCxzLnQ6NDl8cy5lOmcuZnxwLmM6I2ZmZmZmZnxwLmw6MTcscy50OjQ5fHMuZTpnLnN8cC5jOiNmZmZmZmZ8cC5sOjI5fHAudzowLjIscy50OjUwfHMuZTpnfHAuYzojZmZmZmZmfHAubDoxOCxzLnQ6NTF8cy5lOmd8cC5jOiNmZmZmZmZ8cC5sOjE2LHMudDoyfHMuZTpnfHAuYzojZjVmNWY1fHAubDoyMSxzLnQ6NDB8cy5lOmd8cC5jOiNkZWRlZGV8cC5sOjIxLHMuZTpsLnQuc3xwLnY6b258cC5jOiNmZmZmZmZ8cC5sOjE2LHMuZTpsLnQuZnxwLnM6MzZ8cC5jOiMzMzMzMzN8cC5sOjQwLHMuZTpsLml8cC52Om9mZixzLnQ6NHxzLmU6Z3xwLmM6I2YyZjJmMnxwLmw6MTkscy50OjF8cy5lOmcuZnxwLmM6I2ZlZmVmZXxwLmw6MjAscy50OjF8cy5lOmcuc3xwLmM6I2ZlZmVmZXxwLmw6MTd8cC53OjEuMg!4e0!5m2!1e3!5f2!23i46991212!23i47054750!23i47083502&key=AIzaSyCu6mU4lWgbxynxwy3yYJZcEZKO0QYnFu4&token=126506",
+      "page": "https://www.ursulapires.com/contact-3",
+      "pages": 1,
+      "emplacement": "reseau",
+      "contexte": {
+        "alt": "",
+        "legende": "",
+        "titre": "",
+        "section": "",
+        "page": "Connectons-nous !",
+        "fichier_origine": ""
+      },
+      "largeur": 512,
+      "hauteur": 512,
+      "poids": 4800,
+      "format": "webp",
+      "transparence": false,
+      "drapeau": "autre"
+    },
+    {
+      "fichier": "connectons-nous-7.webp",
+      "nom": "connectons-nous-7",
+      "origine": "https://maps.googleapis.com/maps/vt?pb=!1m5!1m4!1i14!2i7754!3i6735!4i256!2m3!1e0!2sm!3i805572390!3m18!2sfr!3sFR!5e18!12m5!1e68!2m2!1sset!2sRoadmap!4e2!12m3!1e37!2m1!1ssmartmaps!12m4!1e26!2m2!1sstyles!2zcy50OjZ8cy5lOmd8cC5jOiNlOWU5ZTl8cC5sOjE3LHMudDo1fHMuZTpnfHAuYzojZjVmNWY1fHAubDoyMCxzLnQ6NDl8cy5lOmcuZnxwLmM6I2ZmZmZmZnxwLmw6MTcscy50OjQ5fHMuZTpnLnN8cC5jOiNmZmZmZmZ8cC5sOjI5fHAudzowLjIscy50OjUwfHMuZTpnfHAuYzojZmZmZmZmfHAubDoxOCxzLnQ6NTF8cy5lOmd8cC5jOiNmZmZmZmZ8cC5sOjE2LHMudDoyfHMuZTpnfHAuYzojZjVmNWY1fHAubDoyMSxzLnQ6NDB8cy5lOmd8cC5jOiNkZWRlZGV8cC5sOjIxLHMuZTpsLnQuc3xwLnY6b258cC5jOiNmZmZmZmZ8cC5sOjE2LHMuZTpsLnQuZnxwLnM6MzZ8cC5jOiMzMzMzMzN8cC5sOjQwLHMuZTpsLml8cC52Om9mZixzLnQ6NHxzLmU6Z3xwLmM6I2YyZjJmMnxwLmw6MTkscy50OjF8cy5lOmcuZnxwLmM6I2ZlZmVmZXxwLmw6MjAscy50OjF8cy5lOmcuc3xwLmM6I2ZlZmVmZXxwLmw6MTd8cC53OjEuMg!4e0!5m2!1e3!5f2!23i46991212!23i47054750!23i47083502&key=AIzaSyCu6mU4lWgbxynxwy3yYJZcEZKO0QYnFu4&token=21428",
+      "page": "https://www.ursulapires.com/contact-3",
+      "pages": 1,
+      "emplacement": "reseau",
+      "contexte": {
+        "alt": "",
+        "legende": "",
+        "titre": "",
+        "section": "",
+        "page": "Connectons-nous !",
+        "fichier_origine": ""
+      },
+      "largeur": 512,
+      "hauteur": 512,
+      "poids": 2296,
+      "format": "webp",
+      "transparence": false,
+      "drapeau": "autre"
+    },
+    {
+      "fichier": "connectons-nous-8.webp",
+      "nom": "connectons-nous-8",
+      "origine": "https://maps.googleapis.com/maps/vt?pb=!1m5!1m4!1i14!2i7752!3i6737!4i256!2m3!1e0!2sm!3i805572390!3m18!2sfr!3sFR!5e18!12m5!1e68!2m2!1sset!2sRoadmap!4e2!12m3!1e37!2m1!1ssmartmaps!12m4!1e26!2m2!1sstyles!2zcy50OjZ8cy5lOmd8cC5jOiNlOWU5ZTl8cC5sOjE3LHMudDo1fHMuZTpnfHAuYzojZjVmNWY1fHAubDoyMCxzLnQ6NDl8cy5lOmcuZnxwLmM6I2ZmZmZmZnxwLmw6MTcscy50OjQ5fHMuZTpnLnN8cC5jOiNmZmZmZmZ8cC5sOjI5fHAudzowLjIscy50OjUwfHMuZTpnfHAuYzojZmZmZmZmfHAubDoxOCxzLnQ6NTF8cy5lOmd8cC5jOiNmZmZmZmZ8cC5sOjE2LHMudDoyfHMuZTpnfHAuYzojZjVmNWY1fHAubDoyMSxzLnQ6NDB8cy5lOmd8cC5jOiNkZWRlZGV8cC5sOjIxLHMuZTpsLnQuc3xwLnY6b258cC5jOiNmZmZmZmZ8cC5sOjE2LHMuZTpsLnQuZnxwLnM6MzZ8cC5jOiMzMzMzMzN8cC5sOjQwLHMuZTpsLml8cC52Om9mZixzLnQ6NHxzLmU6Z3xwLmM6I2YyZjJmMnxwLmw6MTkscy50OjF8cy5lOmcuZnxwLmM6I2ZlZmVmZXxwLmw6MjAscy50OjF8cy5lOmcuc3xwLmM6I2ZlZmVmZXxwLmw6MTd8cC53OjEuMg!4e0!5m2!1e3!5f2!23i46991212!23i47054750!23i47083502&key=AIzaSyCu6mU4lWgbxynxwy3yYJZcEZKO0QYnFu4&token=16485",
+      "page": "https://www.ursulapires.com/contact-3",
+      "pages": 1,
+      "emplacement": "reseau",
+      "contexte": {
+        "alt": "",
+        "legende": "",
+        "titre": "",
+        "section": "",
+        "page": "Connectons-nous !",
+        "fichier_origine": ""
+      },
+      "largeur": 512,
+      "hauteur": 512,
+      "poids": 1132,
+      "format": "webp",
+      "transparence": false,
+      "drapeau": "autre"
+    },
+    {
+      "fichier": "connectons-nous-9.webp",
+      "nom": "connectons-nous-9",
+      "origine": "https://maps.googleapis.com/maps/vt?pb=!1m5!1m4!1i14!2i7752!3i6735!4i256!2m3!1e0!2sm!3i805572390!3m18!2sfr!3sFR!5e18!12m5!1e68!2m2!1sset!2sRoadmap!4e2!12m3!1e37!2m1!1ssmartmaps!12m4!1e26!2m2!1sstyles!2zcy50OjZ8cy5lOmd8cC5jOiNlOWU5ZTl8cC5sOjE3LHMudDo1fHMuZTpnfHAuYzojZjVmNWY1fHAubDoyMCxzLnQ6NDl8cy5lOmcuZnxwLmM6I2ZmZmZmZnxwLmw6MTcscy50OjQ5fHMuZTpnLnN8cC5jOiNmZmZmZmZ8cC5sOjI5fHAudzowLjIscy50OjUwfHMuZTpnfHAuYzojZmZmZmZmfHAubDoxOCxzLnQ6NTF8cy5lOmd8cC5jOiNmZmZmZmZ8cC5sOjE2LHMudDoyfHMuZTpnfHAuYzojZjVmNWY1fHAubDoyMSxzLnQ6NDB8cy5lOmd8cC5jOiNkZWRlZGV8cC5sOjIxLHMuZTpsLnQuc3xwLnY6b258cC5jOiNmZmZmZmZ8cC5sOjE2LHMuZTpsLnQuZnxwLnM6MzZ8cC5jOiMzMzMzMzN8cC5sOjQwLHMuZTpsLml8cC52Om9mZixzLnQ6NHxzLmU6Z3xwLmM6I2YyZjJmMnxwLmw6MTkscy50OjF8cy5lOmcuZnxwLmM6I2ZlZmVmZXxwLmw6MjAscy50OjF8cy5lOmcuc3xwLmM6I2ZlZmVmZXxwLmw6MTd8cC53OjEuMg!4e0!5m2!1e3!5f2!23i46991212!23i47054750!23i47083502&key=AIzaSyCu6mU4lWgbxynxwy3yYJZcEZKO0QYnFu4&token=82447",
+      "page": "https://www.ursulapires.com/contact-3",
+      "pages": 1,
+      "emplacement": "reseau",
+      "contexte": {
+        "alt": "",
+        "legende": "",
+        "titre": "",
+        "section": "",
+        "page": "Connectons-nous !",
+        "fichier_origine": ""
+      },
+      "largeur": 512,
+      "hauteur": 512,
+      "poids": 9980,
+      "format": "webp",
+      "transparence": false,
+      "drapeau": "autre"
+    },
+    {
+      "fichier": "connectons-nous-10.webp",
+      "nom": "connectons-nous-10",
+      "origine": "https://maps.googleapis.com/maps/vt?pb=!1m5!1m4!1i14!2i7755!3i6736!4i256!2m3!1e0!2sm!3i805572390!3m18!2sfr!3sFR!5e18!12m5!1e68!2m2!1sset!2sRoadmap!4e2!12m3!1e37!2m1!1ssmartmaps!12m4!1e26!2m2!1sstyles!2zcy50OjZ8cy5lOmd8cC5jOiNlOWU5ZTl8cC5sOjE3LHMudDo1fHMuZTpnfHAuYzojZjVmNWY1fHAubDoyMCxzLnQ6NDl8cy5lOmcuZnxwLmM6I2ZmZmZmZnxwLmw6MTcscy50OjQ5fHMuZTpnLnN8cC5jOiNmZmZmZmZ8cC5sOjI5fHAudzowLjIscy50OjUwfHMuZTpnfHAuYzojZmZmZmZmfHAubDoxOCxzLnQ6NTF8cy5lOmd8cC5jOiNmZmZmZmZ8cC5sOjE2LHMudDoyfHMuZTpnfHAuYzojZjVmNWY1fHAubDoyMSxzLnQ6NDB8cy5lOmd8cC5jOiNkZWRlZGV8cC5sOjIxLHMuZTpsLnQuc3xwLnY6b258cC5jOiNmZmZmZmZ8cC5sOjE2LHMuZTpsLnQuZnxwLnM6MzZ8cC5jOiMzMzMzMzN8cC5sOjQwLHMuZTpsLml8cC52Om9mZixzLnQ6NHxzLmU6Z3xwLmM6I2YyZjJmMnxwLmw6MTkscy50OjF8cy5lOmcuZnxwLmM6I2ZlZmVmZXxwLmw6MjAscy50OjF8cy5lOmcuc3xwLmM6I2ZlZmVmZXxwLmw6MTd8cC53OjEuMg!4e0!5m2!1e3!5f2!23i46991212!23i47054750!23i47083502&key=AIzaSyCu6mU4lWgbxynxwy3yYJZcEZKO0QYnFu4&token=23473",
+      "page": "https://www.ursulapires.com/contact-3",
+      "pages": 1,
+      "emplacement": "reseau",
+      "contexte": {
+        "alt": "",
+        "legende": "",
+        "titre": "",
+        "section": "",
+        "page": "Connectons-nous !",
+        "fichier_origine": ""
+      },
+      "largeur": 512,
+      "hauteur": 512,
+      "poids": 12368,
+      "format": "webp",
+      "transparence": false,
+      "drapeau": "autre"
+    },
+    {
+      "fichier": "connectons-nous-11.webp",
+      "nom": "connectons-nous-11",
+      "origine": "https://maps.googleapis.com/maps/vt?pb=!1m5!1m4!1i14!2i7753!3i6736!4i256!2m3!1e0!2sm!3i805572390!3m18!2sfr!3sFR!5e18!12m5!1e68!2m2!1sset!2sRoadmap!4e2!12m3!1e37!2m1!1ssmartmaps!12m4!1e26!2m2!1sstyles!2zcy50OjZ8cy5lOmd8cC5jOiNlOWU5ZTl8cC5sOjE3LHMudDo1fHMuZTpnfHAuYzojZjVmNWY1fHAubDoyMCxzLnQ6NDl8cy5lOmcuZnxwLmM6I2ZmZmZmZnxwLmw6MTcscy50OjQ5fHMuZTpnLnN8cC5jOiNmZmZmZmZ8cC5sOjI5fHAudzowLjIscy50OjUwfHMuZTpnfHAuYzojZmZmZmZmfHAubDoxOCxzLnQ6NTF8cy5lOmd8cC5jOiNmZmZmZmZ8cC5sOjE2LHMudDoyfHMuZTpnfHAuYzojZjVmNWY1fHAubDoyMSxzLnQ6NDB8cy5lOmd8cC5jOiNkZWRlZGV8cC5sOjIxLHMuZTpsLnQuc3xwLnY6b258cC5jOiNmZmZmZmZ8cC5sOjE2LHMuZTpsLnQuZnxwLnM6MzZ8cC5jOiMzMzMzMzN8cC5sOjQwLHMuZTpsLml8cC52Om9mZixzLnQ6NHxzLmU6Z3xwLmM6I2YyZjJmMnxwLmw6MTkscy50OjF8cy5lOmcuZnxwLmM6I2ZlZmVmZXxwLmw6MjAscy50OjF8cy5lOmcuc3xwLmM6I2ZlZmVmZXxwLmw6MTd8cC53OjEuMg!4e0!5m2!1e3!5f2!23i46991212!23i47054750!23i47083502&key=AIzaSyCu6mU4lWgbxynxwy3yYJZcEZKO0QYnFu4&token=84492",
+      "page": "https://www.ursulapires.com/contact-3",
+      "pages": 1,
+      "emplacement": "reseau",
+      "contexte": {
+        "alt": "",
+        "legende": "",
+        "titre": "",
+        "section": "",
+        "page": "Connectons-nous !",
+        "fichier_origine": ""
+      },
+      "largeur": 512,
+      "hauteur": 512,
+      "poids": 4188,
+      "format": "webp",
+      "transparence": false,
+      "drapeau": "autre"
+    },
+    {
+      "fichier": "connectons-nous-12.webp",
+      "nom": "connectons-nous-12",
+      "origine": "https://maps.googleapis.com/maps/vt?pb=!1m5!1m4!1i14!2i7755!3i6735!4i256!2m3!1e0!2sm!3i805572390!3m18!2sfr!3sFR!5e18!12m5!1e68!2m2!1sset!2sRoadmap!4e2!12m3!1e37!2m1!1ssmartmaps!12m4!1e26!2m2!1sstyles!2zcy50OjZ8cy5lOmd8cC5jOiNlOWU5ZTl8cC5sOjE3LHMudDo1fHMuZTpnfHAuYzojZjVmNWY1fHAubDoyMCxzLnQ6NDl8cy5lOmcuZnxwLmM6I2ZmZmZmZnxwLmw6MTcscy50OjQ5fHMuZTpnLnN8cC5jOiNmZmZmZmZ8cC5sOjI5fHAudzowLjIscy50OjUwfHMuZTpnfHAuYzojZmZmZmZmfHAubDoxOCxzLnQ6NTF8cy5lOmd8cC5jOiNmZmZmZmZ8cC5sOjE2LHMudDoyfHMuZTpnfHAuYzojZjVmNWY1fHAubDoyMSxzLnQ6NDB8cy5lOmd8cC5jOiNkZWRlZGV8cC5sOjIxLHMuZTpsLnQuc3xwLnY6b258cC5jOiNmZmZmZmZ8cC5sOjE2LHMuZTpsLnQuZnxwLnM6MzZ8cC5jOiMzMzMzMzN8cC5sOjQwLHMuZTpsLml8cC52Om9mZixzLnQ6NHxzLmU6Z3xwLmM6I2YyZjJmMnxwLmw6MTkscy50OjF8cy5lOmcuZnxwLmM6I2ZlZmVmZXxwLmw6MjAscy50OjF8cy5lOmcuc3xwLmM6I2ZlZmVmZXxwLmw6MTd8cC53OjEuMg!4e0!5m2!1e3!5f2!23i46991212!23i47054750!23i47083502&key=AIzaSyCu6mU4lWgbxynxwy3yYJZcEZKO0QYnFu4&token=56454",
+      "page": "https://www.ursulapires.com/contact-3",
+      "pages": 1,
+      "emplacement": "reseau",
+      "contexte": {
+        "alt": "",
+        "legende": "",
+        "titre": "",
+        "section": "",
+        "page": "Connectons-nous !",
+        "fichier_origine": ""
+      },
+      "largeur": 512,
+      "hauteur": 512,
+      "poids": 4564,
+      "format": "webp",
+      "transparence": false,
+      "drapeau": "autre"
+    },
+    {
+      "fichier": "connectons-nous-13.webp",
+      "nom": "connectons-nous-13",
+      "origine": "https://maps.googleapis.com/maps/vt?pb=!1m5!1m4!1i14!2i7758!3i6736!4i256!2m3!1e0!2sm!3i805572390!3m18!2sfr!3sFR!5e18!12m5!1e68!2m2!1sset!2sRoadmap!4e2!12m3!1e37!2m1!1ssmartmaps!12m4!1e26!2m2!1sstyles!2zcy50OjZ8cy5lOmd8cC5jOiNlOWU5ZTl8cC5sOjE3LHMudDo1fHMuZTpnfHAuYzojZjVmNWY1fHAubDoyMCxzLnQ6NDl8cy5lOmcuZnxwLmM6I2ZmZmZmZnxwLmw6MTcscy50OjQ5fHMuZTpnLnN8cC5jOiNmZmZmZmZ8cC5sOjI5fHAudzowLjIscy50OjUwfHMuZTpnfHAuYzojZmZmZmZmfHAubDoxOCxzLnQ6NTF8cy5lOmd8cC5jOiNmZmZmZmZ8cC5sOjE2LHMudDoyfHMuZTpnfHAuYzojZjVmNWY1fHAubDoyMSxzLnQ6NDB8cy5lOmd8cC5jOiNkZWRlZGV8cC5sOjIxLHMuZTpsLnQuc3xwLnY6b258cC5jOiNmZmZmZmZ8cC5sOjE2LHMuZTpsLnQuZnxwLnM6MzZ8cC5jOiMzMzMzMzN8cC5sOjQwLHMuZTpsLml8cC52Om9mZixzLnQ6NHxzLmU6Z3xwLmM6I2YyZjJmMnxwLmw6MTkscy50OjF8cy5lOmcuZnxwLmM6I2ZlZmVmZXxwLmw6MjAscy50OjF8cy5lOmcuc3xwLmM6I2ZlZmVmZXxwLmw6MTd8cC53OjEuMg!4e0!5m2!1e3!5f2!23i46991212!23i47054750!23i47083502&key=AIzaSyCu6mU4lWgbxynxwy3yYJZcEZKO0QYnFu4&token=128551",
+      "page": "https://www.ursulapires.com/contact-3",
+      "pages": 1,
+      "emplacement": "reseau",
+      "contexte": {
+        "alt": "",
+        "legende": "",
+        "titre": "",
+        "section": "",
+        "page": "Connectons-nous !",
+        "fichier_origine": ""
+      },
+      "largeur": 512,
+      "hauteur": 512,
+      "poids": 6038,
+      "format": "webp",
+      "transparence": false,
+      "drapeau": "autre"
+    },
+    {
+      "fichier": "connectons-nous-14.webp",
+      "nom": "connectons-nous-14",
+      "origine": "https://maps.googleapis.com/maps/vt?pb=!1m5!1m4!1i14!2i7758!3i6735!4i256!2m3!1e0!2sm!3i805572390!3m18!2sfr!3sFR!5e18!12m5!1e68!2m2!1sset!2sRoadmap!4e2!12m3!1e37!2m1!1ssmartmaps!12m4!1e26!2m2!1sstyles!2zcy50OjZ8cy5lOmd8cC5jOiNlOWU5ZTl8cC5sOjE3LHMudDo1fHMuZTpnfHAuYzojZjVmNWY1fHAubDoyMCxzLnQ6NDl8cy5lOmcuZnxwLmM6I2ZmZmZmZnxwLmw6MTcscy50OjQ5fHMuZTpnLnN8cC5jOiNmZmZmZmZ8cC5sOjI5fHAudzowLjIscy50OjUwfHMuZTpnfHAuYzojZmZmZmZmfHAubDoxOCxzLnQ6NTF8cy5lOmd8cC5jOiNmZmZmZmZ8cC5sOjE2LHMudDoyfHMuZTpnfHAuYzojZjVmNWY1fHAubDoyMSxzLnQ6NDB8cy5lOmd8cC5jOiNkZWRlZGV8cC5sOjIxLHMuZTpsLnQuc3xwLnY6b258cC5jOiNmZmZmZmZ8cC5sOjE2LHMuZTpsLnQuZnxwLnM6MzZ8cC5jOiMzMzMzMzN8cC5sOjQwLHMuZTpsLml8cC52Om9mZixzLnQ6NHxzLmU6Z3xwLmM6I2YyZjJmMnxwLmw6MTkscy50OjF8cy5lOmcuZnxwLmM6I2ZlZmVmZXxwLmw6MjAscy50OjF8cy5lOmcuc3xwLmM6I2ZlZmVmZXxwLmw6MTd8cC53OjEuMg!4e0!5m2!1e3!5f2!23i46991212!23i47054750!23i47083502&key=AIzaSyCu6mU4lWgbxynxwy3yYJZcEZKO0QYnFu4&token=30461",
+      "page": "https://www.ursulapires.com/contact-3",
+      "pages": 1,
+      "emplacement": "reseau",
+      "contexte": {
+        "alt": "",
+        "legende": "",
+        "titre": "",
+        "section": "",
+        "page": "Connectons-nous !",
+        "fichier_origine": ""
+      },
+      "largeur": 512,
+      "hauteur": 512,
+      "poids": 3566,
+      "format": "webp",
+      "transparence": false,
+      "drapeau": "autre"
+    },
+    {
+      "fichier": "connectons-nous-15.webp",
+      "nom": "connectons-nous-15",
+      "origine": "https://maps.googleapis.com/maps/vt?pb=!1m5!1m4!1i14!2i7755!3i6737!4i256!2m3!1e0!2sm!3i805572390!3m18!2sfr!3sFR!5e18!12m5!1e68!2m2!1sset!2sRoadmap!4e2!12m3!1e37!2m1!1ssmartmaps!12m4!1e26!2m2!1sstyles!2zcy50OjZ8cy5lOmd8cC5jOiNlOWU5ZTl8cC5sOjE3LHMudDo1fHMuZTpnfHAuYzojZjVmNWY1fHAubDoyMCxzLnQ6NDl8cy5lOmcuZnxwLmM6I2ZmZmZmZnxwLmw6MTcscy50OjQ5fHMuZTpnLnN8cC5jOiNmZmZmZmZ8cC5sOjI5fHAudzowLjIscy50OjUwfHMuZTpnfHAuYzojZmZmZmZmfHAubDoxOCxzLnQ6NTF8cy5lOmd8cC5jOiNmZmZmZmZ8cC5sOjE2LHMudDoyfHMuZTpnfHAuYzojZjVmNWY1fHAubDoyMSxzLnQ6NDB8cy5lOmd8cC5jOiNkZWRlZGV8cC5sOjIxLHMuZTpsLnQuc3xwLnY6b258cC5jOiNmZmZmZmZ8cC5sOjE2LHMuZTpsLnQuZnxwLnM6MzZ8cC5jOiMzMzMzMzN8cC5sOjQwLHMuZTpsLml8cC52Om9mZixzLnQ6NHxzLmU6Z3xwLmM6I2YyZjJmMnxwLmw6MTkscy50OjF8cy5lOmcuZnxwLmM6I2ZlZmVmZXxwLmw6MjAscy50OjF8cy5lOmcuc3xwLmM6I2ZlZmVmZXxwLmw6MTd8cC53OjEuMg!4e0!5m2!1e3!5f2!23i46991212!23i47054750!23i47083502&key=AIzaSyCu6mU4lWgbxynxwy3yYJZcEZKO0QYnFu4&token=121563",
+      "page": "https://www.ursulapires.com/contact-3",
+      "pages": 1,
+      "emplacement": "reseau",
+      "contexte": {
+        "alt": "",
+        "legende": "",
+        "titre": "",
+        "section": "",
+        "page": "Connectons-nous !",
+        "fichier_origine": ""
+      },
+      "largeur": 512,
+      "hauteur": 512,
+      "poids": 18994,
+      "format": "webp",
+      "transparence": false,
+      "drapeau": "autre"
+    },
+    {
+      "fichier": "connectons-nous-16.webp",
+      "nom": "connectons-nous-16",
+      "origine": "https://maps.googleapis.com/maps/vt?pb=!1m5!1m4!1i14!2i7753!3i6737!4i256!2m3!1e0!2sm!3i805572390!3m18!2sfr!3sFR!5e18!12m5!1e68!2m2!1sset!2sRoadmap!4e2!12m3!1e37!2m1!1ssmartmaps!12m4!1e26!2m2!1sstyles!2zcy50OjZ8cy5lOmd8cC5jOiNlOWU5ZTl8cC5sOjE3LHMudDo1fHMuZTpnfHAuYzojZjVmNWY1fHAubDoyMCxzLnQ6NDl8cy5lOmcuZnxwLmM6I2ZmZmZmZnxwLmw6MTcscy50OjQ5fHMuZTpnLnN8cC5jOiNmZmZmZmZ8cC5sOjI5fHAudzowLjIscy50OjUwfHMuZTpnfHAuYzojZmZmZmZmfHAubDoxOCxzLnQ6NTF8cy5lOmd8cC5jOiNmZmZmZmZ8cC5sOjE2LHMudDoyfHMuZTpnfHAuYzojZjVmNWY1fHAubDoyMSxzLnQ6NDB8cy5lOmd8cC5jOiNkZWRlZGV8cC5sOjIxLHMuZTpsLnQuc3xwLnY6b258cC5jOiNmZmZmZmZ8cC5sOjE2LHMuZTpsLnQuZnxwLnM6MzZ8cC5jOiMzMzMzMzN8cC5sOjQwLHMuZTpsLml8cC52Om9mZixzLnQ6NHxzLmU6Z3xwLmM6I2YyZjJmMnxwLmw6MTkscy50OjF8cy5lOmcuZnxwLmM6I2ZlZmVmZXxwLmw6MjAscy50OjF8cy5lOmcuc3xwLmM6I2ZlZmVmZXxwLmw6MTd8cC53OjEuMg!4e0!5m2!1e3!5f2!23i46991212!23i47054750!23i47083502&key=AIzaSyCu6mU4lWgbxynxwy3yYJZcEZKO0QYnFu4&token=51511",
+      "page": "https://www.ursulapires.com/contact-3",
+      "pages": 1,
+      "emplacement": "reseau",
+      "contexte": {
+        "alt": "",
+        "legende": "",
+        "titre": "",
+        "section": "",
+        "page": "Connectons-nous !",
+        "fichier_origine": ""
+      },
+      "largeur": 512,
+      "hauteur": 512,
+      "poids": 4984,
+      "format": "webp",
+      "transparence": false,
+      "drapeau": "autre"
+    },
+    {
+      "fichier": "connectons-nous-17.webp",
+      "nom": "connectons-nous-17",
+      "origine": "https://maps.googleapis.com/maps/vt?pb=!1m5!1m4!1i14!2i7757!3i6737!4i256!2m3!1e0!2sm!3i805572390!3m18!2sfr!3sFR!5e18!12m5!1e68!2m2!1sset!2sRoadmap!4e2!12m3!1e37!2m1!1ssmartmaps!12m4!1e26!2m2!1sstyles!2zcy50OjZ8cy5lOmd8cC5jOiNlOWU5ZTl8cC5sOjE3LHMudDo1fHMuZTpnfHAuYzojZjVmNWY1fHAubDoyMCxzLnQ6NDl8cy5lOmcuZnxwLmM6I2ZmZmZmZnxwLmw6MTcscy50OjQ5fHMuZTpnLnN8cC5jOiNmZmZmZmZ8cC5sOjI5fHAudzowLjIscy50OjUwfHMuZTpnfHAuYzojZmZmZmZmfHAubDoxOCxzLnQ6NTF8cy5lOmd8cC5jOiNmZmZmZmZ8cC5sOjE2LHMudDoyfHMuZTpnfHAuYzojZjVmNWY1fHAubDoyMSxzLnQ6NDB8cy5lOmd8cC5jOiNkZWRlZGV8cC5sOjIxLHMuZTpsLnQuc3xwLnY6b258cC5jOiNmZmZmZmZ8cC5sOjE2LHMuZTpsLnQuZnxwLnM6MzZ8cC5jOiMzMzMzMzN8cC5sOjQwLHMuZTpsLml8cC52Om9mZixzLnQ6NHxzLmU6Z3xwLmM6I2YyZjJmMnxwLmw6MTkscy50OjF8cy5lOmcuZnxwLmM6I2ZlZmVmZXxwLmw6MjAscy50OjF8cy5lOmcuc3xwLmM6I2ZlZmVmZXxwLmw6MTd8cC53OjEuMg!4e0!5m2!1e3!5f2!23i46991212!23i47054750!23i47083502&key=AIzaSyCu6mU4lWgbxynxwy3yYJZcEZKO0QYnFu4&token=60544",
+      "page": "https://www.ursulapires.com/contact-3",
+      "pages": 1,
+      "emplacement": "reseau",
+      "contexte": {
+        "alt": "",
+        "legende": "",
+        "titre": "",
+        "section": "",
+        "page": "Connectons-nous !",
+        "fichier_origine": ""
+      },
+      "largeur": 512,
+      "hauteur": 512,
+      "poids": 10064,
+      "format": "webp",
+      "transparence": false,
+      "drapeau": "autre"
+    },
+    {
+      "fichier": "connectons-nous-18.webp",
+      "nom": "connectons-nous-18",
+      "origine": "https://maps.googleapis.com/maps/vt?pb=!1m5!1m4!1i14!2i7754!3i6737!4i256!2m3!1e0!2sm!3i805572390!3m18!2sfr!3sFR!5e18!12m5!1e68!2m2!1sset!2sRoadmap!4e2!12m3!1e37!2m1!1ssmartmaps!12m4!1e26!2m2!1sstyles!2zcy50OjZ8cy5lOmd8cC5jOiNlOWU5ZTl8cC5sOjE3LHMudDo1fHMuZTpnfHAuYzojZjVmNWY1fHAubDoyMCxzLnQ6NDl8cy5lOmcuZnxwLmM6I2ZmZmZmZnxwLmw6MTcscy50OjQ5fHMuZTpnLnN8cC5jOiNmZmZmZmZ8cC5sOjI5fHAudzowLjIscy50OjUwfHMuZTpnfHAuYzojZmZmZmZmfHAubDoxOCxzLnQ6NTF8cy5lOmd8cC5jOiNmZmZmZmZ8cC5sOjE2LHMudDoyfHMuZTpnfHAuYzojZjVmNWY1fHAubDoyMSxzLnQ6NDB8cy5lOmd8cC5jOiNkZWRlZGV8cC5sOjIxLHMuZTpsLnQuc3xwLnY6b258cC5jOiNmZmZmZmZ8cC5sOjE2LHMuZTpsLnQuZnxwLnM6MzZ8cC5jOiMzMzMzMzN8cC5sOjQwLHMuZTpsLml8cC52Om9mZixzLnQ6NHxzLmU6Z3xwLmM6I2YyZjJmMnxwLmw6MTkscy50OjF8cy5lOmcuZnxwLmM6I2ZlZmVmZXxwLmw6MjAscy50OjF8cy5lOmcuc3xwLmM6I2ZlZmVmZXxwLmw6MTd8cC53OjEuMg!4e0!5m2!1e3!5f2!23i46991212!23i47054750!23i47083502&key=AIzaSyCu6mU4lWgbxynxwy3yYJZcEZKO0QYnFu4&token=86537",
+      "page": "https://www.ursulapires.com/contact-3",
+      "pages": 1,
+      "emplacement": "reseau",
+      "contexte": {
+        "alt": "",
+        "legende": "",
+        "titre": "",
+        "section": "",
+        "page": "Connectons-nous !",
+        "fichier_origine": ""
+      },
+      "largeur": 512,
+      "hauteur": 512,
+      "poids": 5714,
+      "format": "webp",
+      "transparence": false,
+      "drapeau": "autre"
+    },
+    {
+      "fichier": "connectons-nous-19.webp",
+      "nom": "connectons-nous-19",
+      "origine": "https://maps.googleapis.com/maps/vt?pb=!1m5!1m4!1i14!2i7756!3i6736!4i256!2m3!1e0!2sm!3i805572390!3m18!2sfr!3sFR!5e18!12m5!1e68!2m2!1sset!2sRoadmap!4e2!12m3!1e37!2m1!1ssmartmaps!12m4!1e26!2m2!1sstyles!2zcy50OjZ8cy5lOmd8cC5jOiNlOWU5ZTl8cC5sOjE3LHMudDo1fHMuZTpnfHAuYzojZjVmNWY1fHAubDoyMCxzLnQ6NDl8cy5lOmcuZnxwLmM6I2ZmZmZmZnxwLmw6MTcscy50OjQ5fHMuZTpnLnN8cC5jOiNmZmZmZmZ8cC5sOjI5fHAudzowLjIscy50OjUwfHMuZTpnfHAuYzojZmZmZmZmfHAubDoxOCxzLnQ6NTF8cy5lOmd8cC5jOiNmZmZmZmZ8cC5sOjE2LHMudDoyfHMuZTpnfHAuYzojZjVmNWY1fHAubDoyMSxzLnQ6NDB8cy5lOmd8cC5jOiNkZWRlZGV8cC5sOjIxLHMuZTpsLnQuc3xwLnY6b258cC5jOiNmZmZmZmZ8cC5sOjE2LHMuZTpsLnQuZnxwLnM6MzZ8cC5jOiMzMzMzMzN8cC5sOjQwLHMuZTpsLml8cC52Om9mZixzLnQ6NHxzLmU6Z3xwLmM6I2YyZjJmMnxwLmw6MTkscy50OjF8cy5lOmcuZnxwLmM6I2ZlZmVmZXxwLmw6MjAscy50OjF8cy5lOmcuc3xwLmM6I2ZlZmVmZXxwLmw6MTd8cC53OjEuMg!4e0!5m2!1e3!5f2!23i46991212!23i47054750!23i47083502&key=AIzaSyCu6mU4lWgbxynxwy3yYJZcEZKO0QYnFu4&token=58499",
+      "page": "https://www.ursulapires.com/contact-3",
+      "pages": 1,
+      "emplacement": "reseau",
+      "contexte": {
+        "alt": "",
+        "legende": "",
+        "titre": "",
+        "section": "",
+        "page": "Connectons-nous !",
+        "fichier_origine": ""
+      },
+      "largeur": 512,
+      "hauteur": 512,
+      "poids": 11418,
+      "format": "webp",
+      "transparence": false,
+      "drapeau": "autre"
+    },
+    {
+      "fichier": "connectons-nous-20.webp",
+      "nom": "connectons-nous-20",
+      "origine": "https://maps.googleapis.com/maps/vt?pb=!1m5!1m4!1i14!2i7757!3i6736!4i256!2m3!1e0!2sm!3i805572390!3m18!2sfr!3sFR!5e18!12m5!1e68!2m2!1sset!2sRoadmap!4e2!12m3!1e37!2m1!1ssmartmaps!12m4!1e26!2m2!1sstyles!2zcy50OjZ8cy5lOmd8cC5jOiNlOWU5ZTl8cC5sOjE3LHMudDo1fHMuZTpnfHAuYzojZjVmNWY1fHAubDoyMCxzLnQ6NDl8cy5lOmcuZnxwLmM6I2ZmZmZmZnxwLmw6MTcscy50OjQ5fHMuZTpnLnN8cC5jOiNmZmZmZmZ8cC5sOjI5fHAudzowLjIscy50OjUwfHMuZTpnfHAuYzojZmZmZmZmfHAubDoxOCxzLnQ6NTF8cy5lOmd8cC5jOiNmZmZmZmZ8cC5sOjE2LHMudDoyfHMuZTpnfHAuYzojZjVmNWY1fHAubDoyMSxzLnQ6NDB8cy5lOmd8cC5jOiNkZWRlZGV8cC5sOjIxLHMuZTpsLnQuc3xwLnY6b258cC5jOiNmZmZmZmZ8cC5sOjE2LHMuZTpsLnQuZnxwLnM6MzZ8cC5jOiMzMzMzMzN8cC5sOjQwLHMuZTpsLml8cC52Om9mZixzLnQ6NHxzLmU6Z3xwLmM6I2YyZjJmMnxwLmw6MTkscy50OjF8cy5lOmcuZnxwLmM6I2ZlZmVmZXxwLmw6MjAscy50OjF8cy5lOmcuc3xwLmM6I2ZlZmVmZXxwLmw6MTd8cC53OjEuMg!4e0!5m2!1e3!5f2!23i46991212!23i47054750!23i47083502&key=AIzaSyCu6mU4lWgbxynxwy3yYJZcEZKO0QYnFu4&token=93525",
+      "page": "https://www.ursulapires.com/contact-3",
+      "pages": 1,
+      "emplacement": "reseau",
+      "contexte": {
+        "alt": "",
+        "legende": "",
+        "titre": "",
+        "section": "",
+        "page": "Connectons-nous !",
+        "fichier_origine": ""
+      },
+      "largeur": 512,
+      "hauteur": 512,
+      "poids": 15336,
+      "format": "webp",
+      "transparence": false,
+      "drapeau": "autre"
+    },
+    {
+      "fichier": "connectons-nous-21.webp",
+      "nom": "connectons-nous-21",
+      "origine": "https://maps.googleapis.com/maps/vt?pb=!1m5!1m4!1i14!2i7756!3i6737!4i256!2m3!1e0!2sm!3i805572390!3m18!2sfr!3sFR!5e18!12m5!1e68!2m2!1sset!2sRoadmap!4e2!12m3!1e37!2m1!1ssmartmaps!12m4!1e26!2m2!1sstyles!2zcy50OjZ8cy5lOmd8cC5jOiNlOWU5ZTl8cC5sOjE3LHMudDo1fHMuZTpnfHAuYzojZjVmNWY1fHAubDoyMCxzLnQ6NDl8cy5lOmcuZnxwLmM6I2ZmZmZmZnxwLmw6MTcscy50OjQ5fHMuZTpnLnN8cC5jOiNmZmZmZmZ8cC5sOjI5fHAudzowLjIscy50OjUwfHMuZTpnfHAuYzojZmZmZmZmfHAubDoxOCxzLnQ6NTF8cy5lOmd8cC5jOiNmZmZmZmZ8cC5sOjE2LHMudDoyfHMuZTpnfHAuYzojZjVmNWY1fHAubDoyMSxzLnQ6NDB8cy5lOmd8cC5jOiNkZWRlZGV8cC5sOjIxLHMuZTpsLnQuc3xwLnY6b258cC5jOiNmZmZmZmZ8cC5sOjE2LHMuZTpsLnQuZnxwLnM6MzZ8cC5jOiMzMzMzMzN8cC5sOjQwLHMuZTpsLml8cC52Om9mZixzLnQ6NHxzLmU6Z3xwLmM6I2YyZjJmMnxwLmw6MTkscy50OjF8cy5lOmcuZnxwLmM6I2ZlZmVmZXxwLmw6MjAscy50OjF8cy5lOmcuc3xwLmM6I2ZlZmVmZXxwLmw6MTd8cC53OjEuMg!4e0!5m2!1e3!5f2!23i46991212!23i47054750!23i47083502&key=AIzaSyCu6mU4lWgbxynxwy3yYJZcEZKO0QYnFu4&token=25518",
+      "page": "https://www.ursulapires.com/contact-3",
+      "pages": 1,
+      "emplacement": "reseau",
+      "contexte": {
+        "alt": "",
+        "legende": "",
+        "titre": "",
+        "section": "",
+        "page": "Connectons-nous !",
+        "fichier_origine": ""
+      },
+      "largeur": 512,
+      "hauteur": 512,
+      "poids": 22498,
+      "format": "webp",
+      "transparence": false,
+      "drapeau": "autre"
+    },
+    {
+      "fichier": "reservez-rendez-vous-moi.jpg",
+      "nom": "reservez-rendez-vous-moi",
+      "origine": "https://static.wixstatic.com/media/efa3bb_c522f95181ad4fe4b0b3ae33bb947686~mv2.jpg",
+      "page": "https://www.ursulapires.com/contact-et-r%C3%A9servations",
+      "pages": 1,
+      "emplacement": "img",
+      "contexte": {
+        "alt": "",
+        "legende": "",
+        "titre": "",
+        "section": "Réservez vos rendez-vous avec moi",
+        "page": "Réservez vos rendez-vous avec moi",
+        "fichier_origine": ""
+      },
+      "largeur": 479,
+      "hauteur": 815,
+      "poids": 568254,
+      "format": "jpeg",
+      "transparence": false,
+      "drapeau": "portrait"
+    },
+    {
+      "fichier": "portrait-naturel-livre-imprime.png",
+      "nom": "portrait-naturel-livre-imprime",
+      "origine": "https://static.wixstatic.com/media/efa3bb_8e04aa70c82146dc861255de3b38c4e7~mv2.png",
+      "page": "https://www.ursulapires.com/category/all-products",
+      "pages": 3,
+      "emplacement": "img",
+      "contexte": {
+        "alt": "Mon portrait naturel — livre imprimé",
+        "legende": "",
+        "titre": "",
+        "section": "",
+        "page": "Boutique naturopathie — Guides & Packs | Ursula Pires",
+        "fichier_origine": ""
+      },
+      "largeur": 1410,
+      "hauteur": 2000,
+      "largeur_origine": 1800,
+      "hauteur_origine": 2554,
+      "poids": 1398887,
+      "format": "png",
+      "transparence": false,
+      "drapeau": "produit"
+    },
+    {
+      "fichier": "manger-rajeunir-secrets-alimentation.png",
+      "nom": "manger-rajeunir-secrets-alimentation",
+      "origine": "https://static.wixstatic.com/media/efa3bb_8415239d02be408a8190a6d523e7db7a~mv2.png",
+      "page": "https://www.ursulapires.com/category/all-products",
+      "pages": 2,
+      "emplacement": "img",
+      "contexte": {
+        "alt": "Manger pour Rajeunir: Les Secrets d'une Alimentation Anti-Âge",
+        "legende": "",
+        "titre": "",
+        "section": "",
+        "page": "Boutique naturopathie — Guides & Packs | Ursula Pires",
+        "fichier_origine": ""
+      },
+      "largeur": 2000,
+      "hauteur": 1577,
+      "largeur_origine": 2328,
+      "hauteur_origine": 1836,
+      "poids": 1611965,
+      "format": "png",
+      "transparence": true,
+      "drapeau": "produit"
+    },
+    {
+      "fichier": "candida-albicans-comprendre-reequilibrer.png",
+      "nom": "candida-albicans-comprendre-reequilibrer",
+      "origine": "https://static.wixstatic.com/media/efa3bb_cc9aac0f7c944db5a16ac4e983bbcf80~mv2.png",
+      "page": "https://www.ursulapires.com/category/all-products",
+      "pages": 2,
+      "emplacement": "img",
+      "contexte": {
+        "alt": "Candida Albicans: Comprendre & rééquilibrer votre intestin (guide complet)",
+        "legende": "",
+        "titre": "",
+        "section": "",
+        "page": "Boutique naturopathie — Guides & Packs | Ursula Pires",
+        "fichier_origine": ""
+      },
+      "largeur": 1768,
+      "hauteur": 1852,
+      "poids": 660888,
+      "format": "png",
+      "transparence": true,
+      "drapeau": "produit"
+    },
+    {
+      "fichier": "portrait-naturel-livre-imprime-2.png",
+      "nom": "portrait-naturel-livre-imprime-2",
+      "origine": "https://static.wixstatic.com/media/efa3bb_4b2fa059a8a2492d96b36056ddb8981c~mv2.png",
+      "page": "https://www.ursulapires.com/category/all-products",
+      "pages": 3,
+      "emplacement": "img",
+      "contexte": {
+        "alt": "Mon portrait naturel — livre imprimé",
+        "legende": "",
+        "titre": "",
+        "section": "",
+        "page": "Boutique naturopathie — Guides & Packs | Ursula Pires",
+        "fichier_origine": ""
+      },
+      "largeur": 1260,
+      "hauteur": 1764,
+      "poids": 276329,
+      "format": "png",
+      "transparence": true,
+      "drapeau": "produit"
+    },
+    {
+      "fichier": "manger-rajeunir-secrets-alimentation-2.png",
+      "nom": "manger-rajeunir-secrets-alimentation-2",
+      "origine": "https://static.wixstatic.com/media/efa3bb_f7525525d2254098a09ba5d8663b1b04~mv2.png",
+      "page": "https://www.ursulapires.com/category/all-products",
+      "pages": 2,
+      "emplacement": "img",
+      "contexte": {
+        "alt": "Manger pour Rajeunir: Les Secrets d'une Alimentation Anti-Âge",
+        "legende": "",
+        "titre": "",
+        "section": "",
+        "page": "Boutique naturopathie — Guides & Packs | Ursula Pires",
+        "fichier_origine": ""
+      },
+      "largeur": 1080,
+      "hauteur": 1350,
+      "poids": 1290251,
+      "format": "png",
+      "transparence": false,
+      "drapeau": "produit"
+    },
+    {
+      "fichier": "pack-premium.webp",
+      "nom": "pack-premium",
+      "origine": "https://static.wixstatic.com/media/efa3bb_a78ea554dd8647ae8e5b28df69c8b9f2~mv2.webp",
+      "page": "https://www.ursulapires.com/category/all-products",
+      "pages": 2,
+      "emplacement": "img",
+      "contexte": {
+        "alt": "Pack Premium",
+        "legende": "",
+        "titre": "",
+        "section": "",
+        "page": "Boutique naturopathie — Guides & Packs | Ursula Pires",
+        "fichier_origine": ""
+      },
+      "largeur": 1024,
+      "hauteur": 1024,
+      "poids": 53280,
+      "format": "webp",
+      "transparence": false,
+      "drapeau": "produit"
+    },
+    {
+      "fichier": "pack-serenite.webp",
+      "nom": "pack-serenite",
+      "origine": "https://static.wixstatic.com/media/efa3bb_e961798d44fa44edae7d4f6ab5de75de~mv2.webp",
+      "page": "https://www.ursulapires.com/category/all-products",
+      "pages": 2,
+      "emplacement": "img",
+      "contexte": {
+        "alt": "Pack Sérénité",
+        "legende": "",
+        "titre": "",
+        "section": "",
+        "page": "Boutique naturopathie — Guides & Packs | Ursula Pires",
+        "fichier_origine": ""
+      },
+      "largeur": 1024,
+      "hauteur": 1024,
+      "poids": 128294,
+      "format": "webp",
+      "transparence": false,
+      "drapeau": "produit"
+    },
+    {
+      "fichier": "pack-vitalite.webp",
+      "nom": "pack-vitalite",
+      "origine": "https://static.wixstatic.com/media/efa3bb_cf7c9e46a4df451d82439dfaad93ee89~mv2.webp",
+      "page": "https://www.ursulapires.com/category/all-products",
+      "pages": 3,
+      "emplacement": "img",
+      "contexte": {
+        "alt": "Pack Vitalité",
+        "legende": "",
+        "titre": "",
+        "section": "",
+        "page": "Boutique naturopathie — Guides & Packs | Ursula Pires",
+        "fichier_origine": ""
+      },
+      "largeur": 1024,
+      "hauteur": 1024,
+      "poids": 72324,
+      "format": "webp",
+      "transparence": false,
+      "drapeau": "produit"
+    },
+    {
+      "fichier": "boutique-naturopathie-guides-packs.png",
+      "nom": "boutique-naturopathie-guides-packs",
+      "origine": "https://static.wixstatic.com/media/efa3bb_5d8c194bf3be408ea7a43250300b872e~mv2.png",
+      "page": "https://www.ursulapires.com/category/all-products",
+      "pages": 1,
+      "emplacement": "img",
+      "contexte": {
+        "alt": "",
+        "legende": "",
+        "titre": "",
+        "section": "",
+        "page": "Boutique naturopathie — Guides & Packs | Ursula Pires",
+        "fichier_origine": ""
+      },
+      "largeur": 1000,
+      "hauteur": 600,
+      "poids": 26926,
+      "format": "png",
+      "transparence": false,
+      "drapeau": "produit"
+    },
+    {
+      "fichier": "propos-moi.png",
+      "nom": "propos-moi",
+      "origine": "https://static.wixstatic.com/media/efa3bb_8f1bf5b7d214499aad637e02105d2513~mv2.png",
+      "page": "https://www.ursulapires.com/about-1",
+      "pages": 1,
+      "emplacement": "img",
+      "contexte": {
+        "alt": "",
+        "legende": "",
+        "titre": "",
+        "section": "À propos de moi",
+        "page": "À propos de moi",
+        "fichier_origine": ""
+      },
+      "largeur": 1478,
+      "hauteur": 1312,
+      "poids": 2283275,
+      "format": "png",
+      "transparence": true,
+      "drapeau": "portrait"
+    },
+    {
+      "fichier": "propos-moi-2.png",
+      "nom": "propos-moi-2",
+      "origine": "https://static.wixstatic.com/media/efa3bb_ebfdd7242b734d39a88e4d9a93af290f~mv2.png",
+      "page": "https://www.ursulapires.com/about-1",
+      "pages": 1,
+      "emplacement": "img",
+      "contexte": {
+        "alt": "",
+        "legende": "",
+        "titre": "",
+        "section": "À propos de moi",
+        "page": "À propos de moi",
+        "fichier_origine": ""
+      },
+      "largeur": 1080,
+      "hauteur": 1350,
+      "poids": 1046096,
+      "format": "png",
+      "transparence": false,
+      "drapeau": "portrait"
+    },
+    {
+      "fichier": "consultations-naturopathie-visio-ursula.jpg",
+      "nom": "consultations-naturopathie-visio-ursula",
+      "origine": "https://static.wixstatic.com/media/efa3bb_c6b7d30856ad48c5bbc39b767346b5be~mv2.jpg",
+      "page": "https://www.ursulapires.com/ma-proposition",
+      "pages": 1,
+      "emplacement": "img",
+      "contexte": {
+        "alt": "",
+        "legende": "",
+        "titre": "",
+        "section": "",
+        "page": "Consultations naturopathie en visio — Ursula Pires | Tarifs",
+        "fichier_origine": ""
+      },
+      "largeur": 1500,
+      "hauteur": 2000,
+      "largeur_origine": 3024,
+      "hauteur_origine": 4032,
+      "poids": 629061,
+      "format": "jpeg",
+      "transparence": false,
+      "drapeau": "produit"
+    },
+    {
+      "fichier": "consultations-naturopathie-visio-ursula-2.png",
+      "nom": "consultations-naturopathie-visio-ursula-2",
+      "origine": "https://static.wixstatic.com/media/efa3bb_fc1c3a94a5764198a44bab9a68e44458~mv2.png",
+      "page": "https://www.ursulapires.com/ma-proposition",
+      "pages": 1,
+      "emplacement": "img",
+      "contexte": {
+        "alt": "",
+        "legende": "",
+        "titre": "",
+        "section": "",
+        "page": "Consultations naturopathie en visio — Ursula Pires | Tarifs",
+        "fichier_origine": ""
+      },
+      "largeur": 2000,
+      "hauteur": 1500,
+      "largeur_origine": 4032,
+      "hauteur_origine": 3024,
+      "poids": 4863166,
+      "format": "png",
+      "transparence": false,
+      "drapeau": "produit"
+    },
+    {
+      "fichier": "bol-air-jacquier.png",
+      "nom": "bol-air-jacquier",
+      "origine": "https://static.wixstatic.com/media/efa3bb_6bf06cc85235420c8b5be34db51f8472~mv2.png",
+      "page": "https://www.ursulapires.com/ma-proposition",
+      "pages": 1,
+      "emplacement": "img",
+      "contexte": {
+        "alt": "bol d'air Jacquier",
+        "legende": "",
+        "titre": "",
+        "section": "",
+        "page": "Consultations naturopathie en visio — Ursula Pires | Tarifs",
+        "fichier_origine": ""
+      },
+      "largeur": 1500,
+      "hauteur": 2000,
+      "largeur_origine": 3024,
+      "hauteur_origine": 4032,
+      "poids": 6246944,
+      "format": "png",
+      "transparence": false,
+      "drapeau": "produit"
+    },
+    {
+      "fichier": "consultations-naturopathie-visio-ursula-3.jpg",
+      "nom": "consultations-naturopathie-visio-ursula-3",
+      "origine": "https://static.wixstatic.com/media/efa3bb_367e5c3bfb0c42329cfa34af92b80cfa~mv2.jpg",
+      "page": "https://www.ursulapires.com/ma-proposition",
+      "pages": 1,
+      "emplacement": "img",
+      "contexte": {
+        "alt": "",
+        "legende": "",
+        "titre": "",
+        "section": "",
+        "page": "Consultations naturopathie en visio — Ursula Pires | Tarifs",
+        "fichier_origine": ""
+      },
+      "largeur": 1500,
+      "hauteur": 2000,
+      "largeur_origine": 3024,
+      "hauteur_origine": 4032,
+      "poids": 359856,
+      "format": "jpeg",
+      "transparence": false,
+      "drapeau": "produit"
+    },
+    {
+      "fichier": "consultations-naturopathie-visio-ursula-4.jpg",
+      "nom": "consultations-naturopathie-visio-ursula-4",
+      "origine": "https://static.wixstatic.com/media/efa3bb_d4a206c3744d47a29f25ae4b23370b9f~mv2.jpg",
+      "page": "https://www.ursulapires.com/ma-proposition",
+      "pages": 1,
+      "emplacement": "img",
+      "contexte": {
+        "alt": "",
+        "legende": "",
+        "titre": "",
+        "section": "",
+        "page": "Consultations naturopathie en visio — Ursula Pires | Tarifs",
+        "fichier_origine": ""
+      },
+      "largeur": 1186,
+      "hauteur": 2000,
+      "largeur_origine": 1779,
+      "hauteur_origine": 3000,
+      "poids": 279737,
+      "format": "jpeg",
+      "transparence": false,
+      "drapeau": "produit"
+    },
+    {
+      "fichier": "consultations-naturopathie-visio-ursula-5.png",
+      "nom": "consultations-naturopathie-visio-ursula-5",
+      "origine": "https://static.wixstatic.com/media/efa3bb_c808d859390a49f9a696d788cc241ec4~mv2.png",
+      "page": "https://www.ursulapires.com/ma-proposition",
+      "pages": 1,
+      "emplacement": "img",
+      "contexte": {
+        "alt": "",
+        "legende": "",
+        "titre": "",
+        "section": "",
+        "page": "Consultations naturopathie en visio — Ursula Pires | Tarifs",
+        "fichier_origine": ""
+      },
+      "largeur": 1080,
+      "hauteur": 1350,
+      "poids": 1066377,
+      "format": "png",
+      "transparence": false,
+      "drapeau": "produit"
+    },
+    {
+      "fichier": "consultations-naturopathie-visio-ursula-6.png",
+      "nom": "consultations-naturopathie-visio-ursula-6",
+      "origine": "https://static.wixstatic.com/media/efa3bb_48b2236aef0944b090c1b51b0aefcabd~mv2.png",
+      "page": "https://www.ursulapires.com/ma-proposition",
+      "pages": 1,
+      "emplacement": "img",
+      "contexte": {
+        "alt": "",
+        "legende": "",
+        "titre": "",
+        "section": "",
+        "page": "Consultations naturopathie en visio — Ursula Pires | Tarifs",
+        "fichier_origine": ""
+      },
+      "largeur": 1049,
+      "hauteur": 1049,
+      "poids": 1656240,
+      "format": "png",
+      "transparence": false,
+      "drapeau": "produit"
+    },
+    {
+      "fichier": "consultations-naturopathie-visio-ursula-7.png",
+      "nom": "consultations-naturopathie-visio-ursula-7",
+      "origine": "https://static.wixstatic.com/media/efa3bb_9a9f4eaa649949e39f8f889d263707b9~mv2.png",
+      "page": "https://www.ursulapires.com/ma-proposition",
+      "pages": 1,
+      "emplacement": "img",
+      "contexte": {
+        "alt": "",
+        "legende": "",
+        "titre": "",
+        "section": "",
+        "page": "Consultations naturopathie en visio — Ursula Pires | Tarifs",
+        "fichier_origine": ""
+      },
+      "largeur": 1344,
+      "hauteur": 768,
+      "poids": 3098406,
+      "format": "png",
+      "transparence": false,
+      "drapeau": "produit"
+    },
+    {
+      "fichier": "bain-pieds-electrolytique-detoxinant.jpg",
+      "nom": "bain-pieds-electrolytique-detoxinant",
+      "origine": "https://static.wixstatic.com/media/efa3bb_4ac0f4356bd84b90991695798bd315b2~mv2.jpg",
+      "page": "https://www.ursulapires.com/ma-proposition",
+      "pages": 1,
+      "emplacement": "img",
+      "contexte": {
+        "alt": "bain de pieds électrolytique détoxinant",
+        "legende": "",
+        "titre": "",
+        "section": "",
+        "page": "Consultations naturopathie en visio — Ursula Pires | Tarifs",
+        "fichier_origine": ""
+      },
+      "largeur": 768,
+      "hauteur": 1024,
+      "poids": 106560,
+      "format": "jpeg",
+      "transparence": false,
+      "drapeau": "produit"
+    },
+    {
+      "fichier": "seance-mini-quantum-bio.jpg",
+      "nom": "seance-mini-quantum-bio",
+      "origine": "https://static.wixstatic.com/media/efa3bb_71807f1fbd774f0fb7d5972d54e6fc7f~mv2.jpg",
+      "page": "https://www.ursulapires.com/ma-proposition",
+      "pages": 1,
+      "emplacement": "img",
+      "contexte": {
+        "alt": "séance de mini quantum bio résonance",
+        "legende": "",
+        "titre": "",
+        "section": "",
+        "page": "Consultations naturopathie en visio — Ursula Pires | Tarifs",
+        "fichier_origine": ""
+      },
+      "largeur": 768,
+      "hauteur": 1024,
+      "poids": 104594,
+      "format": "jpeg",
+      "transparence": false,
+      "drapeau": "produit"
+    },
+    {
+      "fichier": "consultations-naturopathie-visio-ursula-8.png",
+      "nom": "consultations-naturopathie-visio-ursula-8",
+      "origine": "https://static.wixstatic.com/media/efa3bb_7b2b03abe3af4f948f51c8dbd472e908~mv2.png",
+      "page": "https://www.ursulapires.com/ma-proposition",
+      "pages": 1,
+      "emplacement": "img",
+      "contexte": {
+        "alt": "",
+        "legende": "",
+        "titre": "",
+        "section": "",
+        "page": "Consultations naturopathie en visio — Ursula Pires | Tarifs",
+        "fichier_origine": ""
+      },
+      "largeur": 1024,
+      "hauteur": 768,
+      "poids": 2360909,
+      "format": "png",
+      "transparence": false,
+      "drapeau": "produit"
+    }
+  ],
+  "ecartees": [
+    {
+      "url": "https://www.paypal.com/credit-presentment/ptrk/?t=1796307185&fdata=OBcGAzRHBBYcHAQeSFRMKk90PRgwNE9jVWhoGjAsS0gtRmZoeRNrdFUEPFxwSQtHcFJRUHAFVFZNRF1JG0ZfWV5hfVhkcE1jVyY.Bj1pSylMRnBoYQRxZEFWbA9hXnJXYFRYVnUWTEVYUQIZSVRMKk90flp8Z1dzQ3hwWGl-U1hcV3dobhNpdlVGNhlwKGpHHio7LxdyTEdaUUwAQxQAD090CUtkPAswFTwsVSw4GR0fAiY1Yl8tJgcGMl0iSWpFcEUYCipTTEc5UUwzfzY4NS8FADUIFD0RNw4MPHhpSUhMBC85eRMIdFUoG2sYPA5HcEdJRyBWHUdYMExRHVRMSU90LAQhNRpjVwloTmlpS0pMRiQ5MVZpdDRGdA9hUX1fYFFZX3cFWVJOQF9HG0FMS010aB41PQcmV2gJTnh-UlFbXnFqawJ4bENQZQhjXXpXcEVLR2JBTEc5UUxDA0VMS010aB42cE8CV2h4WGB-WVlaVn9seRNrdFUOO0wnDRQPNUVJJmIWW1FNQF5AGEZbX15kcVpwaFZ7T2hoTHhpAwcZESIHO10sMFVGFRlwKz4VJQsFAzEXKB4JFR8ZSBsOD090aktkPB0lKSI5BnhpKkhMLgoICncbBj0oG2twSWhHcAULEipYAzkQFExRbVRMXV9kfV5wZ15xQnt4WGx-XVBVX2Z5exNpNBcTPFc.NygJNQFJRwMWTCgWBDIxXQUBAw00KwYgcE9hV2ggAS0tGDYeAjYHKlc7MABGdHhwSS0HPRcNR2IUTEcQHhkRTgEeDx90aCpkcF5sRmhoTHhpCQYYCTMqIRNpFVVGE2pwSWhHcBEbAydoCB4NFR8eTBkBE090CUtkNw8uBSxoTnppSwAeOCQ0MVEjIRwVIBlwKGpHNwUEFSYWTEVYUR0CSAYIBA8hIAUrDho7BixoThlpS19VVn9hbANxbUdTZw9kXHJSZFxJR2AWTBIeAgQUDFQtS09jcFx2Y1dyQn1-WmF5WVBbVX9ueRNrdFUKPkw2Gi4XOABJRwMWTFdIQF8TT0QJCwhmLF52Nw17QXsoXmx6WFEJVnQ8PFd7dFVEdBk8Az8BIwEODycWTCZYUVxBHUcOCF8xKAx2NFpxECpwWGspW1xfVX88aQEsMRFUdBlySWoQIhABAmIWLUdYQw5EHUMOU1lkKFhzZVshQy8sXml6D1xeASE9bgN-NhJGdBtwSTkHPw9JRwMWTFdYUU5RDAYYCDE2IQRkcC5jVxwZPA0aLyggRmZ7eRMtIxEJIWc.CSYDcEUoR2JHCBQKHwMRQRwXCxo8JgQaJB4xAjssDjRpS0pMRjIrPUAXMgEOMRlwKGpHYgdcVnVUVFFIEV9GGUAOXwgweFp3NFtxEC8sWWh-CQxMRmR5eUc7MAY4Jl0iGyIJPzsPEypTTEc5UUxDTkFdXA1sflskY1h2Qyp8CTx5WlsIUnQ-Pld-ZEIEMxlwS2pHJxccFCpTTEc5UUxDTkFdXA1sflskY1h2Qyp8CTx5WlsIUnQ-Pld-ZEIEMBlwS2pHIwEODycWTCZYUVpAFENUW1tkcF11Z1dzR3l5X29pS0pMRjctOlssdFUndBkCOH0tZzw7Ig0EPl86UUxTDFQIEh48OxMaJR1jVwloTmh.U19eV39oYAZpdFdGdF0lSWomcEUrKgpyIzImOSAgfzA-OScaB0tkck9jHyc9Cj46Cx0ECCkHLlc6Jh0IOxlwKGpHYEpQUW0HTEdaUUwdSAcOAg87PTUsNU9jNmhoPAl-IV81NAMWa2FxFlVGdhlwCiU5MgsMA2IWLUdYJwQIcjYMGBoKGSkVEzwDOA0MK3hpSUhMFyYqLFwtJysEOVE0Bj85OABJRwMWTCccEiQzZEQUXygNHiYROl0PPgNkJmEvUzYBMgo0KEouYzU3bA03BikCJRxbMRJmKy0JPSsyfUUmGSsvLDMUECt2MSwYXmEMBj8VETBpKWNxdFVEdBkwBSQTPxBJRwMWTFdAR0xRDlRMBQgzLBgaMgE3GD07FgYrBQ0IRmYYeRMOB1VGdhlwBy0ANBY3EiZFAEdYMExRGVRMSU90JA82Ig8lExY9FiktS0gtRmYIFGEcCic2dBlySWoFIwEMDzdoHRQWFBgTWSoEDgs7PQMjOAswBWhoL3hpOig0OAsZDHcaCjI1dBlySWoWIwsMEyBDMgAYHQQcVFRMKk90GiIKAzodIgwbInhpSUhMAyI6LVUXPBBGdHhwSShfN1ReAiBVXlBPQVRRDFZMSx4nLBkgPxovEyc9MDogCwcDAit5eXJpdCE3BmwDLQor&cks=NTg1NzA1ZWNmNzE0YmFmMGY5NDE4ZTMyYjhhYjY1YWI&e=1.0&message_request_id=929da054-5dfb-4c8d-a194-38177d9b0079&bdata=pubid%3DSP6K6XSDN3S9C%26vstrid%3D3c406c971a2645c5fe102e53ffe616ce%26vstid%3D3c406c971a2645c5fe102e53ffe616cf%26ts%3D1796307185&disableSetCookie=true",
+      "raison": "suivi"
+    },
+    {
+      "url": "https://www.paypal.com/credit-presentment/ptrk/?t=1796307192&fdata=OBcGAzRHBBYcHAQeSFRMKk90PRgwNE9jVWhoGjAsS0gtRmZoeRNrdFUEPFxwSQtHcFJRUHAFVFZNRF1JG0ZfWV5hfVhkcE1jVyY.Bj1pSylMRnBoYQRxZEFWbA9hXnJXYFRYVnUWTEVYUQIZSVRMKk90flp8Z1dzQ3hwWGl-U1hcV3dobhNpdlVGNhlwKGpHHio7LxdyTEdaUUwAQxQAD090CUtkPAswFTwsVSw4GR0fAiY1Yl8tJgcGMl0iSWpFcEUYCipTTEc5UUwzfzY4NS8FADUIFD0RNw4MPHhpSUhMBC85eRMIdFUoG2sYPA5HcEdJRyBWHUdYMExRHVRMSU90LAQhNRpjVwloTmlpS0pMRiQ5MVZpdDRGdA9hUX1fYFFZX3cFWVJOQF9HG0FMS010aB41PQcmV2gJTnh-UlFbXnFqawJ4bENQZQhjXXpXcEVLR2JBTEc5UUxDA0VMS010aB42cE8CV2h4WGB-WVlaVn5qeRNrdFUOO0wnDRQPNUVJJmIWW1FNQF5AGEZbX15kcVpwaFZ7T2hoTHhpAwcZESIHO10sMFVGFRlwKz4VJQsFAzEXKB4JFR8ZSBsOD090aktkPB0lKSI5BnhpKkhMLgoICncbBj0oG2twSWhHcAULEipYAzkQFExRbVRMXV9kfV5wZ15xQnt4WGx-XVBVX2Z5exNpNBcTPFc.NygJNQFJRwMWTCgWBDIxXQUBAw00KwYgcE9hV2ggAS0tGDYeAjYHKlc7MABGdHhwSS0HPRcNR2IUTEcQHhkRTgEeDx90aCpkcF5sRmhoTHhpCQYYCTMqIRNpFVVGE2pwSWhHcBEbAydoCB4NFR8eTBkBE090CUtkNw8uBSxoTnppSwAeOCQ0MVEjIRwVIBlwKGpHNwUEFSYWTEVYUR0CSAYIBA8hIAUrDho7BixoThlpS19VVn9hbANxbUdTZw9kXHJSZFxJR2AWTBIeAgQUDFQtS09jcFx2Y1dyQn1-WmF5WVBbVX9ueRNrdFUKPkw2Gi4XOABJRwMWTAdMQlpASEddDA1mKF59aFx6RnwqDT95WQ1YBHFrPVNwdFVEdBk8Az8BIwEODycWTCZYUQxFH0JdD1xlLwl2MFp6T3txX2wrCA9cVCNtOwR7MBVfdBlySWoQIhABAmIWLUdYQw5EHU0MDFlkKFhzZVl7Tn5wCmt7Dw1cASE8O1YsMxBGdBtwSTkHPw9JRwMWTFdYUU5RDAYYCDE2IQRkcC5jVxwZPA0aLyggRmZ7eRMtIxEJIWc.CSYDcEUoR2JHCBQKHwMRQRwXCxo8JgQaJB4xAjssDjRpS0pMRjIrPUAXMgEOMRlwKGpHYgdcVntWC1FIEV9GGUJUUllsLFh2NApzEC8tDD0sDApMRmR5eUc7MAY4Jl0iGyIJPzsPEypTTEc5UUxDTkFdUg8zflskY1h2QXBxWGAtWFoIA3Y-PlYrMRABMRlwS2pHJxccFCpTTEc5UUxDTkFdUg8zflskY1h2QXBxWGAtWFoIA3Y-PlYrMRABNhlwS2pHIwEODycWTCZYUVpAFENUW1tkcF11Z1dzR3l5X29pS0pMRjctOlssdFUndBkCOH0tZzw7Ig0EPl86UUxTDFQIEh48OxMaJR1jVwloTmh.U19eV39oYQBpdFdGdF0lSWomcEUrKgpyIzImOSAgfzA-OScaB0tkck9jHyc9Cj46Cx0ECCkHLlc6Jh0IOxlwKGpHYEpQUW0HTEdaUUwdSAcOAg87PTUsNU9jNmhoPAl-IV81NAMWa2FxFlVGdhlwCiU5MgsMA2IWLUdYJwQIcjYMGBoKGSkVEzwDOA0MK3hpSUhMFyYqLFwtJysEOVE0Bj85OABJRwMWTCccEiQzZEQUXygNHiYROl0PPgNkJmEvUzYBMgo0KEouYzU3bA03BikCJRxbMRJmKy0JPSsyfUUmGSsvLDMUECt2MSwYXmEMBj8VETBpKWNxdFVEdBkwBSQTPxBJRwMWTFVNR0xRDlRMBQgzLBgaMgE3GD07FgYrBQ0IRmYYeRMOB1VGdhlwBy0ANBY3EiZFAEdYMExRGVRMSU90JA82Ig8lExY9FiktS0gtRmYIFGEcCic2dBlySWoFIwEMDzdoHRQWFBgTWSoEDgs7PQMjOAswBWhoL3hpOig0OAsZDHcaCjI1dBlySWoWIwsMEyBDMgAYHQQcVFRMKk90GiIKAzodIgwbInhpSUhMAyI6LVUXPBBGdHhwSX1TYlwMViZUXVYfRlpRDFZMSx4nLBkgPxovEyc9MDogCwcDAit5eXJpdCE3BmwDLQor&cks=ODI5MGFiMjg5YWE1ZDY0MjQyMmJkZDJhMGE5MmNlYzg&e=1.0&message_request_id=df079b4c-063c-47a0-81f2-65128c281b79&bdata=pubid%3DSP6K6XSDN3S9C%26vstrid%3D3c408af71a26479879e23ed1ffdcddfc%26vstid%3D3c408af71a26479879e23ed1ffdcddfd%26ts%3D1796307192&disableSetCookie=true",
+      "raison": "suivi"
+    },
+    {
+      "url": "https://www.paypal.com/credit-presentment/ptrk/?t=1796307202&fdata=OBcGAzRHBBYcHAQeSFRMKk90PRgwNE9jVWhoGjAsS0gtRmZoeRNrdFUEPFxwSQtHcFJRUHAFVFZNRF1JG0ZfWV5hfVhkcE1jVyY.Bj1pSylMRnBubwJ-bUBSbABpXHJXYVNbX3IWTEVYUQIZSVRMKk90flxyYVh6QnxwV2F8U1hdUHRhaRNpdlVGNhlwKGpHHio7LxdyTEdaUUwAQxQAD090CUtkPAswFTwsVSw4GR0fAiY1Yl8tJgcGMl0iSWpFcEUYCipTTEc5UUwzfzY4NS8FADUIFD0RNw4MPHhpSUhMBC85eRMIdFUoG2sYPA5HcEdJRyBWHUdYMExRHVRMSU90LAQhNRpjVwloTmlpS0pMRiQ5MVZpdDRGdA9nX3tQaVBZVnUGXl5BQ19BGkJMS010aB41PQcmV2gJTnh-UlFbXnFqawJ4bENQZQhjXXpXcEVLR2JBTEc5UUxDA0VMS010aB42cE8CV2h4WGB-WVlaVXdqeRNrdFUOO0wnDRQPNUVJJmIWW1FNQF5AGEZbX15kcVpwaFZ7T2hoTHhpAwcZESIHO10sMFVGFRlwKz4VJQsFAzEXKB4JFR8ZSBsOD090aktkPB0lKSI5BnhpKkhMLgoICncbBj0oG2twSWhHcAULEipYAzkQFExRbVRMXV9kfV5wZ15xQnt4WGx-XVBVX2Z5exNpNBcTPFc.NygJNQFJRwMWTCgWBDIxXQUBAw00KwYgcE9hV2ggAS0tGDYeAjYHKlc7MABGdHhwSS0HPRcNR2IUTEcQHhkRTgEeDx90aCpkcF5sRmhoTHhpCQYYCTMqIRNpFVVGE2pwSWhHcBEbAydoCB4NFR8eTBkBE090CUtkNw8uBSxoTnppSwAeOCQ0MVEjIRwVIBlwKGpHNwUEFSYWTEVYUR0CSAYIBA8hIAUrDho7BixoThlpS19VVn9hbANxbUdTZw9kXHJSZFxJR2AWTBIeAgQUDFQtS09jcFx2Y1dyQn1-WmF5WVBbVX9ueRNrdFUKPkw2Gi4XOABJRwMWTFZOSFsSFUNVUgpifl50Mw8gRXl9CWt5DgsOX3M-YAsrdFVEdBk8Az8BIwEODycWTCZYUV1HFUMPUlhtcQ5yZlpzFCgrXGl8DFtcAyU7YAYubU0EdBlySWoQIhABAmIWLUdYQw5EHRddWlpkKFhzZVl6RCh.Wzx5WwwMASE9bQUqYxBGdBtwSTkHPw9JRwMWTFdYUU5RDAYYCDE2IQRkcC5jVxwZPA0aLyggRmZ7eRMtIxEJIWc.CSYDcEUoR2JHCBQKHwMRQRwXCxo8JgQaJB4xAjssDjRpS0pMRjIrPUAXMgEOMRlwKGpHYgdcViEHXVJIEV9GGUJVWA9jfQ90YAsjEC8sWm4qXApMRmR5eUc7MAY4Jl0iGyIJPzsPEypTTEc5UUxDTkFdCF5lfVskY1h2QXF7Dm98D1hcAiY-Pld9YhZRMRlwS2pHJxccFCpTTEc5UUxDTkFdCF5lfVskY1h2QXF7Dm98D1hcAiY-Pld9YhZRNhlwS2pHIwEODycWTCZYUVpGGkVbUlpgcFJ9ZVdzRn56VmhpS0pMRjctOlssdFUndBkCOH0tZzw7Ig0EPl86UUxTDFQIEh48OxMaJR1jVwloTmh.U19eV39paABpdFdGdF0lSWomcEUrKgpyIzImOSAgfzA-OScaB0tkck9jHyc9Cj46Cx0ECCkHLlc6Jh0IOxlwKGpHYEpQUW0HTEdaUUwdSAcOAg87PTUsNU9jNmhoPAl-IV81NAMWa2FxFlVGdhlwCiU5MgsMA2IWLUdYJwQIcjYMGBoKGSkVEzwDOA0MK3hpSUhMFyYqLFwtJysEOVE0Bj85OABJRwMWTCccEiQzZEQUXygNHiYROl0PPgNkJmEvUzYBMgo0KEouYzU3bA03BikCJRxbMRJmKy0JPSsyfUUmGSsvLDMUECt2MSwYXmEMBj8VETBpKWNxdFVEdBkwBSQTPxBJRwMWTFBNR0xRDlRMBQgzLBgaMgE3GD07FgYrBQ0IRmYYeRMOB1VGdhlwBy0ANBY3EiZFAEdYMExRH0FMS010aAcgIh0jESwWGyA4D0hMJ2Z5CH4EASsqBGcWMmpHckVJBTFSCQ8NLx0CQhEYCRoKIA4gPxorECAsHSppSylMRhcZAW0EFCAiB2cdJwUhDjAtNA5oKzRYUU5RDAUfBQogKh4aNw8vHyUwTngIS0g-LwgKDG0cECYqdBlySWoCNAYdARxeCUdYMExRGhAJUwtnegkhMAsjQmhoTHhpGhsIFCI2LF8tOwA4NlAwBiUDPUVJJmIWODYqJD81bDg&cks=MmI0OWM5MjdiZmRmZDdiNzc5ODZmODNjMzk4OWIzNjQ&e=1.0&message_request_id=d1d68d77-b6ab-4a82-8461-0e775df7a925&bdata=pubid%3DSP6K6XSDN3S9C%26vstrid%3D3c40b0041a264782a64e11eaffe57b6c%26vstid%3D3c40b0041a264782a64e11eaffe57b6d%26ts%3D1796307202&disableSetCookie=true",
+      "raison": "suivi"
+    },
+    {
+      "url": "https://www.paypal.com/credit-presentment/ptrk/?t=1796307230&fdata=OBcGAzRHBBYcHAQeSFRMKk90PRgwNE9jVWhoGjAsS0gtRmZoeRNrdFUEPFxwSQtHcFJRUHAFVFZNRF1JG0ZfWV5hfVhkcE1jVyY.Bj1pSylMRnBoYQRxZEFWbA9hXnJXYFRYVnUWTEVYUQIZSVRMKk90flp8Z1dzQ3hwWGl-U1hcV3dobhNpdlVGNhlwKGpHHio7LxdyTEdaUUwAQxQAD090CUtkPAswFTwsVSw4GR0fAiY1Yl8tJgcGMl0iSWpFcEUYCipTTEc5UUwzfzY4NS8FADUIFD0RNw4MPHhpSUhMBC85eRMIdFUoG2sYPA5HcEdJRyBWHUdYMExRHVRMSU90LAQhNRpjVwloTmlpS0pMRiQ5MVZpdDRGdA9hUX1fYFFZX3cFWVJOQF9HG0FMS010aB41PQcmV2gJTnh-UlFbXnFqawJ4bENQZQhjXXpXcEVLR2JBTEc5UUxDA0VMS010aB42cE8CV2h4WGB-WVlaVXRoeRNrdFUOO0wnDRQPNUVJJmIWW1FNQF5AGEZbX15kcVpwaFZ7T2hoTHhpAwcZESIHO10sMFVGFRlwKz4VJQsFAzEXKB4JFR8ZSBsOD090aktkPB0lKSI5BnhpKkhMLgoICncbBj0oG2twSWhHcAULEipYAzkQFExRbVRMXV9kfV5wZ15xQnt4WGx-XVBVX2Z5exNpNBcTPFc.NygJNQFJRwMWTCgWBDIxXQUBAw00KwYgcE9hV2ggAS0tGDYeAjYHKlc7MABGdHhwSS0HPRcNR2IUTEcQHhkRTgEeDx90aCpkcF5sRmhoTHhpCQYYCTMqIRNpFVVGE2pwSWhHcBEbAydoCB4NFR8eTBkBE090CUtkNw8uBSxoTnppSwAeOCQ0MVEjIRwVIBlwKGpHNwUEFSYWTEVYUR0CSAYIBA8hIAUrDho7BixoThlpS19VVn9hbANxbUdTZw9kXHJSZFxJR2AWTBIeAgQUDFQtS09jcFx2Y1dyQn1-WmF5WVBbVX9ueRNrdFUKPkw2Gi4XOABJRwMWTABMSF0VGkFcWldicF50YlgjFygoDWt9WlFVBCNhaQN7dFVEdBk8Az8BIwEODycWTCZYUQtFFUUIXVpkeVNyaFpzRX8oDjgpCFtYV39gO1ZxZEVUdBlySWoQIhABAmIWLUdYQw5EHEddW1tkKFhzZVsnRCx8DTgqWlpcASE9aQUubRBGdBtwSTkHPw9JRwMWTFdYUU5RDAYYCDE2IQRkcC5jVxwZPA0aLyggRmZ7eRMtIxEJIWc.CSYDcEUoR2JHCBQKHwMRQRwXCxo8JgQaJB4xAjssDjRpS0pMRjIrPUAXMgEOMRlwKGpHYgdcV3EHXFNIEV9GGUAIWAtgKwsnYV1zEC8sXm4uUgpMRmR5eUc7MAY4Jl0iGyIJPzsPEypTTEc5UUxDTkFcWF5kfFskY1h2Qyx7CmwqCwtdVHY-Pld5YhJfMRlwS2pHJxccFCpTTEc5UUxDTkFcWF5kfFskY1h2Qyx7CmwqCwtdVHY-Pld5YhJfNhlwS2pHIwEODycWTCZYUVpAFENUW1tkcF11Z1dzR3l5X29pS0pMRjctOlssdFUndBkCOH0tZzw7Ig0EPl86UUxTDFQIEh48OxMaJR1jVwloTmh.U19eV39pawJpdFdGdF0lSWomcEUrKgpyIzImOSAgfzA-OScaB0tkck9jHyc9Cj46Cx0ECCkHLlc6Jh0IOxlwKGpHYEpQUW0HTEdaUUwdSAcOAg87PTUsNU9jNmhoPAl-IV81NAMWa2FxFlVGdhlwCiU5MgsMA2IWLUdYJwQIcjYMGBoKGSkVEzwDOA0MK3hpSUhMFyYqLFwtJysEOVE0Bj85OABJRwMWTCccEiQzZEQUXygNHiYROl0PPgNkJmEvUzYBMgo0KEouYzU3bA03BikCJRxbMRJmKy0JPSsyfUUmGSsvLDMUECt2MSwYXmEMBj8VETBpKWNxdFVEdBkwBSQTPxBJRwMWTF9AUUxTDFQCDAgwOzUmPhssAjswMDonDgxMRgd5eXQadFVEdBk-Di0DIzscAzFaTEc5UUxEDFROS084LBk2MAknKT0wHzxpSylMRhcUC2YXBiVGdBtwSSgUNAABEhxHHwkdBQ4EchwJDwAhIAwsNBwxV2gJTngYKzAyKwYMHWAXEyZGdBtwSTsUPgAdBTdoCwcUGQEJDFQtS08GASUXBTEWMxsETnhrS0gJAiUtP20hMVVGFRlwXCkCYlJZXyUCXgNKFUxRDlRMGhwwOg8rJQMnGD0WDDEpBAcIC2Z5GBNpACQ0AWoUKQY&cks=NWEwNjRkYTUyMTIxMjFiZmJmMjBlMTkwZDM4ZTU2NWQ&e=1.0&message_request_id=7777e6a3-d16f-4742-a9fa-e24c04497c2b&bdata=pubid%3DSP6K6XSDN3S9C%26vstrid%3D3c4120151a2645e2e5bab031ffe17f8c%26vstid%3D3c4120151a2645e2e5bab031ffe17f8d%26ts%3D1796307230&disableSetCookie=true",
+      "raison": "suivi"
+    },
+    {
+      "url": "https://www.paypal.com/credit-presentment/ptrk/?t=1796307240&fdata=OBcGAzRHBBYcHAQeSFRMKk90PRgwNE9jVWhoGjAsS0gtRmZoeRNrdFUEPFxwSQtHcFJRUHAFVFZNRF1JG0ZfWV5hfVhkcE1jVyY.Bj1pSylMRnBoYQRxZEFWbA9hXnJXYFRYVnUWTEVYUQIZSVRMKk90flp8Z1dzQ3hwWGl-U1hcV3dobhNpdlVGNhlwKGpHHio7LxdyTEdaUUwAQxQAD090CUtkPAswFTwsVSw4GR0fAiY1Yl8tJgcGMl0iSWpFcEUYCipTTEc5UUwzfzY4NS8FADUIFD0RNw4MPHhpSUhMBC85eRMIdFUoG2sYPA5HcEdJRyBWHUdYMExRHVRMSU90LAQhNRpjVwloTmlpS0pMRiQ5MVZpdDRGdA9hUX1fYFFZX3cFWVJOQF9HG0FMS010aB41PQcmV2gJTnh-UlFbXnFqawJ4bENQZQhjXXpXcEVLR2JBTEc5UUxDA0VMS010aB42cE8CV2h4WGB-WVlaVXNoeRNrdFUOO0wnDRQPNUVJJmIWW1FNQF5AGEZbX15kcVpwaFZ7T2hoTHhpAwcZESIHO10sMFVGFRlwKz4VJQsFAzEXKB4JFR8ZSBsOD090aktkPB0lKSI5BnhpKkhMLgoICncbBj0oG2twSWhHcAULEipYAzkQFExRbVRMXV9kfV5wZ15xQnt4WGx-XVBVX2Z5exNpNBcTPFc.NygJNQFJRwMWTCgWBDIxXQUBAw00KwYgcE9hV2ggAS0tGDYeAjYHKlc7MABGdHhwSS0HPRcNR2IUTEcQHhkRTgEeDx90aCpkcF5sRmhoTHhpCQYYCTMqIRNpFVVGE2pwSWhHcBEbAydoCB4NFR8eTBkBE090CUtkNw8uBSxoTnppSwAeOCQ0MVEjIRwVIBlwKGpHNwUEFSYWTEVYUR0CSAYIBA8hIAUrDho7BixoThlpS19VVn9hbANxbUdTZw9kXHJSZFxJR2AWTBIeAgQUDFQtS09jcFx2Y1dyQn1-WmF5WVBbVX9ueRNrdFUKPkw2Gi4XOABJRwMWTFJJFQxCHEcID19tLF4kY196QSotXDotXg1dViRpOlcpdFVEdBk8Az8BIwEODycWTCZYUVlASBRfW1wwLFt9NFojRHhxWDosWQoIUyNoaVF5NxEGdBlySWoQIhABAmIWLUdYQw5EHEFbC15kKFhzZVl6QCtwCmF4WlgPASE8PAR7MBZGdBtwSTkHPw9JRwMWTFdYUU5RDAYYCDE2IQRkcC5jVxwZPA0aLyggRmZ7eRMtIxEJIWc.CSYDcEUoR2JHCBQKHwMRQRwXCxo8JgQaJB4xAjssDjRpS0pMRjIrPUAXMgEOMRlwKGpHYgdcV3cBDFZIEV9GGUJVXAxsLFJ1YV8gEC8tC297DwhMRmR5eUc7MAY4Jl0iGyIJPzsPEypTTEc5UUxDTkFcXlg0eVskY1h2QXF.DWAtUlldViU-PlYsY0cCNxlwS2pHJxccFCpTTEc5UUxDTkFcXlg0eVskY1h2QXF.DWAtUlldViU-PlYsY0cCNBlwS2pHIwEODycWTCZYUVpAFENUW1tkcF11Z1dzR3l5X29pS0pMRjctOlssdFUndBkCOH0tZzw7Ig0EPl86UUxTDFQIEh48OxMaJR1jVwloTmh.U19eV39pbAJpdFdGdF0lSWomcEUrKgpyIzImOSAgfzA-OScaB0tkck9jHyc9Cj46Cx0ECCkHLlc6Jh0IOxlwKGpHYEpQUW0HTEdaUUwdSAcOAg87PTUsNU9jNmhoPAl-IV81NAMWa2FxFlVGdhlwCiU5MgsMA2IWLUdYJwQIcjYMGBoKGSkVEzwDOA0MK3hpSUhMFyYqLFwtJysEOVE0Bj85OABJRwMWTCccEiQzZEQUXygNHiYROl0PPgNkJmEvUzYBMgo0KEouYzU3bA03BikCJRxbMRJmKy0JPSsyfUUmGSsvLDMUECt2MSwYXmEMBj8VETBpKWNxdFVEdBkwBSQTPxBJRwMWTFBAUUxTDFQCDAgwOzUmPhssAjswMDonDgxMRgd5eXQadFVEdBk-Di0DIzscAzFaTEc5UUxEDFROS084LBk2MAknKT0wHzxpSylMRhcUC2YXBiVGdBtwSSgUNAABEhxHHwkdBQ4EchwJDwAhIAwsNBwxV2gJTngYKzAyKwYMHWAXEyZGdBtwSTsUPgAdBTdoCwcUGQEJDFQtS08GASUXBTEWMxsETnhrS0gJAiUtP20hMVVGFRlwXHtQaAZcViJVXwMcEkxRDlRMGhwwOg8rJQMnGD0WDDEpBAcIC2Z5GBNpACQ0AWoUKQY&cks=MThjOTEzMDUyZDA5NjM1ZDAxNTE4OWRiM2Q4MDg5NjY&e=1.0&message_request_id=f56d3cf7-2039-4703-9c5e-c3df72afc018&bdata=pubid%3DSP6K6XSDN3S9C%26vstrid%3D3c4146a01a264786b9e8001bffdd63ea%26vstid%3D3c4146a01a264786b9e8001bffdd63eb%26ts%3D1796307240&disableSetCookie=true",
+      "raison": "suivi"
+    },
+    {
+      "url": "https://static.wixstatic.com/media/23fd2a2be53141ed810f4d3dcdcd01fa.png",
+      "raison": "icone"
+    },
+    {
+      "url": "https://static.wixstatic.com/media/81af6121f84c41a5b4391d7d37fce12a.png",
+      "raison": "icone"
+    },
+    {
+      "url": "https://static.wixstatic.com/media/203dcdc2ac8b48de89313f90d2a4cda1.png",
+      "raison": "icone"
+    },
+    {
+      "url": "https://static.wixstatic.com/media/0fdef751204647a3bbd7eaa2827ed4f9.png",
+      "raison": "icone"
+    },
+    {
+      "url": "https://static.wixstatic.com/media/01c3aff52f2a4dffa526d7a9843d46ea.png",
+      "raison": "icone"
+    },
+    {
+      "url": "https://static.wixstatic.com/media/11062b_30de4e7217e64dfdadc3ea03beea7b94~mv2.png",
+      "raison": "icone"
+    },
+    {
+      "url": "https://static.wixstatic.com/media/6ea5b4a88f0b4f91945b40499aa0af00.png",
+      "raison": "icone"
+    },
+    {
+      "url": "https://wixmp-6613fa290e8c1ac70a0297b6.wixmp.com/payment-method-types/buyer/850b8046-dfd5-4a49-a88f-22509da560b3_67_promotional_message_light__.svg",
+      "raison": "icone"
+    },
+    {
+      "url": "https://static.parastorage.com/services/santa-resources/resources/editor/designPanel/panelTypes/google_maps_pin_icon.png",
+      "raison": "icone"
+    },
+    {
+      "url": "https://maps.gstatic.com/mapfiles/transparent.png",
+      "raison": "icone"
+    },
+    {
+      "url": "https://static.wixstatic.com/media/a554f2e31a98ac7ddde7be7d203844a5.png",
+      "raison": "176 px de large"
+    },
+    {
+      "url": "https://www.google.fr/ads/ga-audiences?t=sr&slf_rd=1&_r=4&ngs=1&ibt=1&tid=G-J0EFW2BXX7&cid=594249551.1796307106&gtm=45je6c11v9198680472za200zd9198680472xf1&rcb=4&aip=1&uid=998fb064-e6e1-4c63-b330-2df3353553be&dma=1&dma_cps=a&gcs=G111&gcd=13t3t3t2t5l1&npa=0&frm=0&tag_exp=115616986%7E115938465%7E115938468%7E120213116%7E120385422%7E124324574%7E124324582&z=2018186060",
+      "raison": "1 px de large"
+    },
+    {
+      "url": "https://static.wixstatic.com/media/efa3bb_49d0daae7927439c8a543587d3cea414~mv2.jpg",
+      "raison": "267 px de large"
+    },
+    {
+      "url": "https://www.google.fr/ads/ga-audiences?t=sr&slf_rd=1&_r=4&ngs=1&ibt=1&tid=G-J0EFW2BXX7&cid=594249551.1796307106&gtm=45je6c11v9198680472za200zd9198680472xf1&rcb=10&aip=1&uid=998fb064-e6e1-4c63-b330-2df3353553be&dma=1&dma_cps=a&gcs=G111&gcd=13t3t3t2t5l1&npa=0&frm=0&tag_exp=0%7E115938466%7E115938469%7E120213116%7E120385423%7E124664543&z=1392696113",
+      "raison": "1 px de large"
+    },
+    {
+      "url": "https://maps.gstatic.com/mapfiles/api-3/images/drag-cross_hdpi.png",
+      "raison": "26 px de large"
+    },
+    {
+      "url": "https://lh3.googleusercontent.com/a/ACg8ocL8elE5HmzfyMZ9pCaH9DjJRhKW1VqRldMjRNKk4m7eCEGF4c-zXQ%3Ds96-c",
+      "raison": "96 px de large"
+    },
+    {
+      "url": "https://static.wixstatic.com/media/efa3bb_cf7c9e46a4df451d82439dfaad93ee89~mv2.webp",
+      "raison": "meme image que https://static.wixstatic.com/media/efa3bb_cf7c9e46a4df451d82439dfaad93ee89~mv2.webp en 1024x1024"
+    }
+  ]
+}

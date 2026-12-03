@@ -1,0 +1,37 @@
+… fichiers
+  fait en 0 s
+… ouverture
+  fait en 7 s
+… mesures
+  fait en 14 s
+… mesures:balayage
+  fait en 6 s
+… films
+  fait en 31 s
+… bords
+  fait en 21 s
+… parcours:intro
+  fait en 17 s
+… parcours:menu
+  fait en 4 s
+… parcours:liens
+  fait en 7 s
+… parcours:hauteur
+  fait en 7 s
+… parcours:projet
+  fait en 18 s
+… ecran
+  fait en 3 s
+… fluidite
+  fait en 44 s
+… mouvement
+  fait en 14 s
+… vitesse
+  fait en 4 s
+… captures
+  fait en 20 s
+… safari
+  fait en 0 s
+
+Échecs : 0 · À regarder : 4 · Non lancé : 1
+Rapport : /home/claude/ursula-pires-maquette/_audit/rapport/rapport.md (passe 20261203-151945-standard-cible)

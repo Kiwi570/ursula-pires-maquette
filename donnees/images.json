@@ -1,0 +1,1229 @@
+{
+  "logo": {
+    "nom": "logo",
+    "source": "recu/logo.png",
+    "role": "logo",
+    "alt": "Ursula Pires, naturopathie",
+    "grok": false,
+    "mention": null,
+    "beaute": null,
+    "empreinte": "9973488cb7f779dd",
+    "ratio": null,
+    "largeurs": [
+      240,
+      480
+    ],
+    "mobile": null,
+    "cadrage": null,
+    "sujet": null,
+    "zones_calmes": null,
+    "zone_texte": null,
+    "recadrage": null,
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "logo-240.webp",
+      "logo-480.webp"
+    ],
+    "poids": {
+      "logo-240.webp": 3120,
+      "logo-480.webp": 7236
+    },
+    "media": "c.media({ nom: 'logo', alt: \"Ursula Pires, naturopathie\", sizes: '240px' })"
+  },
+  "ursula-portrait": {
+    "nom": "ursula-portrait",
+    "source": "recu/ursula-portrait-x15.png",
+    "role": "portrait",
+    "alt": "Ursula Pires, naturopathe, sourit dans son cabinet",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "320a7d3bc5ea99fd",
+    "ratio": "4:5",
+    "largeurs": [
+      640,
+      960
+    ],
+    "mobile": {
+      "ratio": "4:5",
+      "largeurs": [
+        640,
+        1080
+      ],
+      "cadrage": "50% 34%"
+    },
+    "cadrage": "50% 34%",
+    "sujet": {
+      "x": 0,
+      "y": 3.3,
+      "l": 100,
+      "h": 96.7
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.2,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.16,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0.13,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.1,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 960,
+      "height": 1200,
+      "source": [
+        960,
+        1281
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "960 px de large"
+    ],
+    "avertissements": [],
+    "fichiers": [
+      "ursula-portrait-640.webp",
+      "ursula-portrait-960.webp",
+      "ursula-portrait-mobile-640.webp",
+      "ursula-portrait-mobile-1080.webp"
+    ],
+    "poids": {
+      "ursula-portrait-640.webp": 38606,
+      "ursula-portrait-960.webp": 89380,
+      "ursula-portrait-mobile-640.webp": 38606,
+      "ursula-portrait-mobile-1080.webp": 98264
+    },
+    "media": "c.media({ nom: 'ursula-portrait', alt: \"Ursula Pires, naturopathe, sourit dans son cabinet\", cadrage: '50% 34%', cadrageMobile: '50% 34%', sizes: '(max-width: 760px) 100vw, 40vw', ratio: '4 / 5' })"
+  },
+  "ursula-cabinet": {
+    "nom": "ursula-cabinet",
+    "source": "recu/ursula-bras-croises-x15.png",
+    "role": "portrait",
+    "alt": "Ursula Pires, bras croisés, devant les étagères de son cabinet",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "40a632324956ada1",
+    "ratio": "4:5",
+    "largeurs": [
+      640,
+      960
+    ],
+    "mobile": null,
+    "cadrage": "32% 38%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 75,
+      "h": 98.8
+    },
+    "zones_calmes": [
+      {
+        "cote": "droite",
+        "score": 0.38,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.32,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0.11,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.07,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 56,
+      "width": 960,
+      "height": 1200,
+      "source": [
+        960,
+        1281
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "960 px de large"
+    ],
+    "avertissements": [],
+    "fichiers": [
+      "ursula-cabinet-640.webp",
+      "ursula-cabinet-960.webp"
+    ],
+    "poids": {
+      "ursula-cabinet-640.webp": 52498,
+      "ursula-cabinet-960.webp": 124514
+    },
+    "media": "c.media({ nom: 'ursula-cabinet', alt: \"Ursula Pires, bras croisés, devant les étagères de son cabinet\", cadrage: '32% 38%', sizes: '(max-width: 760px) 100vw, 40vw', ratio: '4 / 5' })"
+  },
+  "ursula-officine": {
+    "nom": "ursula-officine",
+    "source": "recu/consultations-naturopathie-visio-ursula-3.jpg",
+    "role": "portrait",
+    "alt": "Ursula Pires en blouse blanche, devant les étagères de compléments du cabinet",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "114f59dccee04227",
+    "ratio": "3:4",
+    "largeurs": [
+      640,
+      1000
+    ],
+    "mobile": null,
+    "cadrage": "72% 42%",
+    "sujet": {
+      "x": 0,
+      "y": 3.1,
+      "l": 100,
+      "h": 96.9
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.05,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1500,
+      "height": 2000,
+      "source": [
+        1500,
+        2000
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "ursula-officine-640.webp",
+      "ursula-officine-1000.webp"
+    ],
+    "poids": {
+      "ursula-officine-640.webp": 50170,
+      "ursula-officine-1000.webp": 86798
+    },
+    "media": "c.media({ nom: 'ursula-officine', alt: \"Ursula Pires en blouse blanche, devant les étagères de compléments du cabinet\", cadrage: '72% 42%', sizes: '(max-width: 760px) 100vw, 40vw', ratio: '3 / 4' })"
+  },
+  "cabinet-agadir": {
+    "nom": "cabinet-agadir",
+    "source": "recu/consultations-naturopathie-visio-ursula-2.png",
+    "role": "carte-service",
+    "alt": "La salle de soins du cabinet d'Agadir, lumière douce",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "834114da089ca733",
+    "ratio": "4:3",
+    "largeurs": [
+      800,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "64% 60%",
+    "sujet": {
+      "x": 3.1,
+      "y": 4.2,
+      "l": 93.8,
+      "h": 95.8
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.26,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.23,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.05,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.01,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 2000,
+      "height": 1500,
+      "source": [
+        2000,
+        1500
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "cabinet-agadir-800.webp",
+      "cabinet-agadir-1600.webp"
+    ],
+    "poids": {
+      "cabinet-agadir-800.webp": 34698,
+      "cabinet-agadir-1600.webp": 109610
+    },
+    "media": "c.media({ nom: 'cabinet-agadir', alt: \"La salle de soins du cabinet d'Agadir, lumière douce\", cadrage: '64% 60%', sizes: '(max-width: 760px) 100vw, 33vw', ratio: '4 / 3' })"
+  },
+  "produit-candida": {
+    "nom": "produit-candida",
+    "source": "recu/candida-albicans-comprendre-reequilibrer.png",
+    "role": "produit",
+    "alt": "Couverture du guide Candida albicans : comprendre et rééquilibrer votre intestin",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "f78fd78981818a4f",
+    "ratio": "1768:1852",
+    "largeurs": [
+      800,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "50% 50%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 96.8,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.37,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.27,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.18,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.17,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1768,
+      "height": 1852,
+      "source": [
+        1768,
+        1852
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "produit-candida-800.webp",
+      "produit-candida-1600.webp"
+    ],
+    "poids": {
+      "produit-candida-800.webp": 27740,
+      "produit-candida-1600.webp": 64136
+    },
+    "media": "c.media({ nom: 'produit-candida', alt: \"Couverture du guide Candida albicans : comprendre et rééquilibrer votre intestin\", sizes: '(max-width: 760px) 50vw, 25vw', ratio: '1768 / 1852' })"
+  },
+  "produit-rajeunir": {
+    "nom": "produit-rajeunir",
+    "source": "recu/manger-rajeunir-secrets-alimentation-2.png",
+    "role": "produit",
+    "alt": "Couverture de l'ebook Manger pour rajeunir",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "0e52c626b07df20b",
+    "ratio": "4:5",
+    "largeurs": [
+      800,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "50% 50%",
+    "sujet": {
+      "x": 15.4,
+      "y": 6.3,
+      "l": 73.1,
+      "h": 84.4
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.35,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.32,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.31,
+        "ton": "clair"
+      },
+      {
+        "cote": "haut",
+        "score": 0.26,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1080,
+      "height": 1350,
+      "source": [
+        1080,
+        1350
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "1080 px de large"
+    ],
+    "avertissements": [
+      "agrandie 1,48 fois (source de 1080 px après recadrage)"
+    ],
+    "fichiers": [
+      "produit-rajeunir-800.webp",
+      "produit-rajeunir-1600.webp"
+    ],
+    "poids": {
+      "produit-rajeunir-800.webp": 35124,
+      "produit-rajeunir-1600.webp": 77060
+    },
+    "media": "c.media({ nom: 'produit-rajeunir', alt: \"Couverture de l'ebook Manger pour rajeunir\", sizes: '(max-width: 760px) 50vw, 25vw', ratio: '4 / 5' })"
+  },
+  "produit-portrait": {
+    "nom": "produit-portrait",
+    "source": "recu/portrait-naturel-livre-imprime.png",
+    "role": "produit",
+    "alt": "Couverture d'exemple du livre Mon portrait naturel, bilan holistique personnalisé",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "eb6c1002cd00d5e4",
+    "ratio": "1410:2000",
+    "largeurs": [
+      800,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "50% 50%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 95.7,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.18,
+        "ton": "clair"
+      },
+      {
+        "cote": "haut",
+        "score": 0.14,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.12,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.12,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1410,
+      "height": 2000,
+      "source": [
+        1410,
+        2000
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,13 fois (source de 1410 px après recadrage)"
+    ],
+    "fichiers": [
+      "produit-portrait-800.webp",
+      "produit-portrait-1600.webp"
+    ],
+    "poids": {
+      "produit-portrait-800.webp": 49660,
+      "produit-portrait-1600.webp": 119562
+    },
+    "media": "c.media({ nom: 'produit-portrait', alt: \"Couverture d'exemple du livre Mon portrait naturel, bilan holistique personnalisé\", sizes: '(max-width: 760px) 50vw, 25vw', ratio: '1410 / 2000' })"
+  },
+  "grok/plantes-table": {
+    "nom": "grok/plantes-table",
+    "source": "recu/grok/plantes-table.jpg",
+    "role": "section-fond",
+    "alt": "Plantes séchées, racines de gingembre et graines de fenouil posées sur un drap de lin",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 5,
+    "empreinte": "3ea22e303ed1de0e",
+    "ratio": "16:9",
+    "largeurs": [
+      640,
+      1280,
+      1920,
+      2560
+    ],
+    "mobile": {
+      "ratio": "9:16",
+      "largeurs": [
+        640,
+        1080
+      ],
+      "cadrage": "55% 68%"
+    },
+    "cadrage": "70% 57%",
+    "sujet": {
+      "x": 43.8,
+      "y": 5.6,
+      "l": 53.1,
+      "h": 88.9
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.82,
+        "ton": "clair"
+      },
+      {
+        "cote": "haut",
+        "score": 0.26,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.11,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": "gauche",
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1792,
+      "height": 1008,
+      "source": [
+        1792,
+        1008
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,43 fois (source de 1792 px après recadrage)"
+    ],
+    "fichiers": [
+      "grok/plantes-table-640.webp",
+      "grok/plantes-table-1280.webp",
+      "grok/plantes-table-1920.webp",
+      "grok/plantes-table-2560.webp",
+      "grok/plantes-table-mobile-640.webp",
+      "grok/plantes-table-mobile-1080.webp"
+    ],
+    "poids": {
+      "grok/plantes-table-640.webp": 43554,
+      "grok/plantes-table-1280.webp": 189552,
+      "grok/plantes-table-1920.webp": 269876,
+      "grok/plantes-table-2560.webp": 299910,
+      "grok/plantes-table-mobile-640.webp": 130060,
+      "grok/plantes-table-mobile-1080.webp": 301494
+    },
+    "media": "c.media({ nom: 'grok/plantes-table', alt: \"Plantes séchées, racines de gingembre et graines de fenouil posées sur un drap de lin\", cadrage: '70% 57%', cadrageMobile: '55% 68%', sizes: '100vw' })"
+  },
+  "grok/villa-patio": {
+    "nom": "grok/villa-patio",
+    "source": "recu/grok/villa-patio.jpg",
+    "role": "section-fond",
+    "alt": "Patio blanchi à la chaux d'une villa d'Agadir, palmier et bougainvillier",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 5,
+    "empreinte": "19671b3b085895d5",
+    "ratio": "16:9",
+    "largeurs": [
+      640,
+      1280,
+      1920,
+      2560
+    ],
+    "mobile": {
+      "ratio": "9:16",
+      "largeurs": [
+        640,
+        1080
+      ],
+      "cadrage": "51% 54%"
+    },
+    "cadrage": "50% 56%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": "bas",
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1792,
+      "height": 1008,
+      "source": [
+        1792,
+        1008
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,43 fois (source de 1792 px après recadrage)"
+    ],
+    "fichiers": [
+      "grok/villa-patio-640.webp",
+      "grok/villa-patio-1280.webp",
+      "grok/villa-patio-1920.webp",
+      "grok/villa-patio-2560.webp",
+      "grok/villa-patio-mobile-640.webp",
+      "grok/villa-patio-mobile-1080.webp"
+    ],
+    "poids": {
+      "grok/villa-patio-640.webp": 55400,
+      "grok/villa-patio-1280.webp": 192596,
+      "grok/villa-patio-1920.webp": 260170,
+      "grok/villa-patio-2560.webp": 289272,
+      "grok/villa-patio-mobile-640.webp": 150870,
+      "grok/villa-patio-mobile-1080.webp": 262788
+    },
+    "media": "c.media({ nom: 'grok/villa-patio', alt: \"Patio blanchi à la chaux d'une villa d'Agadir, palmier et bougainvillier\", cadrage: '50% 56%', cadrageMobile: '51% 54%', sizes: '100vw' })"
+  },
+  "grok/visio-table": {
+    "nom": "grok/visio-table",
+    "source": "recu/grok/visio-table.jpg",
+    "role": "carte-service",
+    "alt": "Table près d'une fenêtre, tasse de tisane et carnet fermé",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "e4cfa268f500e4ef",
+    "ratio": "4:3",
+    "largeurs": [
+      800,
+      1168
+    ],
+    "mobile": null,
+    "cadrage": "50% 57%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 95.5
+    },
+    "zones_calmes": [
+      {
+        "cote": "droite",
+        "score": 0.21,
+        "ton": "clair"
+      },
+      {
+        "cote": "haut",
+        "score": 0.21,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.1,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 79,
+      "top": 0,
+      "width": 1536,
+      "height": 1152,
+      "source": [
+        1728,
+        1152
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "grok/visio-table-800.webp",
+      "grok/visio-table-1168.webp"
+    ],
+    "poids": {
+      "grok/visio-table-800.webp": 41430,
+      "grok/visio-table-1168.webp": 73916
+    },
+    "media": "c.media({ nom: 'grok/visio-table', alt: \"Table près d'une fenêtre, tasse de tisane et carnet fermé\", cadrage: '50% 57%', sizes: '(max-width: 760px) 100vw, 33vw', ratio: '4 / 3' })"
+  },
+  "grok/cabinet-salle": {
+    "nom": "grok/cabinet-salle",
+    "source": "recu/grok/cabinet-salle.jpg",
+    "role": "carte-service",
+    "alt": "Salle de soins blanchie à la chaux, table couverte de lin",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "0a30347514cba4e2",
+    "ratio": "4:3",
+    "largeurs": [
+      800,
+      1168
+    ],
+    "mobile": null,
+    "cadrage": "36% 54%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 98.4,
+      "h": 95.5
+    },
+    "zones_calmes": [
+      {
+        "cote": "droite",
+        "score": 0.48,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.34,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.09,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.01,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1536,
+      "height": 1152,
+      "source": [
+        1728,
+        1152
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "grok/cabinet-salle-800.webp",
+      "grok/cabinet-salle-1168.webp"
+    ],
+    "poids": {
+      "grok/cabinet-salle-800.webp": 46864,
+      "grok/cabinet-salle-1168.webp": 89258
+    },
+    "media": "c.media({ nom: 'grok/cabinet-salle', alt: \"Salle de soins blanchie à la chaux, table couverte de lin\", cadrage: '36% 54%', sizes: '(max-width: 760px) 100vw, 33vw', ratio: '4 / 3' })"
+  },
+  "grok/terrasse-ocean": {
+    "nom": "grok/terrasse-ocean",
+    "source": "recu/grok/terrasse-ocean.jpg",
+    "role": "galerie",
+    "alt": "Terrasse d'une villa face à l'océan au coucher du soleil",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "fdffabadd6a1f5cd",
+    "ratio": "16:9",
+    "largeurs": [
+      1024,
+      1168,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "48% 43%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.13,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.1,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1792,
+      "height": 1008,
+      "source": [
+        1792,
+        1008
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "grok/terrasse-ocean-1024.webp",
+      "grok/terrasse-ocean-1168.webp",
+      "grok/terrasse-ocean-1600.webp"
+    ],
+    "poids": {
+      "grok/terrasse-ocean-1024.webp": 86206,
+      "grok/terrasse-ocean-1168.webp": 109580,
+      "grok/terrasse-ocean-1600.webp": 176050
+    },
+    "media": "c.media({ nom: 'grok/terrasse-ocean', alt: \"Terrasse d'une villa face à l'océan au coucher du soleil\", cadrage: '48% 43%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '16 / 9' })"
+  },
+  "grok/porte-cour": {
+    "nom": "grok/porte-cour",
+    "source": "recu/grok/porte-cour-x.jpg",
+    "role": "portrait",
+    "alt": "Porte en bois entrouverte sur une cour ensoleillée",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 5,
+    "empreinte": "f8ad919b14b7b444",
+    "ratio": "4:5",
+    "largeurs": [
+      640,
+      1320
+    ],
+    "mobile": {
+      "ratio": "9:16",
+      "largeurs": [
+        640,
+        1080
+      ],
+      "cadrage": "53% 70%"
+    },
+    "cadrage": "57% 64%",
+    "sujet": {
+      "x": 0,
+      "y": 6.3,
+      "l": 95.5,
+      "h": 93.7
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.52,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.26,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.12,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 330,
+      "width": 1320,
+      "height": 1650,
+      "source": [
+        1320,
+        1980
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "grok/porte-cour-640.webp",
+      "grok/porte-cour-1320.webp",
+      "grok/porte-cour-mobile-640.webp",
+      "grok/porte-cour-mobile-1080.webp"
+    ],
+    "poids": {
+      "grok/porte-cour-640.webp": 78286,
+      "grok/porte-cour-1320.webp": 254178,
+      "grok/porte-cour-mobile-640.webp": 95750,
+      "grok/porte-cour-mobile-1080.webp": 212564
+    },
+    "media": "c.media({ nom: 'grok/porte-cour', alt: \"Porte en bois entrouverte sur une cour ensoleillée\", cadrage: '57% 64%', cadrageMobile: '53% 70%', sizes: '(max-width: 760px) 100vw, 40vw', ratio: '4 / 5' })"
+  },
+  "grok/infusion-aube": {
+    "nom": "grok/infusion-aube",
+    "source": "recu/grok/infusion-aube.jpg",
+    "role": "section-fond",
+    "alt": "Tasse de tisane sur un rebord de fenêtre à l'aube",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 5,
+    "empreinte": "a4087f3a7172de44",
+    "ratio": "16:9",
+    "largeurs": [
+      640,
+      1280,
+      1920,
+      2560
+    ],
+    "mobile": {
+      "ratio": "9:16",
+      "largeurs": [
+        640,
+        1080
+      ],
+      "cadrage": "73% 45%"
+    },
+    "cadrage": "67% 37%",
+    "sujet": {
+      "x": 40.6,
+      "y": 0,
+      "l": 59.4,
+      "h": 94.4
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.89,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0.33,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0.08,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": "gauche",
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1792,
+      "height": 1008,
+      "source": [
+        1792,
+        1008
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,43 fois (source de 1792 px après recadrage)"
+    ],
+    "fichiers": [
+      "grok/infusion-aube-640.webp",
+      "grok/infusion-aube-1280.webp",
+      "grok/infusion-aube-1920.webp",
+      "grok/infusion-aube-2560.webp",
+      "grok/infusion-aube-mobile-640.webp",
+      "grok/infusion-aube-mobile-1080.webp"
+    ],
+    "poids": {
+      "grok/infusion-aube-640.webp": 21230,
+      "grok/infusion-aube-1280.webp": 68818,
+      "grok/infusion-aube-1920.webp": 114438,
+      "grok/infusion-aube-2560.webp": 164082,
+      "grok/infusion-aube-mobile-640.webp": 80112,
+      "grok/infusion-aube-mobile-1080.webp": 177970
+    },
+    "media": "c.media({ nom: 'grok/infusion-aube', alt: \"Tasse de tisane sur un rebord de fenêtre à l'aube\", cadrage: '67% 37%', cadrageMobile: '73% 45%', sizes: '100vw' })"
+  },
+  "grok/cabinet-lumiere": {
+    "nom": "grok/cabinet-lumiere",
+    "source": "recu/grok/cabinet-lumiere-x.jpg",
+    "role": "portrait",
+    "alt": "Coin de consultation lumineux, fauteuil en lin et thé à la menthe",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "884f6c507ae1d72c",
+    "ratio": "4:5",
+    "largeurs": [
+      480
+    ],
+    "mobile": null,
+    "cadrage": "49% 52%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 95.5,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.21,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.13,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 330,
+      "width": 1320,
+      "height": 1650,
+      "source": [
+        1320,
+        1980
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "grok/cabinet-lumiere-480.webp"
+    ],
+    "poids": {
+      "grok/cabinet-lumiere-480.webp": 53248
+    },
+    "media": "c.media({ nom: 'grok/cabinet-lumiere', alt: \"Coin de consultation lumineux, fauteuil en lin et thé à la menthe\", cadrage: '49% 52%', sizes: '(max-width: 760px) 100vw, 40vw', ratio: '4 / 5' })"
+  },
+  "grok/pousse-404": {
+    "nom": "grok/pousse-404",
+    "source": "recu/grok/pousse-404.jpg",
+    "role": "section-fond",
+    "alt": "Une jeune pousse sort de la terre sèche",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "29d6572f30bbe424",
+    "ratio": "16:9",
+    "largeurs": [
+      640,
+      1280,
+      1920,
+      2560
+    ],
+    "mobile": {
+      "ratio": "9:16",
+      "largeurs": [
+        640
+      ],
+      "cadrage": "50% 69%"
+    },
+    "cadrage": "66% 69%",
+    "sujet": {
+      "x": 28.1,
+      "y": 27.8,
+      "l": 68.8,
+      "h": 72.2
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.6,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.25,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.03,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.01,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": "gauche",
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1792,
+      "height": 1008,
+      "source": [
+        1792,
+        1008
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "version téléphone sans 1080 px (source trop petite)",
+      "agrandie 1,43 fois (source de 1792 px après recadrage)"
+    ],
+    "fichiers": [
+      "grok/pousse-404-640.webp",
+      "grok/pousse-404-1280.webp",
+      "grok/pousse-404-1920.webp",
+      "grok/pousse-404-2560.webp",
+      "grok/pousse-404-mobile-640.webp"
+    ],
+    "poids": {
+      "grok/pousse-404-640.webp": 41846,
+      "grok/pousse-404-1280.webp": 106890,
+      "grok/pousse-404-1920.webp": 167562,
+      "grok/pousse-404-2560.webp": 228564,
+      "grok/pousse-404-mobile-640.webp": 61830
+    },
+    "media": "c.media({ nom: 'grok/pousse-404', alt: \"Une jeune pousse sort de la terre sèche\", cadrage: '66% 69%', cadrageMobile: '50% 69%', sizes: '100vw' })"
+  }
+}

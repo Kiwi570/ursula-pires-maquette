@@ -1,0 +1,249 @@
+<!doctype html>
+<html lang="fr" data-v="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Contact et rendez-vous : Ursula Pires, naturopathe</title>
+<meta name="description" content="Réservez l’appel découverte gratuit de 15 min, une consultation en visio ou un soin au cabinet d’Agadir. Téléphone, e-mail, adresse.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://ursula-pires-maquette.vercel.app/contact">
+<style>:root{--fond:#ECEEE5;--texte:#1E2420;--voile-fond:#24201B;--menu-fond:#ECEEE5}:root { --entete-h: 72px; --barres-h: 0px; } html { background: var(--fond); color: var(--texte); scrollbar-gutter: stable; } body { margin: 0; background: var(--fond); } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime] { opacity: 0; } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime].vu { opacity: 1; } [data-voile] { position: fixed; inset: 0; z-index: 900; background: var(--voile-fond); transform: translateY(100%); visibility: hidden; pointer-events: none; } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) [data-voile] { transform: none; visibility: visible; } html.secours [data-voile] { visibility: hidden !important; } .ouverture-panneau { position: fixed; inset: 0; z-index: 850; display: none; place-content: center; justify-items: center; background: var(--ouverture-fond, var(--voile-fond)); color: var(--fond); text-align: center; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) .ouverture-panneau { display: grid; } html.defilement-bloque, html.defilement-bloque body, html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie), html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) body, html[data-arrivee="voile"]:not(.voile-leve):not(.secours), html[data-arrivee="voile"]:not(.voile-leve):not(.secours) body { overflow: hidden; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) { background-color: var(--ouverture-fond, var(--voile-fond)); } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) { background-color: var(--voile-fond); }</style>
+<script>(function () {
+var d = document.documentElement, ss = null, ls = null;
+try { ss = window.sessionStorage; ls = window.localStorage; } catch (e) {}
+d.classList.add('js');
+var nav = performance.getEntriesByType ? performance.getEntriesByType('navigation')[0] : null;
+var type = nav ? nav.type : 'navigate';
+var depart = null;
+try { depart = JSON.parse(ss.getItem('socle:depart') || 'null'); ss.removeItem('socle:depart'); } catch (e) {}
+if (depart && !(Date.now() - depart.t < 15000)) depart = null;
+var mode = type === 'back_forward' ? 'retour' : type === 'reload' ? 'intro' : depart ? 'voile' : 'intro';
+d.setAttribute('data-arrivee', mode);
+if (mode === 'voile' && depart.couleur) d.style.setProperty('--voile-fond', depart.couleur);
+if (type === 'reload' && 'scrollRestoration' in history) {
+history.scrollRestoration = 'manual';
+}
+try {
+var choisie = ls && ls.getItem('socle:langue');
+var langue = (d.lang || '').slice(0, 2);
+if (choisie && choisie !== langue && type === 'navigate' && !depart) {
+var alt = document.querySelector('link[rel="alternate"][hreflang="' + choisie + '"]');
+if (alt) location.replace(new URL(alt.href).pathname + location.search + location.hash);
+}
+} catch (e) {}
+setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('secours'); }, 2000);
+})();</script>
+<link rel="preload" href="/assets/fonts/newsreader.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/hanken-grotesk.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/socle.css?v=1">
+<link rel="stylesheet" href="/assets/css/site.css?v=1">
+<link rel="modulepreload" href="/assets/js/site.js?v=1">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=1">
+<script src="/assets/vendor/gsap.min.js" defer></script>
+<script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
+<script src="/assets/vendor/SplitText.min.js" defer></script>
+<script type="module" src="/assets/js/site.js?v=1"></script>
+<meta name="theme-color" content="#ECEEE5">
+<link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Ursula Pires">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="Contact et rendez-vous : Ursula Pires, naturopathe">
+<meta property="og:description" content="Réservez l’appel découverte gratuit de 15 min, une consultation en visio ou un soin au cabinet d’Agadir. Téléphone, e-mail, adresse.">
+<meta property="og:url" content="https://ursula-pires-maquette.vercel.app/contact">
+<meta property="og:image" content="https://ursula-pires-maquette.vercel.app/assets/partage/contact-fr.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Une porte entrouverte sur une cour ensoleillée">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"HealthAndBeautyBusiness","name":"Ursula Pires, naturopathe","description":"Naturopathe et Heilpraktiker, spécialisée en santé intestinale. Consultations en visio et au cabinet à Agadir.","email":"naturopraktiker@gmail.com","telephone":["+33756993232","+212602961281"],"address":{"@type":"PostalAddress","streetAddress":"Bloc 113 Villa 55, Quartier Taddart","postalCode":"80000","addressLocality":"Agadir","addressCountry":"MA"},"sameAs":["https://www.instagram.com/ursula_naturopathe","https://www.facebook.com/Naturo.praktiker","https://www.youtube.com/@NATUROPRAKTIKER"]}</script>
+</head>
+<body id="haut">
+<div data-voile data-forme="iris" aria-hidden="true"><div class="voile-contenu"><svg class="voile-pousse" viewBox="0 0 120 130" width="56" height="60" aria-hidden="true"><path d="M60 120 C60 96 58 78 62 58" /><path d="M61 74 C48 66 36 66 28 72 C38 82 52 82 61 74 Z" class="plein"/><path d="M62 60 C72 48 86 44 96 48 C90 60 76 64 62 60 Z" class="plein"/><circle cx="60" cy="121" r="6" class="plein"/></svg><span data-voile-libelle>Contact</span></div></div>
+<div class="ouverture-panneau" data-ouverture aria-hidden="true">
+  <svg class="ouverture-pousse" viewBox="0 0 120 240" width="120" height="240" aria-hidden="true">
+    <path class="pousse-tige" d="M60 120 C60 96 58 78 62 58" pathLength="1"/>
+    <path class="pousse-feuille pousse-feuille--g" d="M61 74 C48 66 36 66 28 72 C38 82 52 82 61 74 Z"/>
+    <path class="pousse-feuille pousse-feuille--d" d="M62 60 C72 48 86 44 96 48 C90 60 76 64 62 60 Z"/>
+    <path class="pousse-racine" d="M60 122 C61 150 56 172 60 200 M60 146 C52 158 42 162 34 174 M60 164 C68 174 78 178 86 192" pathLength="1"/>
+    <circle class="pousse-graine" cx="60" cy="121" r="7" data-ouverture-objet/>
+  </svg>
+  <img class="ouverture-signature" src="/assets/images/logo-signature-clair.png" alt="" width="249" height="252">
+  <p class="ouverture-ligne">Naturopathe · santé intestinale</p>
+</div>
+<a class="evitement" href="#contenu">Aller au contenu</a>
+<header data-entete>
+  <div class="entete-rangee">
+    <a class="entete-logo" href="/" aria-label="Ursula Pires" data-libelle="Accueil">
+      <img class="entete-signature" src="/assets/images/logo-signature.png" alt="" width="249" height="252"><span class="entete-metier">Naturopathe · Heilpraktiker</span>
+    </a>
+    <nav data-nav aria-label="Navigation principale">
+      <ul><li><a href="/consultations" data-libelle="Consultations et tarifs">Consultations et tarifs</a></li><li><a href="/a-propos" data-libelle="À propos">À propos</a></li><li><a href="/ressources" data-libelle="Ressources">Ressources</a></li><li><a href="/contact" data-libelle="Contact" aria-current="page">Contact</a></li></ul>
+    </nav>
+    <div class="entete-actions">
+      <a class="bouton" href="/contact?type=decouverte#rendez-vous" data-libelle="Contact">Appel découverte</a>
+      <button type="button" data-menu-bouton aria-controls="menu" aria-expanded="false" data-libelle-ouvrir="Menu" data-libelle-fermer="Fermer"><span data-libelle-bouton>Menu</span></button>
+      <a class="menu-sansjs" href="#menu" data-menu-lien>Menu</a>
+    </div>
+  </div>
+</header>
+<script>/* Avant le premier affichage : rangées de la navigation (même règle que ajusterNav dans assets/js/socle/entete.js)
+   et hauteur réelle de l'en-tête, pour que rien ne saute quand le JavaScript du site prend la main. */
+(function () {
+  var h = document.documentElement, u = document.querySelector('[data-nav] ul'), e = document.querySelector('[data-entete]');
+  if (u) {
+    var deborde = function () { return u.scrollWidth > u.clientWidth + 1; }, c = deborde();
+    if (c && window.matchMedia('(min-width: 900px)').matches) {
+      h.classList.add('nav-deux-rangees'); c = deborde();
+      if (c) { h.classList.add('nav-deux-lignes'); var a = u.querySelector('a'); c = !a || u.getBoundingClientRect().height > a.getBoundingClientRect().height * 2.5; }
+      if (c) h.classList.remove('nav-deux-rangees', 'nav-deux-lignes');
+    }
+    if (c) h.classList.add('nav-compacte');
+  }
+  if (e) h.style.setProperty('--entete-h', Math.round(e.getBoundingClientRect().height) + 'px');
+})();</script>
+<span id="menu-ferme" aria-hidden="true"></span>
+<div id="menu" data-menu role="dialog" aria-modal="true" aria-label="Menu">
+  <p class="menu-sansjs-fermer"><a href="#menu-ferme">Fermer</a></p>
+  <ul><li style="--i:0"><a href="/" class="menu-lien" data-libelle="Accueil">Accueil</a></li><li style="--i:1"><a href="/consultations" class="menu-lien" data-libelle="Consultations et tarifs">Consultations et tarifs</a></li><li style="--i:2"><a href="/a-propos" class="menu-lien" data-libelle="À propos">À propos</a></li><li style="--i:3"><a href="/ressources" class="menu-lien" data-libelle="Ressources">Ressources</a></li><li style="--i:4"><a href="/contact" class="menu-lien" data-libelle="Contact" aria-current="page">Contact</a></li></ul>
+  <p class="menu-actions"><a class="bouton" href="/contact?type=decouverte#rendez-vous" data-libelle="Contact">Réserver mon appel découverte</a></p>
+  <p class="menu-tel"><a href="tel:+33756993232">+33 7 56 99 32 32</a> · <a href="tel:+212602961281">+212 6 02 96 12 81</a></p>
+</div>
+<main id="contenu" tabindex="-1">
+<section class="contact-tete" id="debut">
+  <div class="conteneur contact-tete-grille">
+    <div class="contact-tete-texte">
+      <h1 class="ouv-texte">Prendre rendez-vous</h1>
+      <p class="ouv-texte">L’appel découverte, une consultation en visio ou un soin au cabinet d’Agadir : dites-nous ce que vous souhaitez, Ursula vous recontacte pour fixer l’horaire.</p>
+      <div class="actions ouv-texte">
+        <a class="bouton" href="#rendez-vous" data-action-principale>Faire ma demande</a>
+        <p class="info" data-info-cle>Réponse par e-mail ou par téléphone</p>
+      </div>
+      <p class="contact-tete-tel ouv-texte masque-ecran-bas"><a href="tel:+33756993232">+33 7 56 99 32 32</a> · <a href="tel:+212602961281">+212 6 02 96 12 81</a></p>
+    </div>
+    <figure class="media contact-porte ouv-porte" data-grok data-iris-centre style="--cadrage:50% 55%;--cadrage-mobile:50% 60%">
+  <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/grok/porte-cour-mobile-640.webp 640w, /assets/images/grok/porte-cour-mobile-1080.webp 1080w" sizes="(max-width: 760px) 100vw, 40vw">
+    <img src="/assets/images/grok/porte-cour-1320.webp" srcset="/assets/images/grok/porte-cour-640.webp 640w, /assets/images/grok/porte-cour-1320.webp 1320w" sizes="(max-width: 760px) 100vw, 40vw" alt="Porte en bois entrouverte sur une cour ensoleillée" width="1320" height="1650" fetchpriority="high" loading="eager" decoding="async">
+  </picture><figcaption class="mention-ia">Illustration générée</figcaption>
+</figure>
+  </div>
+</section>
+<section class="rdv" id="rendez-vous">
+  <div class="conteneur rdv-grille">
+    <form class="rdv-form" data-rdv action="#" novalidate>
+      <h2 data-anime="lignes">Votre demande de rendez-vous</h2>
+      <p class="rdv-etapes">Trois étapes : le rendez-vous, vos disponibilités, vos coordonnées.</p>
+      <ol class="rdv-fil" aria-hidden="true">
+        <li class="actif" data-fil="1">Le rendez-vous</li><li data-fil="2">Vos disponibilités</li><li data-fil="3">Vos coordonnées</li>
+      </ol>
+      <div class="rdv-cadre" data-rdv-cadre>
+        <fieldset class="rdv-etape" data-etape="1">
+          <legend>Quel rendez-vous ?</legend>
+          <div class="choix-liste">
+            <label class="choix"><input type="radio" name="type" value="decouverte" data-libelle="Appel découverte · 15 min · gratuit"><span>Appel découverte · 15 min · gratuit</span></label><label class="choix"><input type="radio" name="type" value="bilan" data-libelle="Bilan naturopathique en visio · 1 h 30 · 70 €"><span>Bilan naturopathique en visio · 1 h 30 · 70 €</span></label><label class="choix"><input type="radio" name="type" value="suivi" data-libelle="Consultation de suivi en visio · 1 h · 60 €"><span>Consultation de suivi en visio · 1 h · 60 €</span></label><label class="choix"><input type="radio" name="type" value="pack" data-libelle="Un pack d’accompagnement en visio"><span>Un pack d’accompagnement en visio</span></label><label class="choix"><input type="radio" name="type" value="cabinet" data-libelle="Un soin au cabinet d’Agadir"><span>Un soin au cabinet d’Agadir</span></label><label class="choix"><input type="radio" name="type" value="sejour" data-libelle="Un séjour bien-être à Agadir (devis)"><span>Un séjour bien-être à Agadir (devis)</span></label>
+          </div>
+          <div class="champ rdv-precision" data-precision="pack" hidden>
+            <label for="f-pack">Pack</label>
+            <select id="f-pack" name="pack"><option value="vitalite">Pack Vitalité · 197 €</option><option value="serenite">Pack Sérénité · 347 €</option><option value="premium">Pack Premium · 647 €</option></select>
+          </div>
+          <div class="champ rdv-precision" data-precision="cabinet" hidden>
+            <label for="f-soin">Soin</label>
+            <select id="f-soin" name="soin"><option value="bilan-vitalite">Bilan de vitalité · 500 DHS</option><option value="hydrotherapie">Hydrothérapie du côlon · 500 DHS</option><option value="drainage">Drainage lymphatique, méthode Vodder · 400 DHS</option><option value="auriculo">Auriculothérapie laser · 1 300 DHS</option><option value="bol-air">Bol d’Air Jacquier · 300 DHS</option><option value="physiodetox">Physiodetox · 300 DHS</option><option value="miltaled">Miltaled, photobiomodulation · Sur demande</option></select>
+          </div>
+          <p class="champ-erreur" data-erreur-type role="alert" hidden>Choisissez un type de rendez-vous.</p>
+          <div class="rdv-nav"><button type="button" class="bouton" data-suivant>Continuer</button></div>
+        </fieldset>
+        <fieldset class="rdv-etape" data-etape="2">
+          <legend>Les jours qui vous arrangent</legend>
+          <div class="pastilles">
+            <label class="pastille"><input type="checkbox" name="jours" value="lundi" data-libelle="Lundi"><span>Lundi</span></label><label class="pastille"><input type="checkbox" name="jours" value="mardi" data-libelle="Mardi"><span>Mardi</span></label><label class="pastille"><input type="checkbox" name="jours" value="mercredi" data-libelle="Mercredi"><span>Mercredi</span></label><label class="pastille"><input type="checkbox" name="jours" value="jeudi" data-libelle="Jeudi"><span>Jeudi</span></label><label class="pastille"><input type="checkbox" name="jours" value="vendredi" data-libelle="Vendredi"><span>Vendredi</span></label><label class="pastille"><input type="checkbox" name="jours" value="samedi" data-libelle="Samedi"><span>Samedi</span></label>
+          </div>
+          <p class="rdv-sous">Plutôt</p>
+          <div class="pastilles">
+            <label class="pastille"><input type="checkbox" name="moments" value="matin" data-libelle="le matin"><span>le matin</span></label><label class="pastille"><input type="checkbox" name="moments" value="apresMidi" data-libelle="l’après-midi"><span>l’après-midi</span></label><label class="pastille"><input type="checkbox" name="moments" value="soir" data-libelle="en fin de journée"><span>en fin de journée</span></label>
+          </div>
+          <div class="rdv-nav"><button type="button" class="bouton bouton--contour" data-precedent>Retour</button><button type="button" class="bouton" data-suivant>Continuer</button></div>
+        </fieldset>
+        <fieldset class="rdv-etape" data-etape="3">
+          <legend>Vos coordonnées</legend>
+          <div class="champ"><label for="f-nom">Prénom et nom</label><input id="f-nom" name="nom" autocomplete="name" required></div>
+          <div class="champ"><label for="f-email">E-mail</label><input id="f-email" name="email" type="email" autocomplete="email" required></div>
+          <div class="champ"><label for="f-tel">Téléphone</label><input id="f-tel" name="tel" type="tel" autocomplete="tel"></div>
+          <div class="champ"><label for="f-message">Ce qui vous amène (facultatif)</label><textarea id="f-message" name="message" rows="4"></textarea></div>
+          <p class="rdv-medecin">N’indiquez ici rien que vous ne diriez qu’à votre médecin : un premier échange suffit.</p>
+          <p class="mention-donnees">Vos données servent seulement à vous recontacter pour ce rendez-vous. <span class="a-completer">Politique de confidentialité à compléter</span>.</p>
+          <div class="rdv-nav"><button type="button" class="bouton bouton--contour" data-precedent>Retour</button><button type="submit" class="bouton">Envoyer ma demande</button></div>
+        </fieldset>
+      </div>
+      <p class="rdv-message" data-rdv-message role="status" tabindex="-1" hidden>Demande simulée : rien n’a été envoyé. Sur le site final, Ursula vous recontacte pour fixer l’horaire.</p>
+    </form>
+    <aside class="recap" aria-live="polite">
+      <p class="recap-titre">Votre demande</p>
+      <dl class="recap-liste">
+        <dt>Le rendez-vous</dt><dd data-recap="type">Choisissez un rendez-vous.</dd>
+        <dt>Vos disponibilités</dt><dd data-recap="dispo">—</dd>
+      </dl>
+      <p class="recap-medecin">Complémentaire d’un suivi médical, jamais à sa place.</p>
+    </aside>
+  </div>
+</section>
+<section class="coordonnees sombre" id="coordonnees">
+  <div class="conteneur coordonnees-grille">
+    <div>
+      <h2 data-anime="lignes">Coordonnées</h2>
+      <dl class="coord-liste">
+        <dt>Depuis la France</dt><dd><a href="tel:+33756993232">+33 7 56 99 32 32</a></dd>
+        <dt>Au Maroc</dt><dd><a href="tel:+212602961281">+212 6 02 96 12 81</a></dd>
+        <dt>E-mail</dt><dd><a class="email" href="mailto:naturopraktiker@gmail.com">naturopraktiker@gmail.com</a></dd>
+      </dl>
+      <ul class="reseaux"><li><a href="https://www.instagram.com/ursula_naturopathe" target="_blank" rel="noopener" aria-label="Instagram, s’ouvre dans un nouvel onglet">Instagram</a></li><li><a href="https://www.facebook.com/Naturo.praktiker" target="_blank" rel="noopener" aria-label="Facebook, s’ouvre dans un nouvel onglet">Facebook</a></li><li><a href="https://www.youtube.com/@NATUROPRAKTIKER" target="_blank" rel="noopener" aria-label="YouTube, s’ouvre dans un nouvel onglet">YouTube</a></li></ul>
+    </div>
+    <div class="lieu-carte">
+      <svg class="carte-cote" viewBox="0 0 400 300" role="img" aria-label="Agadir, sur la côte atlantique du Maroc" data-fx="trace">
+        <path d="M60 10 C90 60 110 90 120 130 C128 165 150 190 175 205 C205 222 230 236 250 262 C262 278 268 290 272 300" fill="none" stroke="#C9C3B3" stroke-width="2"/>
+        <path d="M20 40 C40 90 70 120 80 160 C90 200 120 230 150 250" fill="none" stroke="#5A5348" stroke-width="1" stroke-dasharray="3 6"/>
+        <circle cx="176" cy="206" r="7" fill="#B9803A"/>
+        <circle cx="176" cy="206" r="16" fill="none" stroke="#B9803A" stroke-width="1.5" opacity=".5"/>
+      </svg>
+      <h3>Le cabinet d’Agadir</h3>
+      <p>Bloc 113 Villa 55, quartier Taddart, 80000 Agadir, Maroc.</p>
+      <p class="lieu-note">Horaires donnés à la prise de rendez-vous.<br>En visio : depuis la France et toute l’Europe.</p>
+      <a class="lien-fleche lien-fleche--clair" href="https://www.google.com/maps/search/?api=1&query=Quartier+Taddart+Agadir" target="_blank" rel="noopener" aria-label="Ouvrir dans une carte, s’ouvre dans un nouvel onglet">Ouvrir dans une carte</a>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="pied" id="pied">
+  <div class="conteneur pied-grille">
+    <div class="pied-marque">
+      <img src="/assets/images/logo-signature-clair.png" alt="Ursula Pires" width="249" height="252" loading="lazy">
+      <p>Naturopathe · Heilpraktiker<br>Complémentaire d’un suivi médical, jamais à sa place.</p>
+    </div>
+    <div>
+      <p class="pied-titre">Contacts</p>
+      <ul>
+        <li><a href="tel:+33756993232">+33 7 56 99 32 32</a></li>
+        <li><a href="tel:+212602961281">+212 6 02 96 12 81</a></li>
+        <li><a href="mailto:naturopraktiker@gmail.com">naturopraktiker@gmail.com</a></li>
+      </ul>
+      <p class="pied-adresse">Bloc 113 Villa 55, Quartier Taddart, 80000 Agadir, Maroc</p>
+    </div>
+    <nav aria-label="Plan du site">
+      <p class="pied-titre">Plan du site</p>
+      <ul><li><a href="/" data-libelle="Accueil">Accueil</a></li><li><a href="/consultations" data-libelle="Consultations et tarifs">Consultations et tarifs</a></li><li><a href="/a-propos" data-libelle="À propos">À propos</a></li><li><a href="/ressources" data-libelle="Ressources">Ressources</a></li><li><a href="/contact" data-libelle="Contact" aria-current="page">Contact</a></li></ul>
+    </nav>
+    <div>
+      <p class="pied-titre">Réseaux</p>
+      <ul><li><a href="https://www.instagram.com/ursula_naturopathe" target="_blank" rel="noopener" aria-label="Instagram, s’ouvre dans un nouvel onglet">Instagram</a></li><li><a href="https://www.facebook.com/Naturo.praktiker" target="_blank" rel="noopener" aria-label="Facebook, s’ouvre dans un nouvel onglet">Facebook</a></li><li><a href="https://www.youtube.com/@NATUROPRAKTIKER" target="_blank" rel="noopener" aria-label="YouTube, s’ouvre dans un nouvel onglet">YouTube</a></li></ul>
+      <ul><li><a href="#haut" data-sans-transition>Retour en haut</a></li></ul>
+    </div>
+  </div>
+  <div class="conteneur pied-bas"><p>Mentions légales : à compléter · Politique de confidentialité : à compléter</p><p>Maquette de démonstration : formulaires, réservation et panier sont simulés, rien n’est envoyé.</p><p>© Ursula Pires</p></div>
+</footer>
+<div data-barre-fixe>
+  <a class="bouton bouton--contour" href="tel:+33756993232">Appeler</a>
+  <a class="bouton" href="/contact?type=decouverte#rendez-vous" data-libelle="Contact">Appel découverte</a>
+</div>
+</body>
+</html>

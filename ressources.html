@@ -1,0 +1,334 @@
+<!doctype html>
+<html lang="fr" data-v="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ressources : guides et livres d’Ursula Pires, naturopathe</title>
+<meta name="description" content="Le guide Candida albicans, l’ebook Manger pour rajeunir, le livre Mon portrait naturel et les packs d’accompagnement en visio.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://ursula-pires-maquette.vercel.app/ressources">
+<style>:root{--fond:#ECEEE5;--texte:#1E2420;--voile-fond:#24201B;--menu-fond:#ECEEE5}:root { --entete-h: 72px; --barres-h: 0px; } html { background: var(--fond); color: var(--texte); scrollbar-gutter: stable; } body { margin: 0; background: var(--fond); } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime] { opacity: 0; } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime].vu { opacity: 1; } [data-voile] { position: fixed; inset: 0; z-index: 900; background: var(--voile-fond); transform: translateY(100%); visibility: hidden; pointer-events: none; } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) [data-voile] { transform: none; visibility: visible; } html.secours [data-voile] { visibility: hidden !important; } .ouverture-panneau { position: fixed; inset: 0; z-index: 850; display: none; place-content: center; justify-items: center; background: var(--ouverture-fond, var(--voile-fond)); color: var(--fond); text-align: center; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) .ouverture-panneau { display: grid; } html.defilement-bloque, html.defilement-bloque body, html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie), html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) body, html[data-arrivee="voile"]:not(.voile-leve):not(.secours), html[data-arrivee="voile"]:not(.voile-leve):not(.secours) body { overflow: hidden; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) { background-color: var(--ouverture-fond, var(--voile-fond)); } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) { background-color: var(--voile-fond); }</style>
+<script>(function () {
+var d = document.documentElement, ss = null, ls = null;
+try { ss = window.sessionStorage; ls = window.localStorage; } catch (e) {}
+d.classList.add('js');
+var nav = performance.getEntriesByType ? performance.getEntriesByType('navigation')[0] : null;
+var type = nav ? nav.type : 'navigate';
+var depart = null;
+try { depart = JSON.parse(ss.getItem('socle:depart') || 'null'); ss.removeItem('socle:depart'); } catch (e) {}
+if (depart && !(Date.now() - depart.t < 15000)) depart = null;
+var mode = type === 'back_forward' ? 'retour' : type === 'reload' ? 'intro' : depart ? 'voile' : 'intro';
+d.setAttribute('data-arrivee', mode);
+if (mode === 'voile' && depart.couleur) d.style.setProperty('--voile-fond', depart.couleur);
+if (type === 'reload' && 'scrollRestoration' in history) {
+history.scrollRestoration = 'manual';
+}
+try {
+var choisie = ls && ls.getItem('socle:langue');
+var langue = (d.lang || '').slice(0, 2);
+if (choisie && choisie !== langue && type === 'navigate' && !depart) {
+var alt = document.querySelector('link[rel="alternate"][hreflang="' + choisie + '"]');
+if (alt) location.replace(new URL(alt.href).pathname + location.search + location.hash);
+}
+} catch (e) {}
+setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('secours'); }, 2000);
+})();</script>
+<link rel="preload" href="/assets/fonts/newsreader.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/hanken-grotesk.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/socle.css?v=1">
+<link rel="stylesheet" href="/assets/css/site.css?v=1">
+<link rel="modulepreload" href="/assets/js/site.js?v=1">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=1">
+<script src="/assets/vendor/gsap.min.js" defer></script>
+<script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
+<script src="/assets/vendor/SplitText.min.js" defer></script>
+<script type="module" src="/assets/js/site.js?v=1"></script>
+<meta name="theme-color" content="#ECEEE5">
+<link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Ursula Pires">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="Ressources : guides et livres d’Ursula Pires, naturopathe">
+<meta property="og:description" content="Le guide Candida albicans, l’ebook Manger pour rajeunir, le livre Mon portrait naturel et les packs d’accompagnement en visio.">
+<meta property="og:url" content="https://ursula-pires-maquette.vercel.app/ressources">
+<meta property="og:image" content="https://ursula-pires-maquette.vercel.app/assets/partage/ressources-fr.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Les guides et livres d’Ursula Pires">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"HealthAndBeautyBusiness","name":"Ursula Pires, naturopathe","description":"Naturopathe et Heilpraktiker, spécialisée en santé intestinale. Consultations en visio et au cabinet à Agadir.","email":"naturopraktiker@gmail.com","telephone":["+33756993232","+212602961281"],"address":{"@type":"PostalAddress","streetAddress":"Bloc 113 Villa 55, Quartier Taddart","postalCode":"80000","addressLocality":"Agadir","addressCountry":"MA"},"sameAs":["https://www.instagram.com/ursula_naturopathe","https://www.facebook.com/Naturo.praktiker","https://www.youtube.com/@NATUROPRAKTIKER"]}</script>
+</head>
+<body id="haut">
+<div data-voile data-forme="iris" aria-hidden="true"><div class="voile-contenu"><svg class="voile-pousse" viewBox="0 0 120 130" width="56" height="60" aria-hidden="true"><path d="M60 120 C60 96 58 78 62 58" /><path d="M61 74 C48 66 36 66 28 72 C38 82 52 82 61 74 Z" class="plein"/><path d="M62 60 C72 48 86 44 96 48 C90 60 76 64 62 60 Z" class="plein"/><circle cx="60" cy="121" r="6" class="plein"/></svg><span data-voile-libelle>Ressources</span></div></div>
+<div class="ouverture-panneau" data-ouverture aria-hidden="true">
+  <svg class="ouverture-pousse" viewBox="0 0 120 240" width="120" height="240" aria-hidden="true">
+    <path class="pousse-tige" d="M60 120 C60 96 58 78 62 58" pathLength="1"/>
+    <path class="pousse-feuille pousse-feuille--g" d="M61 74 C48 66 36 66 28 72 C38 82 52 82 61 74 Z"/>
+    <path class="pousse-feuille pousse-feuille--d" d="M62 60 C72 48 86 44 96 48 C90 60 76 64 62 60 Z"/>
+    <path class="pousse-racine" d="M60 122 C61 150 56 172 60 200 M60 146 C52 158 42 162 34 174 M60 164 C68 174 78 178 86 192" pathLength="1"/>
+    <circle class="pousse-graine" cx="60" cy="121" r="7" data-ouverture-objet/>
+  </svg>
+  <img class="ouverture-signature" src="/assets/images/logo-signature-clair.png" alt="" width="249" height="252">
+  <p class="ouverture-ligne">Naturopathe · santé intestinale</p>
+</div>
+<a class="evitement" href="#contenu">Aller au contenu</a>
+<header data-entete>
+  <div class="entete-rangee">
+    <a class="entete-logo" href="/" aria-label="Ursula Pires" data-libelle="Accueil">
+      <img class="entete-signature" src="/assets/images/logo-signature.png" alt="" width="249" height="252"><span class="entete-metier">Naturopathe · Heilpraktiker</span>
+    </a>
+    <nav data-nav aria-label="Navigation principale">
+      <ul><li><a href="/consultations" data-libelle="Consultations et tarifs">Consultations et tarifs</a></li><li><a href="/a-propos" data-libelle="À propos">À propos</a></li><li><a href="/ressources" data-libelle="Ressources" aria-current="page">Ressources</a></li><li><a href="/contact" data-libelle="Contact">Contact</a></li></ul>
+    </nav>
+    <div class="entete-actions">
+      <a class="bouton" href="/contact?type=decouverte#rendez-vous" data-libelle="Contact">Appel découverte</a>
+      <button type="button" data-menu-bouton aria-controls="menu" aria-expanded="false" data-libelle-ouvrir="Menu" data-libelle-fermer="Fermer"><span data-libelle-bouton>Menu</span></button>
+      <a class="menu-sansjs" href="#menu" data-menu-lien>Menu</a>
+    </div>
+  </div>
+</header>
+<script>/* Avant le premier affichage : rangées de la navigation (même règle que ajusterNav dans assets/js/socle/entete.js)
+   et hauteur réelle de l'en-tête, pour que rien ne saute quand le JavaScript du site prend la main. */
+(function () {
+  var h = document.documentElement, u = document.querySelector('[data-nav] ul'), e = document.querySelector('[data-entete]');
+  if (u) {
+    var deborde = function () { return u.scrollWidth > u.clientWidth + 1; }, c = deborde();
+    if (c && window.matchMedia('(min-width: 900px)').matches) {
+      h.classList.add('nav-deux-rangees'); c = deborde();
+      if (c) { h.classList.add('nav-deux-lignes'); var a = u.querySelector('a'); c = !a || u.getBoundingClientRect().height > a.getBoundingClientRect().height * 2.5; }
+      if (c) h.classList.remove('nav-deux-rangees', 'nav-deux-lignes');
+    }
+    if (c) h.classList.add('nav-compacte');
+  }
+  if (e) h.style.setProperty('--entete-h', Math.round(e.getBoundingClientRect().height) + 'px');
+})();</script>
+<span id="menu-ferme" aria-hidden="true"></span>
+<div id="menu" data-menu role="dialog" aria-modal="true" aria-label="Menu">
+  <p class="menu-sansjs-fermer"><a href="#menu-ferme">Fermer</a></p>
+  <ul><li style="--i:0"><a href="/" class="menu-lien" data-libelle="Accueil">Accueil</a></li><li style="--i:1"><a href="/consultations" class="menu-lien" data-libelle="Consultations et tarifs">Consultations et tarifs</a></li><li style="--i:2"><a href="/a-propos" class="menu-lien" data-libelle="À propos">À propos</a></li><li style="--i:3"><a href="/ressources" class="menu-lien" data-libelle="Ressources" aria-current="page">Ressources</a></li><li style="--i:4"><a href="/contact" class="menu-lien" data-libelle="Contact">Contact</a></li></ul>
+  <p class="menu-actions"><a class="bouton" href="/contact?type=decouverte#rendez-vous" data-libelle="Contact">Réserver mon appel découverte</a></p>
+  <p class="menu-tel"><a href="tel:+33756993232">+33 7 56 99 32 32</a> · <a href="tel:+212602961281">+212 6 02 96 12 81</a></p>
+</div>
+<main id="contenu" tabindex="-1">
+<section class="boutique-tete" id="debut">
+  <div class="conteneur boutique-tete-grille">
+    <div>
+      <h1 class="ouv-texte">Ressources</h1>
+      <p class="ouv-texte">Des guides à lire chez vous, un livre à votre nom, et les packs d’accompagnement en visio.</p>
+      <div class="actions ouv-texte">
+        <a class="bouton" href="#catalogue" data-action-principale>Voir les guides</a>
+        <p class="info" data-info-cle>Guides numériques dès 17 €</p>
+      </div>
+    </div>
+    <ul class="etalage ouv-livres" aria-hidden="true">
+      <li class="etalage-livre"><figure class="media livre-couv" style="--cadrage:50% 50%;aspect-ratio:1768 / 1852">
+  <picture>
+    <img src="/assets/images/produit-candida-1600.webp" srcset="/assets/images/produit-candida-800.webp 800w, /assets/images/produit-candida-1600.webp 1600w" sizes="(max-width: 760px) 30vw, 16vw" alt="" width="1600" height="1676" fetchpriority="high" loading="eager" decoding="async">
+  </picture>
+</figure></li><li class="etalage-livre" data-iris-centre><figure class="media livre-couv" style="--cadrage:50% 50%;aspect-ratio:4 / 5">
+  <picture>
+    <img src="/assets/images/produit-rajeunir-1600.webp" srcset="/assets/images/produit-rajeunir-800.webp 800w, /assets/images/produit-rajeunir-1600.webp 1600w" sizes="(max-width: 760px) 30vw, 16vw" alt="" width="1600" height="2000" fetchpriority="high" loading="eager" decoding="async">
+  </picture>
+</figure></li><li class="etalage-livre"><figure class="media livre-couv" style="--cadrage:50% 50%;aspect-ratio:1410 / 2000">
+  <picture>
+    <img src="/assets/images/produit-portrait-1600.webp" srcset="/assets/images/produit-portrait-800.webp 800w, /assets/images/produit-portrait-1600.webp 1600w" sizes="(max-width: 760px) 30vw, 16vw" alt="" width="1600" height="2270" fetchpriority="high" loading="eager" decoding="async">
+  </picture>
+</figure></li>
+    </ul>
+  </div>
+</section>
+<section class="catalogue" id="catalogue">
+  <div class="conteneur">
+    <h2 class="visuellement-cache">Le catalogue</h2>
+    <div class="catalogue-barre">
+      <div class="filtres" role="group" aria-label="Filtrer les ressources">
+        <button type="button" class="filtre" data-filtre="tout" aria-pressed="true">Tout</button><button type="button" class="filtre" data-filtre="guide" aria-pressed="false">Guides</button><button type="button" class="filtre" data-filtre="livre" aria-pressed="false">Livre</button><button type="button" class="filtre" data-filtre="pack" aria-pressed="false">Packs</button>
+      </div>
+      <button type="button" class="panier-bouton" data-panier-ouvrir aria-controls="panier" aria-expanded="false">Panier <span class="panier-compte" data-panier-compte>0</span></button>
+    </div>
+    <ul class="produits" data-produits>
+      <li class="produit produit--guide" id="candida" data-type="guide">
+        <div class="produit-visuel">
+          <figure class="media livre-couv" style="--cadrage:50% 50%;aspect-ratio:1768 / 1852">
+  <picture>
+    <img src="/assets/images/produit-candida-1600.webp" srcset="/assets/images/produit-candida-800.webp 800w, /assets/images/produit-candida-1600.webp 1600w" sizes="(max-width: 760px) 40vw, 14vw" alt="" width="1600" height="1676" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        </div>
+        <div class="produit-corps">
+          <p class="produit-format">Guide numérique (PDF)</p>
+          <h3>Candida albicans : comprendre et rééquilibrer votre intestin</h3>
+          <p>Le guide complet : les signes d’un Candida installé, les aliments qui le nourrissent, un protocole naturel en 4 piliers, l’alimentation anti-Candida et la prévention des rechutes.</p>
+          <div class="produit-pied">
+            <b class="produit-prix" data-prix>17&nbsp;€</b>
+            <button type="button" class="bouton bouton--petit" data-ajouter="candida" data-nom="Guide Candida albicans" data-prix-valeur="17">Ajouter au panier</button>
+          </div>
+        </div>
+      </li><li class="produit produit--guide" id="rajeunir" data-type="guide">
+        <div class="produit-visuel">
+          <figure class="media livre-couv" style="--cadrage:50% 50%;aspect-ratio:4 / 5">
+  <picture>
+    <img src="/assets/images/produit-rajeunir-1600.webp" srcset="/assets/images/produit-rajeunir-800.webp 800w, /assets/images/produit-rajeunir-1600.webp 1600w" sizes="(max-width: 760px) 40vw, 14vw" alt="" width="1600" height="2000" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        </div>
+        <div class="produit-corps">
+          <p class="produit-format">Ebook</p>
+          <h3>Manger pour rajeunir : les secrets d’une alimentation anti-âge</h3>
+          <p>Un ebook sur l’alimentation au fil des saisons, avec des plans alimentaires saisonniers.</p>
+          <div class="produit-pied">
+            <b class="produit-prix" data-prix>17&nbsp;€</b>
+            <button type="button" class="bouton bouton--petit" data-ajouter="rajeunir" data-nom="Manger pour rajeunir" data-prix-valeur="17">Ajouter au panier</button>
+          </div>
+        </div>
+      </li><li class="produit produit--livre" id="portrait-pdf" data-type="livre">
+        <div class="produit-visuel">
+          <figure class="media livre-couv" style="--cadrage:50% 50%;aspect-ratio:1410 / 2000">
+  <picture>
+    <img src="/assets/images/produit-portrait-1600.webp" srcset="/assets/images/produit-portrait-800.webp 800w, /assets/images/produit-portrait-1600.webp 1600w" sizes="(max-width: 760px) 40vw, 14vw" alt="" width="1600" height="2270" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        </div>
+        <div class="produit-corps">
+          <p class="produit-format">Livre numérique (PDF)</p>
+          <h3>Mon portrait naturel : livre numérique</h3>
+          <p>Un bilan holistique personnalisé, mis en forme comme un livre à votre nom.</p>
+          <div class="produit-pied">
+            <b class="produit-prix" data-prix>69&nbsp;€</b>
+            <button type="button" class="bouton bouton--petit" data-ajouter="portrait-pdf" data-nom="Mon portrait naturel (PDF)" data-prix-valeur="69">Ajouter au panier</button>
+          </div>
+        </div>
+      </li><li class="produit produit--livre" id="portrait-livre" data-type="livre">
+        <div class="produit-visuel">
+          <figure class="media livre-couv" style="--cadrage:50% 50%;aspect-ratio:1410 / 2000">
+  <picture>
+    <img src="/assets/images/produit-portrait-1600.webp" srcset="/assets/images/produit-portrait-800.webp 800w, /assets/images/produit-portrait-1600.webp 1600w" sizes="(max-width: 760px) 40vw, 14vw" alt="" width="1600" height="2270" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        </div>
+        <div class="produit-corps">
+          <p class="produit-format">Livre imprimé · idée cadeau</p>
+          <h3>Mon portrait naturel : livre imprimé</h3>
+          <p>Le même bilan holistique personnalisé, imprimé et relié : une idée de cadeau.</p>
+          <div class="produit-pied">
+            <b class="produit-prix" data-prix>119&nbsp;€</b>
+            <button type="button" class="bouton bouton--petit" data-ajouter="portrait-livre" data-nom="Mon portrait naturel (imprimé)" data-prix-valeur="119">Ajouter au panier</button>
+          </div>
+        </div>
+      </li><li class="produit produit--pack" id="pack-vitalite" data-type="pack">
+        <div class="produit-visuel">
+          <div class="produit-pack" data-visuel aria-hidden="true"><span>Pack Vitalité</span><b>3 consultations en visio</b></div>
+        </div>
+        <div class="produit-corps">
+          <p class="produit-format">3 consultations en visio</p>
+          <h3>Pack Vitalité</h3>
+          <p>Énergie, sommeil et digestion. 65 € la séance au lieu de 70 €.</p>
+          <div class="produit-pied">
+            <b class="produit-prix" data-prix>197&nbsp;€</b>
+            <button type="button" class="bouton bouton--petit" data-ajouter="pack-vitalite" data-nom="Pack Vitalité" data-prix-valeur="197">Ajouter au panier</button>
+          </div>
+        </div>
+      </li><li class="produit produit--pack" id="pack-serenite" data-type="pack">
+        <div class="produit-visuel">
+          <div class="produit-pack" data-visuel aria-hidden="true"><span>Pack Sérénité</span><b>6 consultations en visio</b></div>
+        </div>
+        <div class="produit-corps">
+          <p class="produit-format">6 consultations en visio</p>
+          <h3>Pack Sérénité</h3>
+          <p>Stress, équilibre et digestion, sur 2 à 3 mois. 58 € la séance au lieu de 70 €.</p>
+          <div class="produit-pied">
+            <b class="produit-prix" data-prix>347&nbsp;€</b>
+            <button type="button" class="bouton bouton--petit" data-ajouter="pack-serenite" data-nom="Pack Sérénité" data-prix-valeur="347">Ajouter au panier</button>
+          </div>
+        </div>
+      </li><li class="produit produit--pack" id="pack-premium" data-type="pack">
+        <div class="produit-visuel">
+          <div class="produit-pack" data-visuel aria-hidden="true"><span>Pack Premium</span><b>12 consultations en visio et fiches exclusives</b></div>
+        </div>
+        <div class="produit-corps">
+          <p class="produit-format">12 consultations en visio et fiches exclusives</p>
+          <h3>Pack Premium</h3>
+          <p>Sur 6 mois, avec un protocole ajusté en continu. 54 € la séance au lieu de 70 €.</p>
+          <div class="produit-pied">
+            <b class="produit-prix" data-prix>647&nbsp;€</b>
+            <button type="button" class="bouton bouton--petit" data-ajouter="pack-premium" data-nom="Pack Premium" data-prix-valeur="647">Ajouter au panier</button>
+          </div>
+        </div>
+      </li>
+    </ul>
+  </div>
+</section>
+<section class="candida sombre" id="candida-detail">
+  <div class="conteneur candida-grille">
+    <figure class="media livre-couv candida-couv" data-fx="vitesse" data-fx-force="2" style="--cadrage:50% 50%;aspect-ratio:1768 / 1852">
+  <picture>
+    <img src="/assets/images/produit-candida-1600.webp" srcset="/assets/images/produit-candida-800.webp 800w, /assets/images/produit-candida-1600.webp 1600w" sizes="(max-width: 860px) 70vw, 30vw" alt="Le guide Candida albicans en détail" width="1600" height="1676" loading="lazy" decoding="async">
+  </picture>
+</figure>
+    <div>
+      <h2 data-anime="lignes">Le guide Candida albicans en détail</h2>
+      <p data-anime>Fatigue, ballonnements ou fringales de sucre inexpliquées : le guide explique pas à pas, en complément de votre médecin.</p>
+      <ol class="candida-liste" data-anime="cascade">
+        <li>Les signes d’un Candida installé</li><li>Les aliments qui le nourrissent</li><li>Un protocole naturel en 4 piliers</li><li>L’alimentation anti-Candida</li><li>La prévention des rechutes</li>
+      </ol>
+      <button type="button" class="bouton bouton--clair" data-ajouter="candida" data-nom="Guide Candida albicans" data-prix-valeur="17">Ajouter au panier · 17&nbsp;€</button>
+    </div>
+  </div>
+</section>
+<section class="bande-fin" id="appel">
+  <div class="conteneur bande-fin-grille">
+    <div><h2 data-anime="lignes">Un guide ne remplace pas un échange.</h2><p data-anime>L’appel découverte est gratuit, et il dure quinze minutes.</p></div>
+    <form class="lettre lettre--clair" data-formulaire action="#" novalidate>
+      <p class="lettre-titre">Recevez mes conseils santé hebdomadaires</p>
+      <div class="champ"><label for="r-email">E-mail</label><input id="r-email" name="email" type="email" autocomplete="email" required></div>
+      <p class="mention-donnees">Votre e-mail sert seulement à envoyer la lettre ; désinscription en un clic. <span class="a-completer">Politique de confidentialité à compléter</span>.</p>
+      <button type="submit" class="bouton">S’abonner</button>
+      <p data-message-envoi role="status" tabindex="-1" hidden></p>
+    </form>
+  </div>
+</section>
+<aside id="panier" class="panier" data-panier data-recouvrement role="dialog" aria-modal="true" aria-labelledby="panier-titre" hidden>
+  <div class="panier-tete"><h2 id="panier-titre">Votre panier</h2><button type="button" class="panier-fermer" data-panier-fermer aria-label="Fermer le panier">×</button></div>
+  <ul class="panier-liste" data-panier-liste></ul>
+  <p class="panier-vide" data-panier-vide>Votre panier est vide.</p>
+  <div class="panier-pied">
+    <p class="panier-total"><span>Total</span><b data-panier-total aria-live="polite">0 €</b></p>
+    <button type="button" class="bouton" data-panier-commander disabled>Passer commande</button>
+    <p class="panier-message" data-panier-message role="status" hidden>Commande simulée : rien n’a été envoyé ni débité. Sur le site final, le paiement se fera par carte bancaire.</p>
+  </div>
+</aside>
+</main>
+<footer class="pied" id="pied">
+  <div class="conteneur pied-grille">
+    <div class="pied-marque">
+      <img src="/assets/images/logo-signature-clair.png" alt="Ursula Pires" width="249" height="252" loading="lazy">
+      <p>Naturopathe · Heilpraktiker<br>Complémentaire d’un suivi médical, jamais à sa place.</p>
+    </div>
+    <div>
+      <p class="pied-titre">Contacts</p>
+      <ul>
+        <li><a href="tel:+33756993232">+33 7 56 99 32 32</a></li>
+        <li><a href="tel:+212602961281">+212 6 02 96 12 81</a></li>
+        <li><a href="mailto:naturopraktiker@gmail.com">naturopraktiker@gmail.com</a></li>
+      </ul>
+      <p class="pied-adresse">Bloc 113 Villa 55, Quartier Taddart, 80000 Agadir, Maroc</p>
+    </div>
+    <nav aria-label="Plan du site">
+      <p class="pied-titre">Plan du site</p>
+      <ul><li><a href="/" data-libelle="Accueil">Accueil</a></li><li><a href="/consultations" data-libelle="Consultations et tarifs">Consultations et tarifs</a></li><li><a href="/a-propos" data-libelle="À propos">À propos</a></li><li><a href="/ressources" data-libelle="Ressources" aria-current="page">Ressources</a></li><li><a href="/contact" data-libelle="Contact">Contact</a></li></ul>
+    </nav>
+    <div>
+      <p class="pied-titre">Réseaux</p>
+      <ul><li><a href="https://www.instagram.com/ursula_naturopathe" target="_blank" rel="noopener" aria-label="Instagram, s’ouvre dans un nouvel onglet">Instagram</a></li><li><a href="https://www.facebook.com/Naturo.praktiker" target="_blank" rel="noopener" aria-label="Facebook, s’ouvre dans un nouvel onglet">Facebook</a></li><li><a href="https://www.youtube.com/@NATUROPRAKTIKER" target="_blank" rel="noopener" aria-label="YouTube, s’ouvre dans un nouvel onglet">YouTube</a></li></ul>
+      <ul><li><a href="#haut" data-sans-transition>Retour en haut</a></li></ul>
+    </div>
+  </div>
+  <div class="conteneur pied-bas"><p>Mentions légales : à compléter · Politique de confidentialité : à compléter</p><p>Maquette de démonstration : formulaires, réservation et panier sont simulés, rien n’est envoyé.</p><p>© Ursula Pires</p></div>
+</footer>
+<div data-barre-fixe>
+  <a class="bouton bouton--contour" href="tel:+33756993232">Appeler</a>
+  <a class="bouton" href="/contact?type=decouverte#rendez-vous" data-libelle="Contact">Appel découverte</a>
+</div>
+</body>
+</html>

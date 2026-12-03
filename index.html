@@ -1,0 +1,403 @@
+<!doctype html>
+<html lang="fr" data-v="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ursula Pires, naturopathe : santé intestinale, en visio ou à Agadir</title>
+<meta name="description" content="Ballonnements, fatigue, digestion difficile ? Ursula Pires, naturopathe et Heilpraktiker, cherche la cause avec vous, en complément de votre médecin. Appel découverte gratuit de 15 min.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://ursula-pires-maquette.vercel.app/">
+<style>:root{--fond:#ECEEE5;--texte:#1E2420;--voile-fond:#24201B;--menu-fond:#ECEEE5}:root { --entete-h: 72px; --barres-h: 0px; } html { background: var(--fond); color: var(--texte); scrollbar-gutter: stable; } body { margin: 0; background: var(--fond); } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime] { opacity: 0; } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime].vu { opacity: 1; } [data-voile] { position: fixed; inset: 0; z-index: 900; background: var(--voile-fond); transform: translateY(100%); visibility: hidden; pointer-events: none; } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) [data-voile] { transform: none; visibility: visible; } html.secours [data-voile] { visibility: hidden !important; } .ouverture-panneau { position: fixed; inset: 0; z-index: 850; display: none; place-content: center; justify-items: center; background: var(--ouverture-fond, var(--voile-fond)); color: var(--fond); text-align: center; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) .ouverture-panneau { display: grid; } html.defilement-bloque, html.defilement-bloque body, html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie), html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) body, html[data-arrivee="voile"]:not(.voile-leve):not(.secours), html[data-arrivee="voile"]:not(.voile-leve):not(.secours) body { overflow: hidden; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) { background-color: var(--ouverture-fond, var(--voile-fond)); } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) { background-color: var(--voile-fond); }</style>
+<script>(function () {
+var d = document.documentElement, ss = null, ls = null;
+try { ss = window.sessionStorage; ls = window.localStorage; } catch (e) {}
+d.classList.add('js');
+var nav = performance.getEntriesByType ? performance.getEntriesByType('navigation')[0] : null;
+var type = nav ? nav.type : 'navigate';
+var depart = null;
+try { depart = JSON.parse(ss.getItem('socle:depart') || 'null'); ss.removeItem('socle:depart'); } catch (e) {}
+if (depart && !(Date.now() - depart.t < 15000)) depart = null;
+var mode = type === 'back_forward' ? 'retour' : type === 'reload' ? 'intro' : depart ? 'voile' : 'intro';
+d.setAttribute('data-arrivee', mode);
+if (mode === 'voile' && depart.couleur) d.style.setProperty('--voile-fond', depart.couleur);
+if (type === 'reload' && 'scrollRestoration' in history) {
+history.scrollRestoration = 'manual';
+}
+try {
+var choisie = ls && ls.getItem('socle:langue');
+var langue = (d.lang || '').slice(0, 2);
+if (choisie && choisie !== langue && type === 'navigate' && !depart) {
+var alt = document.querySelector('link[rel="alternate"][hreflang="' + choisie + '"]');
+if (alt) location.replace(new URL(alt.href).pathname + location.search + location.hash);
+}
+} catch (e) {}
+setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('secours'); }, 2000);
+})();</script>
+<link rel="preload" href="/assets/fonts/newsreader.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/hanken-grotesk.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/socle.css?v=1">
+<link rel="stylesheet" href="/assets/css/site.css?v=1">
+<link rel="modulepreload" href="/assets/js/site.js?v=1">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=1">
+<script src="/assets/vendor/gsap.min.js" defer></script>
+<script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
+<script src="/assets/vendor/SplitText.min.js" defer></script>
+<script type="module" src="/assets/js/site.js?v=1"></script>
+<meta name="theme-color" content="#ECEEE5">
+<link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Ursula Pires">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="Ursula Pires, naturopathe : santé intestinale, en visio ou à Agadir">
+<meta property="og:description" content="Ballonnements, fatigue, digestion difficile ? Ursula Pires, naturopathe et Heilpraktiker, cherche la cause avec vous, en complément de votre médecin. Appel découverte gratuit de 15 min.">
+<meta property="og:url" content="https://ursula-pires-maquette.vercel.app/">
+<meta property="og:image" content="https://ursula-pires-maquette.vercel.app/assets/partage/accueil-fr.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Ursula Pires, naturopathe, et la question : et personne ne trouve d’où ça vient ?">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"HealthAndBeautyBusiness","name":"Ursula Pires, naturopathe","description":"Naturopathe et Heilpraktiker, spécialisée en santé intestinale. Consultations en visio et au cabinet à Agadir.","email":"naturopraktiker@gmail.com","telephone":["+33756993232","+212602961281"],"address":{"@type":"PostalAddress","streetAddress":"Bloc 113 Villa 55, Quartier Taddart","postalCode":"80000","addressLocality":"Agadir","addressCountry":"MA"},"sameAs":["https://www.instagram.com/ursula_naturopathe","https://www.facebook.com/Naturo.praktiker","https://www.youtube.com/@NATUROPRAKTIKER"]}</script>
+</head>
+<body id="haut">
+<div data-voile data-forme="iris" aria-hidden="true"><div class="voile-contenu"><svg class="voile-pousse" viewBox="0 0 120 130" width="56" height="60" aria-hidden="true"><path d="M60 120 C60 96 58 78 62 58" /><path d="M61 74 C48 66 36 66 28 72 C38 82 52 82 61 74 Z" class="plein"/><path d="M62 60 C72 48 86 44 96 48 C90 60 76 64 62 60 Z" class="plein"/><circle cx="60" cy="121" r="6" class="plein"/></svg><span data-voile-libelle>Accueil</span></div></div>
+<div class="ouverture-panneau" data-ouverture aria-hidden="true">
+  <svg class="ouverture-pousse" viewBox="0 0 120 240" width="120" height="240" aria-hidden="true">
+    <path class="pousse-tige" d="M60 120 C60 96 58 78 62 58" pathLength="1"/>
+    <path class="pousse-feuille pousse-feuille--g" d="M61 74 C48 66 36 66 28 72 C38 82 52 82 61 74 Z"/>
+    <path class="pousse-feuille pousse-feuille--d" d="M62 60 C72 48 86 44 96 48 C90 60 76 64 62 60 Z"/>
+    <path class="pousse-racine" d="M60 122 C61 150 56 172 60 200 M60 146 C52 158 42 162 34 174 M60 164 C68 174 78 178 86 192" pathLength="1"/>
+    <circle class="pousse-graine" cx="60" cy="121" r="7" data-ouverture-objet/>
+  </svg>
+  <img class="ouverture-signature" src="/assets/images/logo-signature-clair.png" alt="" width="249" height="252">
+  <p class="ouverture-ligne">Naturopathe · santé intestinale</p>
+</div>
+<a class="evitement" href="#contenu">Aller au contenu</a>
+<header data-entete>
+  <div class="entete-rangee">
+    <a class="entete-logo" href="/" aria-label="Ursula Pires" data-libelle="Accueil" aria-current="page">
+      <img class="entete-signature" src="/assets/images/logo-signature.png" alt="" width="249" height="252"><span class="entete-metier">Naturopathe · Heilpraktiker</span>
+    </a>
+    <nav data-nav aria-label="Navigation principale">
+      <ul><li><a href="/consultations" data-libelle="Consultations et tarifs">Consultations et tarifs</a></li><li><a href="/a-propos" data-libelle="À propos">À propos</a></li><li><a href="/ressources" data-libelle="Ressources">Ressources</a></li><li><a href="/contact" data-libelle="Contact">Contact</a></li></ul>
+    </nav>
+    <div class="entete-actions">
+      <a class="bouton" href="/contact?type=decouverte#rendez-vous" data-libelle="Contact">Appel découverte</a>
+      <button type="button" data-menu-bouton aria-controls="menu" aria-expanded="false" data-libelle-ouvrir="Menu" data-libelle-fermer="Fermer"><span data-libelle-bouton>Menu</span></button>
+      <a class="menu-sansjs" href="#menu" data-menu-lien>Menu</a>
+    </div>
+  </div>
+</header>
+<script>/* Avant le premier affichage : rangées de la navigation (même règle que ajusterNav dans assets/js/socle/entete.js)
+   et hauteur réelle de l'en-tête, pour que rien ne saute quand le JavaScript du site prend la main. */
+(function () {
+  var h = document.documentElement, u = document.querySelector('[data-nav] ul'), e = document.querySelector('[data-entete]');
+  if (u) {
+    var deborde = function () { return u.scrollWidth > u.clientWidth + 1; }, c = deborde();
+    if (c && window.matchMedia('(min-width: 900px)').matches) {
+      h.classList.add('nav-deux-rangees'); c = deborde();
+      if (c) { h.classList.add('nav-deux-lignes'); var a = u.querySelector('a'); c = !a || u.getBoundingClientRect().height > a.getBoundingClientRect().height * 2.5; }
+      if (c) h.classList.remove('nav-deux-rangees', 'nav-deux-lignes');
+    }
+    if (c) h.classList.add('nav-compacte');
+  }
+  if (e) h.style.setProperty('--entete-h', Math.round(e.getBoundingClientRect().height) + 'px');
+})();</script>
+<span id="menu-ferme" aria-hidden="true"></span>
+<div id="menu" data-menu role="dialog" aria-modal="true" aria-label="Menu">
+  <p class="menu-sansjs-fermer"><a href="#menu-ferme">Fermer</a></p>
+  <ul><li style="--i:0"><a href="/" class="menu-lien" data-libelle="Accueil" aria-current="page">Accueil</a></li><li style="--i:1"><a href="/consultations" class="menu-lien" data-libelle="Consultations et tarifs">Consultations et tarifs</a></li><li style="--i:2"><a href="/a-propos" class="menu-lien" data-libelle="À propos">À propos</a></li><li style="--i:3"><a href="/ressources" class="menu-lien" data-libelle="Ressources">Ressources</a></li><li style="--i:4"><a href="/contact" class="menu-lien" data-libelle="Contact">Contact</a></li></ul>
+  <p class="menu-actions"><a class="bouton" href="/contact?type=decouverte#rendez-vous" data-libelle="Contact">Réserver mon appel découverte</a></p>
+  <p class="menu-tel"><a href="tel:+33756993232">+33 7 56 99 32 32</a> · <a href="tel:+212602961281">+212 6 02 96 12 81</a></p>
+</div>
+<main id="contenu" tabindex="-1">
+<section class="hero ecran" id="debut">
+  <div class="hero-texte">
+    <p class="surtitre hero-anime" data-anime="gsap">Naturopathe · santé intestinale</p>
+    <p class="hero-symptomes hero-anime masque-ecran-tres-bas" data-anime="gsap">Ballonnements, fatigue, digestion difficile.</p>
+    <h1 class="hero-titre" data-anime="gsap"><span class="hero-ligne">Et personne ne trouve</span> <span class="hero-ligne">d’où ça <em>vient</em>&#8239;?</span></h1>
+    <p class="hero-intro hero-anime masque-ecran-bas" data-anime="gsap">Ursula Pires, naturopathe et Heilpraktiker, cherche la cause avec vous, en complément de votre médecin. En visio depuis la France, ou au cabinet à Agadir.</p>
+    <div class="hero-actions hero-anime" data-anime="gsap">
+      <a href="/contact?type=decouverte#rendez-vous" class="bouton" data-libelle="Contact" data-action-principale data-survol="magnetique">Réserver mon appel découverte</a>
+      <p class="hero-info" data-info-cle>15 min · gratuit · sans engagement</p>
+    </div>
+  </div>
+  <figure class="media hero-media" data-iris-centre style="--cadrage:50% 30%">
+  <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/ursula-portrait-mobile-640.webp 640w, /assets/images/ursula-portrait-mobile-1080.webp 1080w" sizes="(max-width: 760px) 70vw, 34vw">
+    <img src="/assets/images/ursula-portrait-960.webp" srcset="/assets/images/ursula-portrait-640.webp 640w, /assets/images/ursula-portrait-960.webp 960w" sizes="(max-width: 760px) 70vw, 34vw" alt="Ursula Pires, naturopathe, sourit dans son cabinet" width="960" height="1200" fetchpriority="high" loading="eager" decoding="async">
+  </picture>
+</figure>
+</section>
+<section class="arbre" id="arbre" data-moment data-scene aria-label="L’arbre : des symptômes aux cinq terrains du bilan">
+  <div class="arbre-cadre" data-collant>
+    <div class="arbre-colonne" data-effet="arbre">
+      <div class="arbre-air" aria-hidden="true"></div>
+      <div class="arbre-terre" aria-hidden="true"></div>
+      <div class="arbre-voie">
+        <img class="arbre-dessin" src="/assets/images/arbre.svg" alt="" width="800" height="2780" loading="eager" decoding="async">
+        <svg class="arbre-racines" viewBox="0 0 800 2780" preserveAspectRatio="none" aria-hidden="true" data-visuel>
+          <path class="radicelle" data-racine="0" data-debut="0.14" d="M353.5,1546.9 C366,1565.8 358.7,1585.2 349,1600.6" pathLength="1" vector-effect="non-scaling-stroke"/><path class="radicelle" data-racine="0" data-debut="0.27" d="M294.4,1591.2 C263.1,1579.8 229.9,1588.2 203.3,1598.9" pathLength="1" vector-effect="non-scaling-stroke"/><path class="radicelle" data-racine="0" data-debut="0.43" d="M218.8,1660.2 C227.6,1695.2 216.4,1731.4 203.5,1760.1" pathLength="1" vector-effect="non-scaling-stroke"/><path class="radicelle" data-racine="0" data-debut="0.66" d="M153.5,1772.2 C132.4,1769 120.1,1783.4 112.2,1798.3" pathLength="1" vector-effect="non-scaling-stroke"/><path class="radicelle" data-racine="0" data-debut="0.79" d="M127.6,1840.3 C155.4,1862.9 167.7,1898.2 174.4,1928.6" pathLength="1" vector-effect="non-scaling-stroke"/><path class="radicelle" data-racine="0" data-debut="0.94" d="M103.8,1936.1 C70,1939.4 42.8,1961.6 22.7,1983" pathLength="1" vector-effect="non-scaling-stroke"/><path class="radicelle" data-racine="1" data-debut="0.15" d="M370.3,1610.6 C342.2,1611.8 322,1631.1 307.7,1650" pathLength="1" vector-effect="non-scaling-stroke"/><path class="radicelle" data-racine="1" data-debut="0.30" d="M335.9,1725.5 C363.1,1748.6 374.4,1783.9 380.1,1814.2" pathLength="1" vector-effect="non-scaling-stroke"/><path class="radicelle" data-racine="1" data-debut="0.43" d="M305.1,1840.6 C274.8,1842.8 252,1863.3 235.6,1883.3" pathLength="1" vector-effect="non-scaling-stroke"/><path class="radicelle" data-racine="1" data-debut="0.64" d="M274.4,2026.8 C297.1,2039.7 303.6,2064.2 305.5,2085.8" pathLength="1" vector-effect="non-scaling-stroke"/><path class="radicelle" data-racine="1" data-debut="0.80" d="M255.8,2161.5 C235,2163.4 227.1,2180 223.6,2196.1" pathLength="1" vector-effect="non-scaling-stroke"/><path class="radicelle" data-racine="1" data-debut="0.93" d="M243.2,2265.9 C269.5,2283.8 280.6,2314.4 286.2,2341.1" pathLength="1" vector-effect="non-scaling-stroke"/><path class="radicelle" data-racine="2" data-debut="0.15" d="M400.2,1688.5 C434.7,1693 462.4,1716.3 482.8,1738.5" pathLength="1" vector-effect="non-scaling-stroke"/><path class="radicelle" data-racine="2" data-debut="0.30" d="M397.2,1904.5 C376.4,1901.2 364.5,1915.5 356.8,1930.3" pathLength="1" vector-effect="non-scaling-stroke"/><path class="radicelle" data-racine="2" data-debut="0.43" d="M396.4,2088.7 C417.5,2089.9 426,2106.4 430.3,2122.5" pathLength="1" vector-effect="non-scaling-stroke"/><path class="radicelle" data-racine="2" data-debut="0.63" d="M399.7,2304.1 C366.3,2324.8 345.6,2361 331.9,2392.6" pathLength="1" vector-effect="non-scaling-stroke"/><path class="radicelle" data-racine="2" data-debut="0.78" d="M399.6,2401.4 C431.7,2408.4 454.5,2433.1 470.7,2456.2" pathLength="1" vector-effect="non-scaling-stroke"/><path class="radicelle" data-racine="2" data-debut="0.92" d="M399.4,2469.3 C369.6,2479.2 351.1,2505.5 338.8,2529.5" pathLength="1" vector-effect="non-scaling-stroke"/><path class="radicelle" data-racine="3" data-debut="0.13" d="M429,1603.7 C410.3,1620.2 410,1643.9 413.5,1664.2" pathLength="1" vector-effect="non-scaling-stroke"/><path class="radicelle" data-racine="3" data-debut="0.30" d="M472,1731.5 C494.5,1723.5 513.8,1734.9 528.3,1747.9" pathLength="1" vector-effect="non-scaling-stroke"/><path class="radicelle" data-racine="3" data-debut="0.41" d="M498.6,1818.8 C477.1,1824.7 470.2,1843.7 467.8,1861.4" pathLength="1" vector-effect="non-scaling-stroke"/><path class="radicelle" data-racine="3" data-debut="0.65" d="M542.3,2028.5 C565.4,2033 575.5,2052.4 580.9,2070.8" pathLength="1" vector-effect="non-scaling-stroke"/><path class="radicelle" data-racine="3" data-debut="0.78" d="M561.5,2134.4 C531.9,2147 514.9,2175.2 503.9,2200.6" pathLength="1" vector-effect="non-scaling-stroke"/><path class="radicelle" data-racine="3" data-debut="0.91" d="M576.2,2230.1 C608.7,2243.4 629.7,2273.1 644.1,2299.9" pathLength="1" vector-effect="non-scaling-stroke"/><path class="radicelle" data-racine="4" data-debut="0.14" d="M450.2,1548.3 C472.6,1525.7 504.8,1520.5 532.1,1519.9" pathLength="1" vector-effect="non-scaling-stroke"/><path class="radicelle" data-racine="4" data-debut="0.28" d="M519.3,1597.1 C509.9,1617.5 520.1,1635.2 532.1,1648.6" pathLength="1" vector-effect="non-scaling-stroke"/><path class="radicelle" data-racine="4" data-debut="0.43" d="M591.5,1661.1 C613.6,1650.7 634.8,1660 651.3,1671.4" pathLength="1" vector-effect="non-scaling-stroke"/><path class="radicelle" data-racine="4" data-debut="0.65" d="M658,1773.8 C630.4,1792.1 617.6,1823.8 610.5,1851.5" pathLength="1" vector-effect="non-scaling-stroke"/><path class="radicelle" data-racine="4" data-debut="0.78" d="M684.8,1840.5 C712.5,1841.2 732.2,1860.1 746.2,1878.7" pathLength="1" vector-effect="non-scaling-stroke"/><path class="radicelle" data-racine="4" data-debut="0.93" d="M705.7,1919.4 C684.7,1926.9 679.3,1946.4 678.2,1964.2" pathLength="1" vector-effect="non-scaling-stroke"/>
+          <path class="racine" data-racine="0" d="M398,1502 C360,1560 250,1600 190,1700 C150,1770 112,1860 98,1975" pathLength="1" vector-effect="non-scaling-stroke"/><path class="racine" data-racine="1" d="M399,1505 C372,1620 322,1750 292,1900 C272,2050 248,2200 238,2320" pathLength="1" vector-effect="non-scaling-stroke"/><path class="racine" data-racine="2" d="M400,1500 C404,1700 392,1950 398,2200 C402,2350 398,2440 400,2500" pathLength="1" vector-effect="non-scaling-stroke"/><path class="racine" data-racine="3" d="M401,1505 C430,1630 488,1750 518,1900 C546,2050 573,2180 583,2290" pathLength="1" vector-effect="non-scaling-stroke"/><path class="racine" data-racine="4" d="M402,1502 C440,1560 560,1600 620,1700 C665,1780 700,1860 712,1960" pathLength="1" vector-effect="non-scaling-stroke"/>
+        </svg>
+        <ul class="arbre-feuilles" data-anime="cascade">
+          <li class="feuille" style="--x:23.75%;--y:23.74%">Ballonnements</li><li class="feuille" style="--x:76.25%;--y:20.14%">Fatigue</li><li class="feuille" style="--x:45.00%;--y:14.75%">Digestion difficile</li><li class="feuille" style="--x:73.75%;--y:31.65%">Fringales de sucre</li><li class="feuille" style="--x:28.13%;--y:34.53%">Transit perturbé</li>
+        </ul>
+        <ul class="arbre-terrains">
+          <li class="terrain terrain--gauche terrain--alimentation" data-terrain="0" style="--x:12.25%;--y:71.04%"><span class="terrain-texte"><strong>Alimentation</strong> <span>Ce que vous mangez, quand et comment.</span></span></li><li class="terrain terrain--gauche terrain--sommeil" data-terrain="1" style="--x:29.75%;--y:83.45%"><span class="terrain-texte"><strong>Sommeil</strong> <span>Ses horaires, sa qualité, vos réveils.</span></span></li><li class="terrain terrain--centre terrain--stress" data-terrain="2" style="--x:50.00%;--y:89.93%"><span class="terrain-texte"><strong>Stress</strong> <span>Ce qui pèse au quotidien.</span></span></li><li class="terrain terrain--droite terrain--emotions" data-terrain="3" style="--x:72.88%;--y:82.37%"><span class="terrain-texte"><strong>Émotions</strong> <span>Ce que vous traversez en ce moment.</span></span></li><li class="terrain terrain--droite terrain--histoire" data-terrain="4" style="--x:89.00%;--y:70.50%"><span class="terrain-texte"><strong>Histoire de vie</strong> <span>L’arbre de vie : ce que votre corps a traversé.</span></span></li>
+        </ul>
+      </div>
+      <div class="arbre-texte arbre-texte--voit">
+        <h2 data-anime="lignes">Ce que l’on voit</h2>
+        <p data-anime>Ballonnements, fatigue, fringales de sucre… Vous avez essayé les régimes, les probiotiques, les conseils de l’entourage. Et ça revient.</p>
+      </div>
+      <figure class="arbre-devise">
+        <blockquote><p>Chercher la cause, pas juste soulager le symptôme.</p></blockquote>
+        <figcaption>La règle d’Ursula</figcaption>
+      </figure>
+      <div class="arbre-texte arbre-texte--cherche">
+        <h2>Ce que l’on cherche</h2>
+        <p>Le bilan fait le tour de votre hygiène de vie pour remonter aux causes. Vous repartez avec un programme qui vous ressemble.</p>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="bilan sombre" id="bilan">
+  <div class="conteneur bilan-grille">
+    <div class="bilan-tete">
+      <h2 data-anime="lignes">Le bilan explore ces cinq terrains.</h2>
+      <p data-anime>Deux façons de le faire, selon l’endroit où vous êtes.</p>
+    </div>
+    <ul class="bilan-offres" data-anime="cascade">
+      <li class="offre">
+        <p class="offre-lieu">En visio, depuis la France</p>
+        <h3>Bilan naturopathique</h3>
+        <p class="offre-detail">1 h 30 · programme personnalisé remis à l’issue de la séance</p>
+        <p class="offre-prix" data-prix>70 €</p>
+      </li>
+      <li class="offre">
+        <p class="offre-lieu">Au cabinet, à Agadir</p>
+        <h3>Bilan de vitalité</h3>
+        <p class="offre-detail">Programme personnalisé rédigé sous 48 h</p>
+        <p class="offre-prix" data-prix>500 DHS</p>
+      </li>
+    </ul>
+    <div class="bilan-action" data-anime>
+      <a href="/contact?type=decouverte#rendez-vous" class="bouton bouton--clair" data-libelle="Contact" data-survol="magnetique">Commencer par l’appel découverte</a>
+      <p>15 min, gratuit, sans engagement</p>
+    </div>
+  </div>
+</section>
+<section class="consulter" id="consulter">
+  <div class="conteneur">
+    <div class="tete-section">
+      <h2 data-anime="lignes">Deux façons de consulter</h2>
+      <p data-anime>Les mêmes méthodes et la même écoute, de chez vous ou dans la villa d’Agadir.</p>
+    </div>
+    <div class="consulter-grille">
+      <article class="voie-carte">
+        <figure class="media voie-media" data-grok data-anime="rideau" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/grok/visio-table-1168.webp" srcset="/assets/images/grok/visio-table-800.webp 800w, /assets/images/grok/visio-table-1168.webp 1168w" sizes="(max-width: 760px) 100vw, 46vw" alt="Table près d’une fenêtre, tasse de tisane et carnet fermé" width="1168" height="876" loading="lazy" decoding="async">
+  </picture><figcaption class="mention-ia">Illustration générée</figcaption>
+</figure>
+        <div class="voie-corps">
+          <h3>En visio, depuis la France et l’Europe</h3>
+          <p>Par Google Meet ou WhatsApp. Paiement en ligne, en euros, avant la séance.</p>
+          <ul class="tarifs">
+            <li><span>Bilan naturopathique <small>1 h 30</small></span><b data-prix>70 €</b></li><li><span>Consultation de suivi <small>1 h</small></span><b data-prix>60 €</b></li>
+          </ul>
+          <a href="/consultations#visio" class="lien-fleche" data-libelle="Consultations et tarifs">Les consultations en visio</a>
+        </div>
+      </article>
+      <article class="voie-carte">
+        <figure class="media voie-media" data-grok data-anime="rideau" style="--cadrage:50% 50%">
+  <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/grok/villa-patio-mobile-640.webp 640w, /assets/images/grok/villa-patio-mobile-1080.webp 1080w" sizes="(max-width: 760px) 100vw, 46vw">
+    <img src="/assets/images/grok/villa-patio-1280.webp" srcset="/assets/images/grok/villa-patio-640.webp 640w, /assets/images/grok/villa-patio-1280.webp 1280w, /assets/images/grok/villa-patio-1920.webp 1920w, /assets/images/grok/villa-patio-2560.webp 2560w" sizes="(max-width: 760px) 100vw, 46vw" alt="Patio blanchi à la chaux d’une villa, palmier et bougainvillier" width="1280" height="720" loading="lazy" decoding="async">
+  </picture><figcaption class="mention-ia">Illustration générée</figcaption>
+</figure>
+        <div class="voie-corps">
+          <h3>Au cabinet, à Agadir</h3>
+          <p>Dans la villa d’Ursula, quartier Taddart. Tarifs en dirhams.</p>
+          <ul class="tarifs">
+            <li><span>Bilan de vitalité</span><b data-prix>500 DHS</b></li><li><span>Hydrothérapie du côlon</span><b data-prix>500 DHS</b></li><li><span>Drainage lymphatique, méthode Vodder</span><b data-prix>400 DHS</b></li><li><span>Auriculothérapie laser</span><b data-prix>1 300 DHS</b></li>
+          </ul>
+          <a href="/consultations#cabinet" class="lien-fleche" data-libelle="Consultations et tarifs">Tous les soins et leurs tarifs</a>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+<section class="packs" id="packs">
+  <div class="conteneur">
+    <div class="tete-section tete-section--ligne">
+      <h2 data-anime="lignes">Un accompagnement dans la durée</h2>
+      <p data-anime>En visio, des séances espacées de 1 à 3 semaines, selon vos disponibilités. Plus le chemin est long, plus la séance coûte moins cher.</p>
+    </div>
+    <ul class="packs-grille" data-anime="cascade">
+      <li class="pack">
+        <h3>Pack Vitalité</h3>
+        <p class="pack-duree">3 consultations</p>
+        <p class="pack-prix" data-prix>197&nbsp;€</p>
+        <p class="pack-seance"><b>65&nbsp;€</b> la séance · au lieu de 70 €</p>
+        <p class="pack-pour">Énergie, sommeil et digestion.</p>
+        <a href="/contact?type=pack&amp;pack=vitalite#rendez-vous" class="bouton bouton--contour" data-libelle="Contact">Choisir ce pack</a>
+      </li><li class="pack">
+        <h3>Pack Sérénité</h3>
+        <p class="pack-duree">6 consultations, sur 2 à 3 mois</p>
+        <p class="pack-prix" data-prix>347&nbsp;€</p>
+        <p class="pack-seance"><b>58&nbsp;€</b> la séance · au lieu de 70 €</p>
+        <p class="pack-pour">Stress, équilibre et digestion.</p>
+        <a href="/contact?type=pack&amp;pack=serenite#rendez-vous" class="bouton bouton--contour" data-libelle="Contact">Choisir ce pack</a>
+      </li><li class="pack pack--choisi">
+        <p class="pack-badge">Le plus choisi</p>
+        <h3>Pack Premium</h3>
+        <p class="pack-duree">12 consultations, sur 6 mois</p>
+        <p class="pack-prix" data-prix>647&nbsp;€</p>
+        <p class="pack-seance"><b>54&nbsp;€</b> la séance · au lieu de 70 €</p>
+        <p class="pack-pour">Un protocole ajusté en continu. Fiches exclusives incluses.</p>
+        <a href="/contact?type=pack&amp;pack=premium#rendez-vous" class="bouton bouton--contour" data-libelle="Contact">Choisir ce pack</a>
+      </li>
+    </ul>
+  </div>
+</section>
+<section class="qui" id="qui">
+  <div class="conteneur qui-grille">
+    <figure class="media qui-media" data-fx="parallaxe" data-fx-force="6" style="--cadrage:32% 35%">
+  <picture>
+    <img src="/assets/images/ursula-cabinet-960.webp" srcset="/assets/images/ursula-cabinet-640.webp 640w, /assets/images/ursula-cabinet-960.webp 960w" sizes="(max-width: 760px) 100vw, 40vw" alt="Ursula Pires, bras croisés, devant les étagères de son cabinet" width="960" height="1200" loading="lazy" decoding="async">
+  </picture>
+</figure>
+    <div class="qui-texte">
+      <p class="surtitre">Qui suis-je ?</p>
+      <h2 data-anime="lignes">Une naturopathe qui cherche la cause, avec méthode.</h2>
+      <p data-anime>Vingt-cinq ans en management qualité et sécurité dans l’industrie, puis trois ans de formation à Euronature Bordeaux et le Heilpraktiker, terminé deuxième de sa promotion. De son premier métier, Ursula a gardé une habitude : remonter à la source d’un problème avant d’agir.</p>
+      <ul class="chiffres qui-chiffres" data-anime="cascade">
+        <li><b>5+</b><span>ans en naturopathie</span></li>
+        <li><b>25</b><span>ans en qualité et sécurité</span></li>
+        <li><b>3</b><span>ans de formation à Euronature</span></li>
+      </ul>
+      <blockquote class="qui-citation" data-anime><p>On ne traite pas une maladie — on accompagne une personne.</p></blockquote>
+      <a href="/a-propos" class="lien-fleche" data-libelle="À propos">Son parcours</a>
+    </div>
+  </div>
+</section>
+<section class="temoignages" id="temoignages">
+  <div class="conteneur">
+    <div class="tete-section tete-section--ligne">
+      <h2 data-anime="lignes">Ils et elles témoignent</h2>
+      <p data-anime>Extraits fidèles d’avis laissés sur le site actuel.</p>
+    </div>
+    <ul class="temoins" data-anime="cascade">
+      <li><blockquote><p>«&nbsp;Ursula a l’écoute parfaite […] Je recommande chaudement ses bons soins et sa délicatesse.&nbsp;»</p></blockquote><p class="temoin-nom">Anne Sophie L.</p></li><li><blockquote><p>«&nbsp;C’était une prestation incroyable sur tous les plans : humains, sanitaire, relationnel. Trop satisfaite de l’expérience et du suivi. […] Vous êtes douée et passionnée à la fois.&nbsp;»</p></blockquote><p class="temoin-nom">Houda H.</p></li><li><blockquote><p>«&nbsp;Je me suis sentie très à l’aise et elle est remplie de savoir et d’une forte intuition, qui m’a surtout aidée à […] apprendre à écouter mon corps un peu plus.&nbsp;»</p></blockquote><p class="temoin-nom">Eva L.</p></li>
+    </ul>
+  </div>
+</section>
+<section class="etagere" id="ressources">
+  <div class="conteneur etagere-grille">
+    <div class="tete-section">
+      <h2 data-anime="lignes">Commencer à comprendre votre corps</h2>
+      <p data-anime>Des guides à lire chez vous, à votre rythme.</p>
+      <a href="/ressources" class="lien-fleche" data-libelle="Ressources">Toutes les ressources</a>
+    </div>
+    <ul class="livres" data-anime="cascade">
+      <li class="livre">
+        <a href="/ressources#candida" data-libelle="Ressources" class="livre-lien" aria-label="Guide Candida albicans : 17 €">
+          <span class="livre-objet" data-survol="incline" data-survol-force="6"><figure class="media livre-couv" style="--cadrage:50% 50%;aspect-ratio:1768 / 1852">
+  <picture>
+    <img src="/assets/images/produit-candida-1600.webp" srcset="/assets/images/produit-candida-800.webp 800w, /assets/images/produit-candida-1600.webp 1600w" sizes="(max-width: 760px) 40vw, 18vw" alt="" width="1600" height="1676" loading="lazy" decoding="async">
+  </picture>
+</figure></span>
+          <span class="livre-nom">Guide Candida albicans</span>
+          <span class="livre-prix" data-prix>17&nbsp;€</span>
+        </a>
+      </li><li class="livre">
+        <a href="/ressources#rajeunir" data-libelle="Ressources" class="livre-lien" aria-label="Manger pour rajeunir : 17 €">
+          <span class="livre-objet" data-survol="incline" data-survol-force="6"><figure class="media livre-couv" style="--cadrage:50% 50%;aspect-ratio:4 / 5">
+  <picture>
+    <img src="/assets/images/produit-rajeunir-1600.webp" srcset="/assets/images/produit-rajeunir-800.webp 800w, /assets/images/produit-rajeunir-1600.webp 1600w" sizes="(max-width: 760px) 40vw, 18vw" alt="" width="1600" height="2000" loading="lazy" decoding="async">
+  </picture>
+</figure></span>
+          <span class="livre-nom">Manger pour rajeunir</span>
+          <span class="livre-prix" data-prix>17&nbsp;€</span>
+        </a>
+      </li><li class="livre">
+        <a href="/ressources#portrait-pdf" data-libelle="Ressources" class="livre-lien" aria-label="Mon portrait naturel (PDF) : 69 €">
+          <span class="livre-objet" data-survol="incline" data-survol-force="6"><figure class="media livre-couv" style="--cadrage:50% 50%;aspect-ratio:1410 / 2000">
+  <picture>
+    <img src="/assets/images/produit-portrait-1600.webp" srcset="/assets/images/produit-portrait-800.webp 800w, /assets/images/produit-portrait-1600.webp 1600w" sizes="(max-width: 760px) 40vw, 18vw" alt="" width="1600" height="2270" loading="lazy" decoding="async">
+  </picture>
+</figure></span>
+          <span class="livre-nom">Mon portrait naturel (PDF)</span>
+          <span class="livre-prix" data-prix>69&nbsp;€</span>
+        </a>
+      </li>
+    </ul>
+  </div>
+</section>
+<section class="faq" id="questions">
+  <div class="conteneur faq-grille">
+    <div class="tete-section">
+      <h2 data-anime="lignes">Questions fréquentes</h2>
+      <p class="faq-medecin" data-anime>Complémentaire d’un suivi médical, jamais à sa place.</p>
+    </div>
+    <div class="faq-liste">
+      <details class="faq-item" id="faq-medecin"><summary>La naturopathie remplace-t-elle mon médecin ?</summary><p>Non. Les consultations sont complémentaires d’un suivi médical et d’un traitement : elles ne s’y substituent jamais. Gardez votre médecin informé.</p></details><details class="faq-item" id="faq-commencer"><summary>Par où commencer ?</summary><p>Par l’appel découverte : quinze minutes au téléphone, gratuites et sans engagement, pour faire connaissance et voir si l’accompagnement vous convient.</p></details><details class="faq-item" id="faq-visio"><summary>Comment se passe une consultation en visio ?</summary><p>Par Google Meet ou WhatsApp, depuis chez vous. Le premier rendez-vous dure 1 h 30 : bilan global, recherche des causes, puis un programme personnalisé remis à l’issue de la séance.</p></details><details class="faq-item" id="faq-paiement"><summary>Comment régler une consultation en visio ?</summary><p>En ligne, en euros, par carte bancaire, avant la séance.</p></details><details class="faq-item" id="faq-rythme"><summary>Combien de temps entre deux séances ?</summary><p>De 1 à 3 semaines, selon vos disponibilités et votre programme.</p></details>
+    </div>
+  </div>
+</section>
+<section class="fin sombre" id="appel">
+  <figure class="media fin-fond" data-grok data-fx="zoom" data-fx-force="10" style="--cadrage:70% 50%">
+  <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/grok/infusion-aube-mobile-640.webp 640w, /assets/images/grok/infusion-aube-mobile-1080.webp 1080w" sizes="100vw">
+    <img src="/assets/images/grok/infusion-aube-1280.webp" srcset="/assets/images/grok/infusion-aube-640.webp 640w, /assets/images/grok/infusion-aube-1280.webp 1280w, /assets/images/grok/infusion-aube-1920.webp 1920w, /assets/images/grok/infusion-aube-2560.webp 2560w" sizes="100vw" alt="Tasse de tisane sur un rebord de fenêtre à l’aube" width="1280" height="720" loading="lazy" decoding="async">
+  </picture><figcaption class="mention-ia">Illustration générée</figcaption>
+</figure>
+  <div class="conteneur fin-grille">
+    <div class="fin-texte">
+      <h2 data-anime="lignes">Prêt(e) à prendre soin de vous ?</h2>
+      <p data-anime>Quinze minutes au téléphone, gratuites et sans engagement, pour faire connaissance.</p>
+      <p data-anime><a href="/contact?type=decouverte#rendez-vous" class="bouton bouton--clair" data-libelle="Contact" data-survol="magnetique">Réserver mon appel découverte</a></p>
+    </div>
+    <form class="lettre" data-formulaire action="#" novalidate>
+      <p class="lettre-titre">Recevez mes conseils santé hebdomadaires</p>
+      <div class="champ"><label for="l-nom">Nom complet</label><input id="l-nom" name="nom" autocomplete="name"></div>
+      <div class="champ"><label for="l-email">E-mail</label><input id="l-email" name="email" type="email" autocomplete="email" required></div>
+      <p class="mention-donnees">Votre e-mail sert seulement à envoyer la lettre ; désinscription en un clic. <span class="a-completer">Politique de confidentialité à compléter</span>.</p>
+      <button type="submit" class="bouton bouton--clair">S’abonner</button>
+      <p data-message-envoi role="status" tabindex="-1" hidden></p>
+    </form>
+  </div>
+</section>
+</main>
+<footer class="pied" id="pied">
+  <div class="conteneur pied-grille">
+    <div class="pied-marque">
+      <img src="/assets/images/logo-signature-clair.png" alt="Ursula Pires" width="249" height="252" loading="lazy">
+      <p>Naturopathe · Heilpraktiker<br>Complémentaire d’un suivi médical, jamais à sa place.</p>
+    </div>
+    <div>
+      <p class="pied-titre">Contacts</p>
+      <ul>
+        <li><a href="tel:+33756993232">+33 7 56 99 32 32</a></li>
+        <li><a href="tel:+212602961281">+212 6 02 96 12 81</a></li>
+        <li><a href="mailto:naturopraktiker@gmail.com">naturopraktiker@gmail.com</a></li>
+      </ul>
+      <p class="pied-adresse">Bloc 113 Villa 55, Quartier Taddart, 80000 Agadir, Maroc</p>
+    </div>
+    <nav aria-label="Plan du site">
+      <p class="pied-titre">Plan du site</p>
+      <ul><li><a href="/" data-libelle="Accueil" aria-current="page">Accueil</a></li><li><a href="/consultations" data-libelle="Consultations et tarifs">Consultations et tarifs</a></li><li><a href="/a-propos" data-libelle="À propos">À propos</a></li><li><a href="/ressources" data-libelle="Ressources">Ressources</a></li><li><a href="/contact" data-libelle="Contact">Contact</a></li></ul>
+    </nav>
+    <div>
+      <p class="pied-titre">Réseaux</p>
+      <ul><li><a href="https://www.instagram.com/ursula_naturopathe" target="_blank" rel="noopener" aria-label="Instagram, s’ouvre dans un nouvel onglet">Instagram</a></li><li><a href="https://www.facebook.com/Naturo.praktiker" target="_blank" rel="noopener" aria-label="Facebook, s’ouvre dans un nouvel onglet">Facebook</a></li><li><a href="https://www.youtube.com/@NATUROPRAKTIKER" target="_blank" rel="noopener" aria-label="YouTube, s’ouvre dans un nouvel onglet">YouTube</a></li></ul>
+      <ul><li><a href="#haut" data-sans-transition>Retour en haut</a></li></ul>
+    </div>
+  </div>
+  <div class="conteneur pied-bas"><p>Mentions légales : à compléter · Politique de confidentialité : à compléter</p><p>Maquette de démonstration : formulaires, réservation et panier sont simulés, rien n’est envoyé.</p><p>© Ursula Pires</p></div>
+</footer>
+<div data-barre-fixe>
+  <a class="bouton bouton--contour" href="tel:+33756993232">Appeler</a>
+  <a class="bouton" href="/contact?type=decouverte#rendez-vous" data-libelle="Contact">Appel découverte</a>
+</div>
+</body>
+</html>

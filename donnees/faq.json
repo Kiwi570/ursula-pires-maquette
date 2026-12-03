@@ -1,0 +1,47 @@
+[
+ {
+  "id": "medecin",
+  "q": {
+   "fr": "La naturopathie remplace-t-elle mon médecin ?"
+  },
+  "r": {
+   "fr": "Non. Les consultations sont complémentaires d’un suivi médical et d’un traitement : elles ne s’y substituent jamais. Gardez votre médecin informé."
+  }
+ },
+ {
+  "id": "commencer",
+  "q": {
+   "fr": "Par où commencer ?"
+  },
+  "r": {
+   "fr": "Par l’appel découverte : quinze minutes au téléphone, gratuites et sans engagement, pour faire connaissance et voir si l’accompagnement vous convient."
+  }
+ },
+ {
+  "id": "visio",
+  "q": {
+   "fr": "Comment se passe une consultation en visio ?"
+  },
+  "r": {
+   "fr": "Par Google Meet ou WhatsApp, depuis chez vous. Le premier rendez-vous dure 1 h 30 : bilan global, recherche des causes, puis un programme personnalisé remis à l’issue de la séance."
+  }
+ },
+ {
+  "id": "paiement",
+  "q": {
+   "fr": "Comment régler une consultation en visio ?"
+  },
+  "r": {
+   "fr": "En ligne, en euros, par carte bancaire, avant la séance."
+  }
+ },
+ {
+  "id": "rythme",
+  "q": {
+   "fr": "Combien de temps entre deux séances ?"
+  },
+  "r": {
+   "fr": "De 1 à 3 semaines, selon vos disponibilités et votre programme."
+  }
+ }
+]

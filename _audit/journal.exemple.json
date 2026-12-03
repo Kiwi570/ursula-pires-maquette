@@ -1,0 +1,34 @@
+{
+  "projet": "nom-du-client-maquette",
+  "client": "Nom du client",
+  "siteActuel": "https://site-du-client.fr",
+  "versions": [
+    {
+      "version": 1,
+      "skill": "v11.2",
+      "perimetre": ["accueil", "prestations", "atelier", "contact"],
+      "etapes": [
+        { "etape": "analyse, bibliothèque et questions", "budget": 15, "debut": "2026-12-02T14:21:00+01:00", "fin": "2026-12-02T14:35:00+01:00" },
+        { "etape": "plans, images du site et document Grok", "budget": 5, "debut": "", "fin": "" },
+        { "etape": "construction : le moment de l'accueil", "budget": 15, "debut": "", "fin": "" },
+        { "etape": "construction : reste de l'accueil", "budget": 25, "debut": "", "fin": "" },
+        { "etape": "aperçu de l'accueil en films (attente de la réponse notée à part)", "budget": 5, "debut": "", "fin": "" },
+        { "etape": "construction : pages d'onglet", "budget": 20, "debut": "", "fin": "" },
+        { "etape": "construction : contact et page de catégorie", "budget": 10, "debut": "", "fin": "" },
+        { "etape": "audit, regard neuf et corrections", "budget": 40, "debut": "", "fin": "" },
+        { "etape": "livraison", "budget": 5, "debut": "", "fin": "" }
+      ],
+      "attentes": [
+        { "pour": "réponses aux questions", "debut": "2026-12-02T14:35:00+01:00", "fin": "2026-12-02T14:50:00+01:00" },
+        { "pour": "images du site et images Grok", "debut": "", "fin": "" }
+      ],
+      "allersRetours": 1,
+      "modules": ["schema-epingle-etapes", "formulaire-par-etapes"],
+      "moment": { "famille": "le trajet", "phrase": "Le visiteur voit ou essaie… Il comprend… Il peut ensuite…", "forme": "scène épinglée | forme simple", "minutes": 0 },
+      "wouhaou": null,
+      "audit": { "niveau": "standard", "echecsPremierPassage": 0, "passes": 0, "minutesDePasses": 0, "relances": 0, "corrections": [] },
+      "effetsRetires": [],
+      "notes": ""
+    }
+  ]
+}
