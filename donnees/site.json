@@ -2,24 +2,56 @@
   "nom": "Ursula Pires",
   "adresse": "https://ursula-pires-maquette.vercel.app",
   "siteActuel": "www.ursulapires.com",
-  "version": 1,
-  "langues": ["fr"],
-  "navigation": ["accueil", "consultations", "a-propos", "ressources", "contact"],
-  "actionEntete": { "page": "contact", "ancre": "rendez-vous", "params": "type=decouverte" },
-  "couleurs": { "fond": "#ECEEE5", "texte": "#1E2420", "voile": "#24201B", "theme": "#ECEEE5", "menu": "#ECEEE5" },
+  "version": 2,
+  "langues": [
+    "fr"
+  ],
+  "navigation": [
+    "accueil",
+    "consultations",
+    "a-propos",
+    "ressources",
+    "contact"
+  ],
+  "actionEntete": {
+    "page": "contact",
+    "ancre": "rendez-vous",
+    "params": "type=decouverte"
+  },
+  "couleurs": {
+    "fond": "#ECEEE5",
+    "texte": "#1E2420",
+    "voile": "#24201B",
+    "theme": "#ECEEE5",
+    "menu": "#ECEEE5"
+  },
   "formeVoile": "iris",
   "contact": {
-    "telephone": "+33 7 56 99 32 32", "telephoneLien": "+33756993232",
-    "telephoneMaroc": "+212 6 02 96 12 81", "telephoneMarocLien": "+212602961281",
+    "telephone": "+33 7 56 99 32 32",
+    "telephoneLien": "+33756993232",
+    "telephoneMaroc": "+212 6 02 96 12 81",
+    "telephoneMarocLien": "+212602961281",
     "email": "naturopraktiker@gmail.com",
     "adresse": "Bloc 113 Villa 55, Quartier Taddart, 80000 Agadir, Maroc"
   },
   "reseaux": [
-    { "nom": "Instagram", "url": "https://www.instagram.com/ursula_naturopathe" },
-    { "nom": "Facebook", "url": "https://www.facebook.com/Naturo.praktiker" },
-    { "nom": "YouTube", "url": "https://www.youtube.com/@NATUROPRAKTIKER" }
+    {
+      "nom": "Instagram",
+      "url": "https://www.instagram.com/ursula_naturopathe"
+    },
+    {
+      "nom": "Facebook",
+      "url": "https://www.facebook.com/Naturo.praktiker"
+    },
+    {
+      "nom": "YouTube",
+      "url": "https://www.youtube.com/@NATUROPRAKTIKER"
+    }
   ],
-  "polices": ["/assets/fonts/newsreader.woff2", "/assets/fonts/hanken-grotesk.woff2"],
+  "polices": [
+    "/assets/fonts/newsreader.woff2",
+    "/assets/fonts/hanken-grotesk.woff2"
+  ],
   "imagePartage": "ursula-portrait-1280.webp",
   "curseur": false
 }

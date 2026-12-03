@@ -1,0 +1,41 @@
+… fichiers
+  fait en 0 s
+… ouverture
+  fait en 27 s
+… mesures
+  20/66
+  39/66
+  60/66
+  fait en 99 s
+… mesures:balayage
+  fait en 31 s
+… films
+  fait en 111 s
+… bords
+  fait en 54 s
+… parcours:intro
+  fait en 50 s
+… parcours:menu
+  fait en 4 s
+… parcours:liens
+  fait en 135 s
+… parcours:hauteur
+  fait en 34 s
+… parcours:projet
+  fait en 18 s
+… ecran
+  fait en 14 s
+… fluidite
+  fait en 147 s
+… mouvement
+  fait en 99 s
+… vitesse
+  fait en 23 s
+… captures
+  fait en 122 s
+… safari
+  fait en 0 s
+
+Échecs : 7 · À regarder : 18 · Non lancé : 1
+Relancer seulement ce qui a échoué : node _audit/audit.mjs --pages=/,/consultations --seulement=fichiers,mesures,parcours
+Rapport : /home/claude/ursula-pires-maquette/_audit/rapport/rapport.md (passe 20261203-164330-standard)

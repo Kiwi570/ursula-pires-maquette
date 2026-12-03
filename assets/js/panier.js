@@ -1,7 +1,7 @@
 /* Ressources : filtres (gardés dans l'adresse) et panier simulé.
    Une seule source (localStorage), identique dans tous les onglets (événement storage), donnée abîmée nettoyée
    au chargement, panier vidé après la commande simulée. La fenêtre garde le focus, Échap la ferme. */
-import { suivre, lacher, rafraichir } from './socle/index.js?v=1';
+import { suivre, lacher, rafraichir } from './socle/index.js?v=2';
 
 const CLE = 'ursula:panier';
 const euros = (n) => `${n.toLocaleString('fr-FR')} €`;
@@ -108,11 +108,35 @@ export function initPanier() {
       if (deja) deja.q = Math.min(9, deja.q + 1);
       else panier.push({ id, nom: b.dataset.nom, prix: +b.dataset.prixValeur, q: 1 });
       ecrire(panier); rendre();
+      envol(b);
       b.textContent = 'Ajouté ✓';
       setTimeout(() => { b.textContent = libelle; }, 1400);
-      if (compte) { compte.animate([{ transform: 'scale(1.35)' }, { transform: 'scale(1)' }], { duration: 380, easing: 'cubic-bezier(.22,1,.36,1)' }); }
+
     });
   });
+  /* La couverture (ou le pack) s'envole vers le bouton du panier, puis le compte saute. */
+  function sauter() { if (compte) compte.animate([{ transform: 'scale(1.45)' }, { transform: 'scale(1)' }], { duration: 420, easing: 'cubic-bezier(.22,1,.36,1)' }); }
+  function envol(bouton) {
+    const gsap = window.gsap;
+    const source = bouton.closest('.produit, .candida-grille');
+    const img = source && source.querySelector('img');
+    const cible = ouvrirB && ouvrirB.getBoundingClientRect();
+    const depart = (img || bouton).getBoundingClientRect();
+    const visible = cible && cible.bottom > 0 && cible.top < innerHeight && cible.width > 0;
+    if (!gsap || !visible) { sauter(); return; }
+    const v = document.createElement('div');
+    v.className = 'envol';
+    if (img) v.style.backgroundImage = `url("${img.currentSrc || img.src}")`;
+    document.body.append(v);
+    const x0 = depart.left + depart.width / 2 - 27, y0 = depart.top + depart.height / 2 - 35;
+    const x1 = cible.left + cible.width - 30, y1 = cible.top + cible.height / 2 - 35;
+    gsap.timeline({ onComplete: () => { v.remove(); sauter(); } })
+      .set(v, { x: x0, y: y0, scale: 1, rotation: 0 })
+      .to(v, { x: x1, duration: 0.7, ease: 'power1.in' }, 0)
+      .to(v, { y: Math.min(y0, y1) - 80, duration: 0.3, ease: 'power2.out' }, 0)
+      .to(v, { y: y1, duration: 0.4, ease: 'power2.in' }, 0.3)
+      .to(v, { scale: 0.3, rotation: 12, duration: 0.7, ease: 'power1.in' }, 0);
+  }
   ouvrirB && ouvrirB.addEventListener('click', ouvrir);
   fen.querySelector('[data-panier-fermer]').addEventListener('click', fermer);
   commander.addEventListener('click', () => {

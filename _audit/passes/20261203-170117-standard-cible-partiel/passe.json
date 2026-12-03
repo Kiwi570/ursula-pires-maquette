@@ -1,0 +1,17 @@
+{
+ "id": "20261203-170117-standard-cible-partiel",
+ "date": "2026-12-03T17:05:11.383Z",
+ "niveau": "standard",
+ "pages": "/,/consultations",
+ "etapes": [
+  "fichiers",
+  "mesures",
+  "parcours"
+ ],
+ "version": "2",
+ "echecs": 0,
+ "aRegarder": 13,
+ "nonLances": 0,
+ "manquants": 0,
+ "statut": "complet"
+}

@@ -31,7 +31,7 @@ export default (c) => {
       <div class="filtres" role="group" aria-label="${c.s('ressources.filtres')}">
         ${['tout', 'guide', 'livre', 'pack'].map((f, i) => html`<button type="button" class="filtre" data-filtre="${f}" aria-pressed="${i === 0 ? 'true' : 'false'}">${c.t(`ressources.${f}`)}</button>`)}
       </div>
-      <button type="button" class="panier-bouton" data-panier-ouvrir aria-controls="panier" aria-expanded="false">${c.t('ressources.panier.ouvrir')} <span class="panier-compte" data-panier-compte>0</span></button>
+      <button type="button" class="panier-bouton" data-panier-ouvrir aria-controls="panier" aria-expanded="false">${c.t('ressources.panier.ouvrir')} <span class="panier-compte" data-panier-compte data-effet="envol">0</span></button>
     </div>
     <ul class="produits" data-produits>
       ${produits.map((p) => html`<li class="produit produit--${p.type}" id="${p.id}" data-type="${p.type}">

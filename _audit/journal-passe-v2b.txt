@@ -1,0 +1,20 @@
+… fichiers
+  fait en 0 s
+… mesures
+  16/22
+  fait en 42 s
+… mesures:balayage
+  fait en 13 s
+… parcours:intro
+  fait en 29 s
+… parcours:menu
+  fait en 4 s
+… parcours:liens
+  fait en 104 s
+… parcours:hauteur
+  fait en 24 s
+… parcours:projet
+  fait en 18 s
+
+Échecs : 0 · À regarder : 13 · Non lancé : 0
+Rapport : /home/claude/ursula-pires-maquette/_audit/rapport/rapport.md (passe 20261203-170117-standard-cible-partiel)

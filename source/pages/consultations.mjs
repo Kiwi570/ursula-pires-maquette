@@ -97,8 +97,9 @@ export default (c) => {
       ${c.media({ nom: 'cabinet-agadir', alt: c.s('consultations.cabinet.alt'), cadrage: '45% 55%', classe: 'cabinet-media', sizes: '(max-width: 860px) 100vw, 38vw', attrs: 'data-anime="rideau"' })}
     </div>
     <ul class="soins">
-      ${o.cabinet.map((s) => html`<li class="soin" id="${s.id}" data-anime>
+      ${o.cabinet.map((s) => html`<li class="soin" id="${s.id}">
         <div class="soin-tete"><h3>${s.nom}</h3><b data-prix>${s.prix}</b></div>
+        <span class="soin-filet" aria-hidden="true" data-effet="soins"></span>
         ${s.duree ? html`<p class="soin-duree">${s.duree}</p>` : ''}
         <p>${s.texte}</p>
         ${s.contre ? html`<p class="soin-contre"><strong>${c.t('consultations.cabinet.contre')}</strong> ${s.contre}</p>` : ''}

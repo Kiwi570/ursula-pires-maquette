@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="fr" data-v="1">
+<html lang="fr" data-v="2">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -35,14 +35,14 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
 })();</script>
 <link rel="preload" href="/assets/fonts/newsreader.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/hanken-grotesk.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/css/socle.css?v=1">
-<link rel="stylesheet" href="/assets/css/site.css?v=1">
-<link rel="modulepreload" href="/assets/js/site.js?v=1">
-<link rel="modulepreload" href="/assets/js/socle/index.js?v=1">
+<link rel="stylesheet" href="/assets/css/socle.css?v=2">
+<link rel="stylesheet" href="/assets/css/site.css?v=2">
+<link rel="modulepreload" href="/assets/js/site.js?v=2">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=2">
 <script src="/assets/vendor/gsap.min.js" defer></script>
 <script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
 <script src="/assets/vendor/SplitText.min.js" defer></script>
-<script type="module" src="/assets/js/site.js?v=1"></script>
+<script type="module" src="/assets/js/site.js?v=2"></script>
 <meta name="theme-color" content="#ECEEE5">
 <link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
@@ -112,6 +112,9 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
 </div>
 <main id="contenu" tabindex="-1">
 <section class="hero ecran" id="debut">
+  <div class="hero-feuilles" aria-hidden="true" data-audit-ignorer>
+    <span class="feuille-vol" data-effet="feuilles" data-audit-ignorer style="--x:46%;--y:8%;--s:1;--r:20deg;--c:#3F6B4E"></span><span class="feuille-vol" data-effet="feuilles" data-audit-ignorer style="--x:58%;--y:30%;--s:0.75;--r:-30deg;--c:#5E8A66"></span><span class="feuille-vol feuille-vol--large" data-effet="feuilles" data-audit-ignorer style="--x:8%;--y:14%;--s:0.8;--r:50deg;--c:#B9803A"></span><span class="feuille-vol feuille-vol--large" data-effet="feuilles" data-audit-ignorer style="--x:52%;--y:62%;--s:0.9;--r:-10deg;--c:#3F6B4E"></span><span class="feuille-vol" data-effet="feuilles" data-audit-ignorer style="--x:92%;--y:18%;--s:0.7;--r:70deg;--c:#5E8A66"></span><span class="feuille-vol feuille-vol--large" data-effet="feuilles" data-audit-ignorer style="--x:36%;--y:88%;--s:0.65;--r:15deg;--c:#B9803A"></span><span class="feuille-vol" data-effet="feuilles" data-audit-ignorer style="--x:74%;--y:84%;--s:0.85;--r:-55deg;--c:#2F5A40"></span>
+  </div>
   <div class="hero-texte">
     <p class="surtitre hero-anime" data-anime="gsap">Naturopathe · santé intestinale</p>
     <p class="hero-symptomes hero-anime masque-ecran-tres-bas" data-anime="gsap">Ballonnements, fatigue, digestion difficile.</p>
@@ -166,6 +169,9 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
     <div class="bilan-tete">
       <h2 data-anime="lignes">Le bilan explore ces cinq terrains.</h2>
       <p data-anime>Deux façons de le faire, selon l’endroit où vous êtes.</p>
+      <ul class="bilan-terrains">
+        <li data-effet="terrains"><span class="terrain-point" aria-hidden="true"></span>Alimentation</li><li data-effet="terrains"><span class="terrain-point" aria-hidden="true"></span>Sommeil</li><li data-effet="terrains"><span class="terrain-point" aria-hidden="true"></span>Stress</li><li data-effet="terrains"><span class="terrain-point" aria-hidden="true"></span>Émotions</li><li data-effet="terrains"><span class="terrain-point" aria-hidden="true"></span>Histoire de vie</li>
+      </ul>
     </div>
     <ul class="bilan-offres" data-anime="cascade">
       <li class="offre">
@@ -192,6 +198,16 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
     <div class="tete-section">
       <h2 data-anime="lignes">Deux façons de consulter</h2>
       <p data-anime>Les mêmes méthodes et la même écoute, de chez vous ou dans la villa d’Agadir.</p>
+    </div>
+    <div class="rives">
+      <p class="rive rive--france">France · en visio</p>
+      <svg class="rives-trace" viewBox="0 0 1000 120" aria-hidden="true" data-visuel>
+        <path class="rives-pointilles" d="M30 100 C 280 -10, 720 -10, 970 100"/>
+        <path class="rives-ligne" d="M30 100 C 280 -10, 720 -10, 970 100" pathLength="1" data-effet="deux-rives"/>
+        <circle class="rives-bout" cx="30" cy="100" r="7"/><circle class="rives-bout" cx="970" cy="100" r="7"/>
+        <circle class="rives-mobile" cx="30" cy="100" r="9" data-effet="deux-rives"/>
+      </svg>
+      <p class="rive rive--agadir">Agadir · au cabinet</p>
     </div>
     <div class="consulter-grille">
       <article class="voie-carte">
@@ -273,11 +289,14 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
       <p data-anime>Vingt-cinq ans en management qualité et sécurité dans l’industrie, puis trois ans de formation à Euronature Bordeaux et le Heilpraktiker, terminé deuxième de sa promotion. De son premier métier, Ursula a gardé une habitude : remonter à la source d’un problème avant d’agir.</p>
       <ul class="chiffres qui-chiffres" data-anime="cascade">
         <li><b>5+</b><span>ans en naturopathie</span></li>
-        <li><b>25</b><span>ans en qualité et sécurité</span></li>
-        <li><b>3</b><span>ans de formation à Euronature</span></li>
+        <li><b><span data-compteur="25">25</span></b><span>ans en qualité et sécurité</span></li>
+        <li><b><span data-compteur="3">3</span></b><span>ans de formation à Euronature</span></li>
       </ul>
       <blockquote class="qui-citation" data-anime><p>On ne traite pas une maladie — on accompagne une personne.</p></blockquote>
-      <a href="/a-propos" class="lien-fleche" data-libelle="À propos">Son parcours</a>
+      <div class="qui-pied">
+        <img class="qui-signature" src="/assets/images/logo-signature.png" alt="Ursula Pires" width="249" height="252" loading="lazy" data-effet="signature">
+        <a href="/a-propos" class="lien-fleche" data-libelle="À propos">Son parcours</a>
+      </div>
     </div>
   </div>
 </section>
@@ -287,8 +306,8 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
       <h2 data-anime="lignes">Ils et elles témoignent</h2>
       <p data-anime>Extraits fidèles d’avis laissés sur le site actuel.</p>
     </div>
-    <ul class="temoins" data-anime="cascade">
-      <li><blockquote><p>«&nbsp;Ursula a l’écoute parfaite […] Je recommande chaudement ses bons soins et sa délicatesse.&nbsp;»</p></blockquote><p class="temoin-nom">Anne Sophie L.</p></li><li><blockquote><p>«&nbsp;C’était une prestation incroyable sur tous les plans : humains, sanitaire, relationnel. Trop satisfaite de l’expérience et du suivi. […] Vous êtes douée et passionnée à la fois.&nbsp;»</p></blockquote><p class="temoin-nom">Houda H.</p></li><li><blockquote><p>«&nbsp;Je me suis sentie très à l’aise et elle est remplie de savoir et d’une forte intuition, qui m’a surtout aidée à […] apprendre à écouter mon corps un peu plus.&nbsp;»</p></blockquote><p class="temoin-nom">Eva L.</p></li>
+    <ul class="temoins">
+      <li class="temoin"><span class="temoin-filet" aria-hidden="true"></span><svg class="guillemet" viewBox="0 0 48 36" aria-hidden="true" data-visuel data-effet="guillemets"><path d="M4 34c0-12 4-22 16-30l3 4c-6 5-8 10-8 14h6v12zM27 34c0-12 4-22 16-30l3 4c-6 5-8 10-8 14h6v12z"/></svg><blockquote><p>«&nbsp;Ursula a l’écoute parfaite […] Je recommande chaudement ses bons soins et sa délicatesse.&nbsp;»</p></blockquote><p class="temoin-nom">Anne Sophie L.</p></li><li class="temoin"><span class="temoin-filet" aria-hidden="true"></span><svg class="guillemet" viewBox="0 0 48 36" aria-hidden="true" data-visuel data-effet="guillemets"><path d="M4 34c0-12 4-22 16-30l3 4c-6 5-8 10-8 14h6v12zM27 34c0-12 4-22 16-30l3 4c-6 5-8 10-8 14h6v12z"/></svg><blockquote><p>«&nbsp;C’était une prestation incroyable sur tous les plans : humains, sanitaire, relationnel. Trop satisfaite de l’expérience et du suivi. […] Vous êtes douée et passionnée à la fois.&nbsp;»</p></blockquote><p class="temoin-nom">Houda H.</p></li><li class="temoin"><span class="temoin-filet" aria-hidden="true"></span><svg class="guillemet" viewBox="0 0 48 36" aria-hidden="true" data-visuel data-effet="guillemets"><path d="M4 34c0-12 4-22 16-30l3 4c-6 5-8 10-8 14h6v12zM27 34c0-12 4-22 16-30l3 4c-6 5-8 10-8 14h6v12z"/></svg><blockquote><p>«&nbsp;Je me suis sentie très à l’aise et elle est remplie de savoir et d’une forte intuition, qui m’a surtout aidée à […] apprendre à écouter mon corps un peu plus.&nbsp;»</p></blockquote><p class="temoin-nom">Eva L.</p></li>
     </ul>
   </div>
 </section>
@@ -299,8 +318,8 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
       <p data-anime>Des guides à lire chez vous, à votre rythme.</p>
       <a href="/ressources" class="lien-fleche" data-libelle="Ressources">Toutes les ressources</a>
     </div>
-    <ul class="livres" data-anime="cascade">
-      <li class="livre">
+    <ul class="livres">
+      <li class="livre" data-effet="etagere">
         <a href="/ressources#candida" data-libelle="Ressources" class="livre-lien" aria-label="Guide Candida albicans : 17 €">
           <span class="livre-objet" data-survol="incline" data-survol-force="6"><figure class="media livre-couv" style="--cadrage:50% 50%;aspect-ratio:1768 / 1852">
   <picture>
@@ -310,7 +329,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
           <span class="livre-nom">Guide Candida albicans</span>
           <span class="livre-prix" data-prix>17&nbsp;€</span>
         </a>
-      </li><li class="livre">
+      </li><li class="livre" data-effet="etagere">
         <a href="/ressources#rajeunir" data-libelle="Ressources" class="livre-lien" aria-label="Manger pour rajeunir : 17 €">
           <span class="livre-objet" data-survol="incline" data-survol-force="6"><figure class="media livre-couv" style="--cadrage:50% 50%;aspect-ratio:4 / 5">
   <picture>
@@ -320,7 +339,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
           <span class="livre-nom">Manger pour rajeunir</span>
           <span class="livre-prix" data-prix>17&nbsp;€</span>
         </a>
-      </li><li class="livre">
+      </li><li class="livre" data-effet="etagere">
         <a href="/ressources#portrait-pdf" data-libelle="Ressources" class="livre-lien" aria-label="Mon portrait naturel (PDF) : 69 €">
           <span class="livre-objet" data-survol="incline" data-survol-force="6"><figure class="media livre-couv" style="--cadrage:50% 50%;aspect-ratio:1410 / 2000">
   <picture>
@@ -353,6 +372,11 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
 </figure>
   <div class="conteneur fin-grille">
     <div class="fin-texte">
+      <svg class="fin-pousse" viewBox="0 0 120 130" aria-hidden="true" data-visuel>
+        <path class="fin-tige" d="M60 124 C60 100 58 82 62 60" pathLength="1" data-effet="pousse-fin"/>
+        <path class="fin-feuille fin-feuille--g" d="M61 78 C48 70 36 70 28 76 C38 86 52 86 61 78 Z"/>
+        <path class="fin-feuille fin-feuille--d" d="M62 64 C72 52 86 48 96 52 C90 64 76 68 62 64 Z"/>
+      </svg>
       <h2 data-anime="lignes">Prêt(e) à prendre soin de vous ?</h2>
       <p data-anime>Quinze minutes au téléphone, gratuites et sans engagement, pour faire connaissance.</p>
       <p data-anime><a href="/contact?type=decouverte#rendez-vous" class="bouton bouton--clair" data-libelle="Contact" data-survol="magnetique">Réserver mon appel découverte</a></p>

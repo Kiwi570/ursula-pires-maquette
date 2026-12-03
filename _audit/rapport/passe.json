@@ -1,14 +1,16 @@
 {
- "id": "20261203-152410-standard-partiel",
- "date": "2026-12-03T15:24:11.210Z",
+ "id": "20261203-170117-standard-cible-partiel",
+ "date": "2026-12-03T17:05:11.383Z",
  "niveau": "standard",
- "pages": "toutes",
+ "pages": "/,/consultations",
  "etapes": [
-  "fichiers"
+  "fichiers",
+  "mesures",
+  "parcours"
  ],
- "version": "1",
+ "version": "2",
  "echecs": 0,
- "aRegarder": 4,
+ "aRegarder": 13,
  "nonLances": 0,
  "manquants": 0,
  "statut": "complet"

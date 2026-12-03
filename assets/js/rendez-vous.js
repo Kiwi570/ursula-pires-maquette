@@ -1,6 +1,6 @@
 /* Contact : demande de rendez-vous en trois étapes, simulée. Choix prérempli par l'adresse (?type=bilan, ?type=pack&pack=premium),
    récapitulatif en direct, hauteur animée entre les étapes, erreurs à côté des champs, pas de double envoi. */
-import { rafraichir } from './socle/index.js?v=1';
+import { rafraichir } from './socle/index.js?v=2';
 
 const gsap = window.gsap;
 

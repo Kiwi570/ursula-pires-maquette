@@ -143,7 +143,9 @@
    "cabinetTitre": "Au cabinet, à Agadir",
    "cabinetTexte": "Dans la villa d’Ursula, quartier Taddart. Tarifs en dirhams.",
    "cabinetAlt": "Patio blanchi à la chaux d’une villa, palmier et bougainvillier",
-   "cabinetLien": "Tous les soins et leurs tarifs"
+   "cabinetLien": "Tous les soins et leurs tarifs",
+   "riveFrance": "France · en visio",
+   "riveAgadir": "Agadir · au cabinet"
   },
   "packs": {
    "titre": "Un accompagnement dans la durée",

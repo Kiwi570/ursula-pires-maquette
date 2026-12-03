@@ -55,15 +55,15 @@ h3 { font-size: clamp(1.3rem, 1.15rem + .6vw, 1.7rem); line-height: 1.15; }
 .ouverture-panneau { gap: 10px; color: var(--clair); }
 .ouverture-pousse { width: 120px; height: 240px; overflow: visible; }
 .ouverture-pousse path { fill: none; stroke: var(--clair); stroke-width: 2.2; stroke-linecap: round; }
-.ouverture-pousse .pousse-feuille { fill: #7FA585; stroke: none; transform-box: fill-box; }
-.pousse-feuille--g { transform-origin: 100% 50%; }
-.pousse-feuille--d { transform-origin: 0% 100%; }
+.ouverture-pousse .pousse-feuille { fill: #7FA585; stroke: none; transform-box: fill-box; transition: transform .4s cubic-bezier(.34, 1.56, .64, 1); }
+.ouverture-pousse .pousse-feuille--g { transform-origin: 100% 50%; }
+.ouverture-pousse .pousse-feuille--d { transform-origin: 0% 100%; transition-delay: .08s; }
 .ouverture-pousse .pousse-racine { stroke: var(--ocre); stroke-width: 1.6; }
 .pousse-graine { fill: var(--ocre); }
 .ouverture-signature { width: auto; height: 74px; margin-top: -40px; }
 .ouverture-ligne { margin: 0; font-size: .95rem; font-weight: 600; letter-spacing: .02em; color: var(--clair-doux); }
 html.js[data-arrivee="intro"]:not(.secours) .pousse-tige, html.js[data-arrivee="intro"]:not(.secours) .pousse-racine { stroke-dasharray: 1; stroke-dashoffset: 1; }
-html.js[data-arrivee="intro"]:not(.secours) .pousse-feuille { transform: scale(0); }
+html.js[data-arrivee="intro"]:not(.secours) .ouverture-panneau:not(.feuilles-ok) .pousse-feuille { transform: scale(0); }
 html.js[data-arrivee="intro"]:not(.secours) .ouverture-signature, html.js[data-arrivee="intro"]:not(.secours) .ouverture-ligne { opacity: 0; }
 /* Voile : la pousse et le nom de la page. */
 .voile-pousse { width: 56px; height: 60px; overflow: visible; }
@@ -222,7 +222,7 @@ html.js:not(.secours):not([data-arrivee="retour"]) .arbre .terrain:not(.allume):
 .qui-texte > p { max-width: 36em; }
 .qui-chiffres { list-style: none; margin: 28px 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; border-top: 1px solid var(--ligne); padding-top: 22px; }
 .qui-chiffres b { display: block; font-family: var(--police-titres); font-weight: 400; font-size: clamp(2.4rem, 1.8rem + 2vw, 3.6rem); line-height: 1.06; margin-bottom: .1em; }
-.qui-chiffres span { font-size: .95rem; color: var(--texte-doux); }
+.qui-chiffres li > span { font-size: .95rem; color: var(--texte-doux); }
 .qui-citation { margin: 0 0 18px; padding-left: 18px; border-left: 2px solid var(--ocre); }
 .qui-citation p { font-family: var(--police-titres); font-style: italic; font-size: clamp(1.3rem, 1.1rem + .8vw, 1.75rem); line-height: 1.25; margin: 0; }
 @media (max-width: 860px) {
@@ -568,3 +568,62 @@ html.js .rdv-etape:not(.active) { display: none; }
 @media (max-width: 760px) { .introuvable-fond::after { background: linear-gradient(180deg, rgba(236, 238, 229, .96) 0%, rgba(236, 238, 229, .9) 55%, rgba(236, 238, 229, .3) 100%); } .introuvable { align-items: flex-start; } }
 
 .mention-ia { font-size: 13px; }
+
+/* ===== v2 : petites animations propres au métier, une par section ===== */
+/* Feuilles qui tombent doucement dans l'ouverture (décor, derrière le texte et le portrait). */
+.hero { position: relative; isolation: isolate; }
+.hero-feuilles { position: absolute; inset: 0; z-index: -1; pointer-events: none; overflow: hidden; overflow: clip; }
+.feuille-vol { position: absolute; left: var(--x); top: var(--y); width: calc(30px * var(--s)); height: calc(15px * var(--s)); border-radius: 100% 0; background: var(--c); opacity: .7; transform: rotate(var(--r)); }
+@media (max-width: 760px) { .feuille-vol--large { display: none; } }
+/* Les cinq terrains du bilan, qui s'allument l'un après l'autre. */
+.bilan-terrains { list-style: none; margin: 22px 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; }
+.bilan-terrains li { display: inline-flex; align-items: center; gap: .55em; min-height: 40px; padding: .4em .95em .4em .8em; border-radius: 999px; border: 1px solid rgba(236, 235, 227, .22); font-weight: 600; font-size: .95rem; color: var(--clair); transition: border-color .45s var(--courbe); }
+.terrain-point { width: 9px; height: 9px; border-radius: 50%; background: var(--clair-doux); transition: background-color .45s, box-shadow .45s, transform .45s var(--courbe); }
+.bilan-terrains li.allume { border-color: rgba(233, 196, 137, .75); }
+.bilan-terrains li.allume .terrain-point { background: #E9C489; box-shadow: 0 0 0 5px rgba(233, 196, 137, .2); transform: scale(1.2); }
+/* Deux rives : un trait relie la France à Agadir au défilement. */
+.rives { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; align-items: end; gap: 6px 16px; margin: 0 0 clamp(20px, 3vw, 32px); }
+.rive { margin: 0; font-weight: 600; font-size: .95rem; white-space: nowrap; padding-bottom: 4px; }
+.rive--france::before, .rive--agadir::after { content: ''; display: inline-block; width: 8px; height: 8px; border-radius: 50%; background: var(--accent); margin: 0 .5em .1em; }
+.rives-trace { width: 100%; height: auto; overflow: visible; }
+.rives-pointilles { fill: none; stroke: #B5B8AC; stroke-width: 2; stroke-dasharray: 2 9; stroke-linecap: round; vector-effect: non-scaling-stroke; }
+.rives-ligne { fill: none; stroke: var(--ocre); stroke-width: 2.6; stroke-linecap: round; stroke-dasharray: 1; stroke-dashoffset: var(--trace, 0); vector-effect: non-scaling-stroke; }
+.rives-bout { fill: var(--accent); }
+.rives-mobile { fill: var(--ocre); }
+@media (max-width: 760px) {
+  .rives { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+  .rives-trace { grid-column: 1 / -1; grid-row: 1; }
+  .rive--agadir { text-align: right; }
+}
+/* Signature qui s'écrit sous la citation. */
+.qui-pied { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 28px; }
+.qui-signature { width: auto; height: 88px; }
+html.js:not(.secours):not([data-arrivee="retour"]) .qui-signature { clip-path: inset(0 100% 0 0); }
+/* Témoignages : le filet se tire, le guillemet bascule en place. */
+.temoins li { border-top: 0; padding-top: 0; }
+.temoin-filet { display: block; height: 2px; background: var(--ocre); transform-origin: 0 50%; margin-bottom: 16px; }
+.guillemet { display: block; width: 40px; height: 30px; fill: var(--ocre); transform-origin: 30% 70%; margin-bottom: 12px; overflow: visible; }
+html.js:not(.secours):not([data-arrivee="retour"]) .temoin { opacity: 0; }
+html.js:not(.secours):not([data-arrivee="retour"]) .temoin-filet { transform: scaleX(0); }
+html.js:not(.secours):not([data-arrivee="retour"]) .guillemet { opacity: 0; transform: scale(.3) rotate(-25deg); }
+/* Étagère : les livres tombent et rebondissent. */
+html.js:not(.secours):not([data-arrivee="retour"]) .livres .livre { opacity: 0; }
+/* Appel final : une pousse sort au-dessus du titre. */
+.fin-pousse { display: block; width: 72px; height: 78px; overflow: visible; margin: 0 0 10px -8px; }
+.fin-tige { fill: none; stroke: var(--clair); stroke-width: 2.2; stroke-linecap: round; stroke-dasharray: 1; stroke-dashoffset: 0; }
+.fin-feuille { fill: #7FA585; transform-box: fill-box; }
+.fin-feuille--g { transform-origin: 100% 50%; }
+.fin-feuille--d { transform-origin: 0 100%; }
+html.js:not(.secours):not([data-arrivee="retour"]) .fin-tige { stroke-dashoffset: 1; }
+html.js:not(.secours):not([data-arrivee="retour"]) .fin-feuille { transform: scale(0); }
+html.js:not(.secours):not([data-arrivee="retour"]) .fin-pousse.pousse-ok .fin-tige { stroke-dashoffset: 0; transition: stroke-dashoffset .9s cubic-bezier(.3, .7, .4, 1); }
+html.js:not(.secours):not([data-arrivee="retour"]) .fin-pousse.pousse-ok .fin-feuille { transform: none; transition: transform .55s cubic-bezier(.34, 1.56, .64, 1) .6s; }
+html.js:not(.secours):not([data-arrivee="retour"]) .fin-pousse.pousse-ok .fin-feuille--d { transition-delay: .75s; }
+/* Consultations : chaque soin arrive avec son filet. */
+.soin-filet { display: block; width: 56px; height: 1.5px; margin-top: 10px; background: var(--ocre); transform-origin: 0 50%; }
+html.js:not(.secours):not([data-arrivee="retour"]) .soin { opacity: 0; }
+html.js:not(.secours):not([data-arrivee="retour"]) .soin-filet { transform: scaleX(0); }
+/* Ressources : la couverture s'envole vers le panier. */
+.envol { position: fixed; z-index: 830; left: 0; top: 0; width: 54px; height: 70px; border-radius: 3px; background: center / cover no-repeat var(--accent); box-shadow: 0 10px 24px -10px rgba(30, 36, 32, .6); pointer-events: none; }
+/* Contact : l'onde autour d'Agadir. */
+.agadir-onde { transform-box: fill-box; transform-origin: 50% 50%; }

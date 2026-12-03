@@ -103,7 +103,7 @@ export default (c) => {
         <path d="M60 10 C90 60 110 90 120 130 C128 165 150 190 175 205 C205 222 230 236 250 262 C262 278 268 290 272 300" fill="none" stroke="#C9C3B3" stroke-width="2"/>
         <path d="M20 40 C40 90 70 120 80 160 C90 200 120 230 150 250" fill="none" stroke="#5A5348" stroke-width="1" stroke-dasharray="3 6"/>
         <circle cx="176" cy="206" r="7" fill="#B9803A"/>
-        <circle cx="176" cy="206" r="16" fill="none" stroke="#B9803A" stroke-width="1.5" opacity=".5"/>
+        <circle class="agadir-onde" cx="176" cy="206" r="16" fill="none" stroke="#B9803A" stroke-width="1.5" data-effet="agadir"/>
       </svg>
       <h3>${c.t('contact.lieu.titre')}</h3>
       <p>${c.t('contact.lieu.texte')}</p>

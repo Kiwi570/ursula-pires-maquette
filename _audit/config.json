@@ -1,5 +1,23 @@
 {
   "siteActuel": "www.ursulapires.com",
-  "pagesTypes": ["/", "/consultations", "/ressources", "/contact"],
-  "effets": ["arbre", "prix-seance"]
+  "pagesTypes": [
+    "/",
+    "/consultations",
+    "/ressources",
+    "/contact"
+  ],
+  "effets": [
+    "arbre",
+    "prix-seance",
+    "feuilles",
+    "terrains",
+    "deux-rives",
+    "signature",
+    "guillemets",
+    "etagere",
+    "pousse-fin",
+    "soins",
+    "envol",
+    "agadir"
+  ]
 }

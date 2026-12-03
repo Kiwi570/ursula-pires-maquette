@@ -5,6 +5,12 @@ import { RACINES, FEUILLES, radicelles, cheminRacine, L, H } from '../gabarits/a
 
 export const page = { cle: 'accueil', fichier: 'index', imagePartage: 'ursula-portrait-960.webp' };
 
+/* Feuilles qui tombent doucement dans l'ouverture : position de départ (%), taille, angle, couleur ; m : seulement sur grand écran. */
+const FEUILLES_VOL = [
+  { x: 46, y: 8, s: 1, r: 20, c: '#3F6B4E' }, { x: 58, y: 30, s: .75, r: -30, c: '#5E8A66' }, { x: 8, y: 14, s: .8, r: 50, c: '#B9803A', m: 1 },
+  { x: 52, y: 62, s: .9, r: -10, c: '#3F6B4E', m: 1 }, { x: 92, y: 18, s: .7, r: 70, c: '#5E8A66' }, { x: 36, y: 88, s: .65, r: 15, c: '#B9803A', m: 1 },
+  { x: 74, y: 84, s: .85, r: -55, c: '#2F5A40' },
+];
 const pc = (v, total) => `${((v / total) * 100).toFixed(2)}%`;
 
 export default (c) => {
@@ -12,6 +18,9 @@ export default (c) => {
   const fil = radicelles();
   return html`
 <section class="hero ecran" id="debut">
+  <div class="hero-feuilles" aria-hidden="true" data-audit-ignorer>
+    ${FEUILLES_VOL.map((f) => html`<span class="feuille-vol${f.m ? ' feuille-vol--large' : ''}" data-effet="feuilles" data-audit-ignorer style="--x:${f.x}%;--y:${f.y}%;--s:${f.s};--r:${f.r}deg;--c:${f.c}"></span>`)}
+  </div>
   <div class="hero-texte">
     <p class="surtitre hero-anime" data-anime="gsap">${c.t('accueil.hero.surtitre')}</p>
     <p class="hero-symptomes hero-anime masque-ecran-tres-bas" data-anime="gsap">${c.t('accueil.hero.symptomes')}</p>
@@ -64,6 +73,9 @@ export default (c) => {
     <div class="bilan-tete">
       <h2 data-anime="lignes">${c.t('accueil.bilan.titre')}</h2>
       <p data-anime>${c.t('accueil.bilan.texte')}</p>
+      <ul class="bilan-terrains">
+        ${RACINES.map((r) => html`<li data-effet="terrains"><span class="terrain-point" aria-hidden="true"></span>${c.t(`accueil.arbre.${r.cle}`)}</li>`)}
+      </ul>
     </div>
     <ul class="bilan-offres" data-anime="cascade">
       <li class="offre">
@@ -91,6 +103,16 @@ export default (c) => {
     <div class="tete-section">
       <h2 data-anime="lignes">${c.t('accueil.consulter.titre')}</h2>
       <p data-anime>${c.t('accueil.consulter.texte')}</p>
+    </div>
+    <div class="rives">
+      <p class="rive rive--france">${c.t('accueil.consulter.riveFrance')}</p>
+      <svg class="rives-trace" viewBox="0 0 1000 120" aria-hidden="true" data-visuel>
+        <path class="rives-pointilles" d="M30 100 C 280 -10, 720 -10, 970 100"/>
+        <path class="rives-ligne" d="M30 100 C 280 -10, 720 -10, 970 100" pathLength="1" data-effet="deux-rives"/>
+        <circle class="rives-bout" cx="30" cy="100" r="7"/><circle class="rives-bout" cx="970" cy="100" r="7"/>
+        <circle class="rives-mobile" cx="30" cy="100" r="9" data-effet="deux-rives"/>
+      </svg>
+      <p class="rive rive--agadir">${c.t('accueil.consulter.riveAgadir')}</p>
     </div>
     <div class="consulter-grille">
       <article class="voie-carte">
@@ -148,11 +170,14 @@ export default (c) => {
       <p data-anime>${c.t('accueil.qui.texte')}</p>
       <ul class="chiffres qui-chiffres" data-anime="cascade">
         <li><b>5+</b><span>${c.t('accueil.qui.c1')}</span></li>
-        <li><b>25</b><span>${c.t('accueil.qui.c2')}</span></li>
-        <li><b>3</b><span>${c.t('accueil.qui.c3')}</span></li>
+        <li><b><span data-compteur="25">25</span></b><span>${c.t('accueil.qui.c2')}</span></li>
+        <li><b><span data-compteur="3">3</span></b><span>${c.t('accueil.qui.c3')}</span></li>
       </ul>
       <blockquote class="qui-citation" data-anime><p>${c.t('accueil.qui.citation')}</p></blockquote>
-      ${c.lien('a-propos', { classe: 'lien-fleche', texte: c.t('accueil.qui.lien') })}
+      <div class="qui-pied">
+        <img class="qui-signature" src="/assets/images/logo-signature.png" alt="${c.s('accueil.hero.signature')}" width="249" height="252" loading="lazy" data-effet="signature">
+        ${c.lien('a-propos', { classe: 'lien-fleche', texte: c.t('accueil.qui.lien') })}
+      </div>
     </div>
   </div>
 </section>
@@ -163,8 +188,8 @@ export default (c) => {
       <h2 data-anime="lignes">${c.t('accueil.temoignages.titre')}</h2>
       <p data-anime>${c.t('accueil.temoignages.texte')}</p>
     </div>
-    <ul class="temoins" data-anime="cascade">
-      ${c.donnees.temoignages.map((t) => html`<li><blockquote><p>«&nbsp;${t.texte}&nbsp;»</p></blockquote><p class="temoin-nom">${t.nom}</p></li>`)}
+    <ul class="temoins">
+      ${c.donnees.temoignages.map((t) => html`<li class="temoin"><span class="temoin-filet" aria-hidden="true"></span><svg class="guillemet" viewBox="0 0 48 36" aria-hidden="true" data-visuel data-effet="guillemets"><path d="M4 34c0-12 4-22 16-30l3 4c-6 5-8 10-8 14h6v12zM27 34c0-12 4-22 16-30l3 4c-6 5-8 10-8 14h6v12z"/></svg><blockquote><p>«&nbsp;${t.texte}&nbsp;»</p></blockquote><p class="temoin-nom">${t.nom}</p></li>`)}
     </ul>
   </div>
 </section>
@@ -176,8 +201,8 @@ export default (c) => {
       <p data-anime>${c.t('accueil.ressources.texte')}</p>
       ${c.lien('ressources', { classe: 'lien-fleche', texte: c.t('accueil.ressources.lien') })}
     </div>
-    <ul class="livres" data-anime="cascade">
-      ${c.donnees.produits.filter((p) => p.image && p.id !== 'portrait-livre').map((p) => html`<li class="livre">
+    <ul class="livres">
+      ${c.donnees.produits.filter((p) => p.image && p.id !== 'portrait-livre').map((p) => html`<li class="livre" data-effet="etagere">
         <a href="${c.url('ressources', p.id)}" data-libelle="${c.libelle('ressources')}" class="livre-lien" aria-label="${p.court} : ${p.prix} €">
           <span class="livre-objet" data-survol="incline" data-survol-force="6">${c.media({ nom: p.image, alt: '', classe: 'livre-couv', ratio: p.ratio, sizes: '(max-width: 760px) 40vw, 18vw' })}</span>
           <span class="livre-nom">${p.court}</span>
@@ -204,6 +229,11 @@ export default (c) => {
   ${c.media({ nom: 'grok/infusion-aube', alt: c.s('accueil.fin.alt'), classe: 'fin-fond', cadrage: '70% 50%', sizes: '100vw', attrs: 'data-fx="zoom" data-fx-force="10"' })}
   <div class="conteneur fin-grille">
     <div class="fin-texte">
+      <svg class="fin-pousse" viewBox="0 0 120 130" aria-hidden="true" data-visuel>
+        <path class="fin-tige" d="M60 124 C60 100 58 82 62 60" pathLength="1" data-effet="pousse-fin"/>
+        <path class="fin-feuille fin-feuille--g" d="M61 78 C48 70 36 70 28 76 C38 86 52 86 61 78 Z"/>
+        <path class="fin-feuille fin-feuille--d" d="M62 64 C72 52 86 48 96 52 C90 64 76 68 62 64 Z"/>
+      </svg>
       <h2 data-anime="lignes">${c.t('accueil.fin.titre')}</h2>
       <p data-anime>${c.t('accueil.fin.texte')}</p>
       <p data-anime>${c.lien('contact', { ancre: 'rendez-vous', params: 'type=decouverte', classe: 'bouton bouton--clair', texte: c.t('accueil.hero.action'), attrs: 'data-survol="magnetique"' })}</p>
